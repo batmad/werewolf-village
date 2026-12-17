@@ -86,27 +86,38 @@ The repository does not need to be public for public game access. Do not switch 
 
 ## Phase D — configure GitHub Actions deployment credentials
 
-Create a GitHub repository Environment named `staging` at Settings → Environments → New environment.
+**This repository is public. GitHub Free supports deployment Environments, environment variables, and environment secrets for public repositories.** Use an environment named `staging`; the deployment and post-deployment acceptance jobs both reference it. Sources:
+- https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments
+- https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments
 
-Add these **environment variables**:
+1. Open GitHub → `batmad/werewolf-village` → **Settings** → **Environments** → **New environment**.
+2. Create the environment named exactly `staging`.
+3. Under deployment branches, restrict deployments to `main`. Do not add required reviewers unless you intentionally want a manual approval pause.
+4. Open the `staging` environment's **Variables** and add:
 
-| Name | Value |
-|---|---|
-| `STAGING_HOST` | DuckDNS hostname, e.g. `your-subdomain.duckdns.org` (SSH uses this hostname so a changed ephemeral IP is followed automatically) |
-| `STAGING_USER` | `ubuntu` (or the VM's deployment user) |
-| `STAGING_ORIGIN` | `https://YOUR-SUBDOMAIN.duckdns.org` |
+   | Name | Value |
+   |---|---|
+   | `STAGING_HOST` | Your DuckDNS hostname, without `https://` |
+   | `STAGING_USER` | `ubuntu` (or the dedicated deployment user on the VM) |
+   | `STAGING_ORIGIN` | `https://your-subdomain.duckdns.org` |
 
-Create a dedicated SSH key pair on your workstation:
+5. Under the `staging` environment's **Secrets**, add:
 
-```bash
-ssh-keygen -t ed25519 -N "" -C werewolf-staging-deploy -f werewolf-staging-deploy
-```
+   | Name | Value |
+   |---|---|
+   | `STAGING_SSH_PRIVATE_KEY` | Full contents of the deployment private SSH key |
+   | `STAGING_KNOWN_HOSTS` | Verified SSH known_hosts line(s) for the DuckDNS hostname |
 
-Append `werewolf-staging-deploy.pub` to the VM deployment user's `~/.ssh/authorized_keys`. Store the **private** key as the GitHub Environment secret `STAGING_SSH_PRIVATE_KEY`.
+6. Create a dedicated SSH key pair on your workstation and install only its `.pub` key in the VM deployment user's `~/.ssh/authorized_keys`:
 
-Obtain the server host key using `ssh-keyscan -H YOUR-SUBDOMAIN.duckdns.org`, verify its fingerprint against the VM's trusted SSH host fingerprint through an independent channel, then store the verified line(s) as the GitHub Environment secret `STAGING_KNOWN_HOSTS`. The workflow does not use an unverified `ssh-keyscan` at deploy time.
+   ```bash
+   ssh-keygen -t ed25519 -N "" -C werewolf-staging-deploy -f werewolf-staging-deploy
+   ```
 
-The deployment user does **not** join the Docker group. Bootstrap installs a root-owned deploy command and a sudoers rule permitting only `/usr/local/sbin/werewolf-staging-deploy`; the command validates its commit-SHA argument. Verify with `sudo -l` after bootstrap. The deployment user can upload archives but cannot directly control Docker or read the root-only app/DuckDNS configuration. The deploy engine is installed by the owner during bootstrap; changes to the engine itself require a deliberate owner-controlled bootstrap update, not an automatic privileged script replacement.
+7. Verify the VM SSH host-key fingerprint against the Oracle console or another trusted channel before storing its known_hosts entry. Do not trust an unverified `ssh-keyscan` result.
+8. Never commit the private key, DuckDNS token, `.env` files, or credentials. Public repository source is visible to everyone.
+
+The deployment job is restricted to `main` and remains gated on successful acceptance, endurance, and evidence jobs. Environment secrets are only exposed to jobs that explicitly reference `staging`.
 
 ## Phase E — deploy and verify
 

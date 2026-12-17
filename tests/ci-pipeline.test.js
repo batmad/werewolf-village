@@ -140,9 +140,10 @@ test('consolidated release runs reusable acceptance and endurance before optiona
  assert.match(release,/uses: \.\/\.github\/workflows\/acceptance\.yml/);
  assert.match(release,/uses: \.\/\.github\/workflows\/endurance\.yml/);
  assert.match(release,/needs: \[acceptance, endurance\]/);
- assert.match(release,/deploy-staging:[\s\S]*if: inputs\.deploy_free_staging == true/);
+ assert.match(release,/deploy-staging:[\s\S]*if: github\.ref == 'refs\/heads\/main' && inputs\.deploy_free_staging == true/);
  assert.match(release,/staging:[\s\S]*always\(\)/);
- assert.match(release,/environment: staging/);
+ assert.match(release,/deploy-staging:[\s\S]*?environment:\s*staging/);
+ assert.match(release,/staging:[\s\S]*?environment:\s*staging/);
  assert.match(release,/STAGING_ALLOWED_ORIGIN: \${\{ vars\.STAGING_ORIGIN \}\}/);
  assert.match(release,/node deploy\/staging-acceptance\.mjs "\$STAGING_ORIGIN" "\$VERSION" "\$STAGING_ALLOWED_ORIGIN"/);
  assert.match(release,/production:gameplay -- "\$STAGING_ORIGIN" 15/);

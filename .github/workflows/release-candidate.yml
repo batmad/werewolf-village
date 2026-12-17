@@ -62,11 +62,12 @@ jobs:
           if-no-files-found: warn
   deploy-staging:
     needs: [acceptance, endurance, evidence]
-    if: inputs.deploy_free_staging == true && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success'
+    environment: staging
+    if: github.ref == 'refs/heads/main' && inputs.deploy_free_staging == true && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment: staging
     env:
+      # These values are supplied by the public-repository staging Environment.
       STAGING_HOST: ${{ vars.STAGING_HOST }}
       STAGING_USER: ${{ vars.STAGING_USER }}
       STAGING_ORIGIN: ${{ vars.STAGING_ORIGIN }}
@@ -120,10 +121,10 @@ jobs:
           if-no-files-found: error
   staging:
     needs: [acceptance, endurance, evidence, deploy-staging]
-    if: ${{ always() && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success' && (inputs.staging_origin != '' || inputs.deploy_free_staging == true) && (inputs.deploy_free_staging != true || needs.deploy-staging.result == 'success') }}
+    environment: staging
+    if: ${{ always() && github.ref == 'refs/heads/main' && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success' && (inputs.staging_origin != '' || inputs.deploy_free_staging == true) && (inputs.deploy_free_staging != true || needs.deploy-staging.result == 'success') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment: staging
     env:
       STAGING_ORIGIN: ${{ inputs.staging_origin != '' && inputs.staging_origin || vars.STAGING_ORIGIN }}
       STAGING_ALLOWED_ORIGIN: ${{ vars.STAGING_ORIGIN }}

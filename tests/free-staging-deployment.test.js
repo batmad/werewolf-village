@@ -85,3 +85,22 @@ test('staging installs a verified online SQLite backup timer without deleting th
   assert.match(service,/ExecStart=\/usr\/local\/sbin\/werewolf-staging-backup/);
   assert.match(timer,/OnCalendar=.*03:15:00 UTC/);
 });
+
+
+test('public GitHub Free repositories use a protected staging environment',()=>{
+  const workflow=read('.github/workflows/release-candidate.yml');
+  const guide=read('FREE_STAGING.md');
+  assert.match(workflow,/deploy-staging:\s*\n\s*needs:[^\n]+\n\s*environment:\s*staging/);
+  assert.match(workflow,/staging:\s*\n\s*needs:[^\n]+\n\s*environment:\s*staging/);
+  assert.match(workflow,/vars\.STAGING_HOST/);
+  assert.match(workflow,/vars\.STAGING_USER/);
+  assert.match(workflow,/vars\.STAGING_ORIGIN/);
+  assert.match(workflow,/secrets\.STAGING_SSH_PRIVATE_KEY/);
+  assert.match(workflow,/secrets\.STAGING_KNOWN_HOSTS/);
+  assert.match(workflow,/github\.ref == 'refs\/heads\/main'/);
+  assert.match(guide,/repository is public/i);
+  assert.match(guide,/environment named `staging`/i);
+  assert.match(guide,/restrict deployments to `main`/i);
+  assert.match(guide,/STAGING_SSH_PRIVATE_KEY/);
+  assert.match(guide,/STAGING_KNOWN_HOSTS/);
+});
