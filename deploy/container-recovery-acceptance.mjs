@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import assert from 'node:assert/strict';
-import {execFileSync} from 'node:child_process';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
 import {pathToFileURL} from 'node:url';
 
 // Dedicated, disposable CI stack only. Never run against a live production room.
@@ -21,10 +22,16 @@ if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
   assert.equal(process.env.CI_CONTAINER_RECOVERY,'true','explicit disposable CI stack opt-in required');
   const base='http://127.0.0.1:3000';
   const request=async(action,data={},token='')=>{
-    const r=await fetch(base+'/api/action',{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:`Bearer ${token}`}:{})},body:JSON.stringify({action,...data}),signal:AbortSignal.timeout(7000)});
+    const r=await fetch(base+'/api/action',{method:'POST',headers:{'Content-Type':'application/json','Connection':'close',...(token?{Authorization:`Bearer ${token}`}:{})},body:JSON.stringify({action,...data}),signal:AbortSignal.timeout(7000)});
     assert.equal(r.status,200,`${action} returned HTTP ${r.status}`);
     return r.json();
   };
-  const recreate=()=>execFileSync('docker',['compose','up','-d','--force-recreate','--wait','--wait-timeout','120','werewolf'],{stdio:'inherit',timeout:150000});
+  // Keep the event loop responsive while Docker replaces the HTTP endpoint.
+  // Recovery requests use fresh connections and retain all state assertions.
+  const recreate=async()=>{
+    const {stdout,stderr}=await promisify(execFile)('docker',['compose','up','-d','--force-recreate','--wait','--wait-timeout','120','werewolf'],{timeout:150000});
+    if(stdout)process.stdout.write(stdout);
+    if(stderr)process.stderr.write(stderr);
+  };
   await verifyRecovery({request,recreate});
 }
