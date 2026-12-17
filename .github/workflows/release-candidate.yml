@@ -7,7 +7,7 @@ on:
         required: false
         type: string
       deploy_free_staging:
-        description: Deploy this exact commit to the prepared Oracle Always Free staging VM
+        description: Deploy this exact commit to the prepared Cloudra NAT staging VM
         required: false
         default: false
         type: boolean
@@ -69,6 +69,7 @@ jobs:
     env:
       # These values are supplied by the public-repository staging Environment.
       STAGING_HOST: ${{ vars.STAGING_HOST }}
+      STAGING_SSH_PORT: ${{ vars.STAGING_SSH_PORT }}
       STAGING_USER: ${{ vars.STAGING_USER }}
       STAGING_ORIGIN: ${{ vars.STAGING_ORIGIN }}
       STAGING_SSH_PRIVATE_KEY: ${{ secrets.STAGING_SSH_PRIVATE_KEY }}
@@ -80,6 +81,8 @@ jobs:
         run: |
           set -euo pipefail
           test -n "$STAGING_HOST"
+          [[ "$STAGING_SSH_PORT" =~ ^[0-9]{1,5}$ ]]
+          (( 10#$STAGING_SSH_PORT >= 1 && 10#$STAGING_SSH_PORT <= 65535 ))
           test -n "$STAGING_USER"
           test -n "$STAGING_ORIGIN"
           test -n "$STAGING_SSH_PRIVATE_KEY"
@@ -92,27 +95,16 @@ jobs:
           printf '%s\n' "$STAGING_SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
           printf '%s\n' "$STAGING_KNOWN_HOSTS" > ~/.ssh/known_hosts
           chmod 600 ~/.ssh/id_ed25519 ~/.ssh/known_hosts
-      - name: Package immutable source commit
+      - name: Deploy administrator-approved main commit
         shell: bash
         run: |
           set -euo pipefail
-          tar --exclude='./.git' --exclude='./node_modules' --exclude='./data' \
-            --exclude='./artifacts' --exclude='./reports' --exclude='./.github' \
-            --exclude='./.env*' --exclude='*.sqlite*' \
-            -czf "$RUNNER_TEMP/werewolf-$GITHUB_SHA.tar.gz" .
-      - name: Transfer and deploy exact commit
-        shell: bash
-        run: |
-          set -euo pipefail
-          ARCHIVE="$RUNNER_TEMP/werewolf-$GITHUB_SHA.tar.gz"
-          SSH_OPTS=( -i ~/.ssh/id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts )
-          ssh "${SSH_OPTS[@]}" "$STAGING_USER@$STAGING_HOST" 'mkdir -p /opt/werewolf-staging/incoming'
-          scp "${SSH_OPTS[@]}" "$ARCHIVE" "$STAGING_USER@$STAGING_HOST:/opt/werewolf-staging/incoming/$GITHUB_SHA.tar.gz"
+          [[ "$GITHUB_SHA" =~ ^[a-f0-9]{40}$ ]]
+          SSH_OPTS=( -p "$STAGING_SSH_PORT" -i "$HOME/.ssh/id_ed25519" -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$HOME/.ssh/known_hosts" )
           mkdir -p artifacts/free-staging
           ssh "${SSH_OPTS[@]}" "$STAGING_USER@$STAGING_HOST" "sudo -n /usr/local/sbin/werewolf-staging-deploy $GITHUB_SHA" | tee artifacts/free-staging/deploy.log
           grep -q "DEPLOYMENT_SUCCESS release=$GITHUB_SHA" artifacts/free-staging/deploy.log
-          printf '{\"commit\":\"%s\",\"origin\":\"%s\",\"status\":\"deployed\"}\n' \
-            "$GITHUB_SHA" "$STAGING_ORIGIN" > artifacts/free-staging/deployment.json
+          printf '{"commit":"%s","status":"deployed"}\n' "$GITHUB_SHA" > artifacts/free-staging/deployment.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
