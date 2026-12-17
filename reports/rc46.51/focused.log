@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.086382
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.23128
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.169055
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.282226
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.340444
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.43011
+  type: 'test'
+  ...
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 7 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 7.517897
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+ok 8 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 52.247618
+  type: 'test'
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 9 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 3.3167
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 10 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 1.37026
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 11 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.382919
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 12 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.149145
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 13 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 3.650625
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 14 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 1.523231
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 15 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.423129
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 16 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.341487
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 17 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.301455
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 18 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.255236
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 19 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.163867
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 20 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.247974
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 21 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.144488
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 22 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.352983
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 23 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.158359
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 24 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.391632
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 25 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.527557
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 26 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.497101
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 27 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.205601
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 28 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.150337
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 29 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.185421
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 30 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.48972
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 31 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.340965
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 32 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.241826
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 33 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.520557
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 34 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.314596
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 35 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 1.854171
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 36 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.526385
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 37 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.583802
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 38 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.343219
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 39 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 0.384621
+  type: 'test'
+  ...
+# Subtest: accepts the default five-player role setup and valid timers
+ok 40 - accepts the default five-player role setup and valid timers
+  ---
+  duration_ms: 2.611294
+  type: 'test'
+  ...
+# Subtest: accepts all built-in lobby presets and the maximum supported capacity
+ok 41 - accepts all built-in lobby presets and the maximum supported capacity
+  ---
+  duration_ms: 0.346243
+  type: 'test'
+  ...
+# Subtest: rejects fewer than five or more than fifteen players
+ok 42 - rejects fewer than five or more than fifteen players
+  ---
+  duration_ms: 0.202936
+  type: 'test'
+  ...
+# Subtest: rejects zero wolves and wolf parity or majority
+ok 43 - rejects zero wolves and wolf parity or majority
+  ---
+  duration_ms: 0.123937
+  type: 'test'
+  ...
+# Subtest: rejects invalid role counts and duplicate singleton roles
+ok 44 - rejects invalid role counts and duplicate singleton roles
+  ---
+  duration_ms: 0.192461
+  type: 'test'
+  ...
+# Subtest: rejects timers outside server-supported bounds
+ok 45 - rejects timers outside server-supported bounds
+  ---
+  duration_ms: 0.191038
+  type: 'test'
+  ...
+# Subtest: fills omitted settings from defaults and rejects supplied non-integer values
+ok 46 - fills omitted settings from defaults and rejects supplied non-integer values
+  ---
+  duration_ms: 0.137678
+  type: 'test'
+  ...
+# Subtest: does not mutate caller configuration
+ok 47 - does not mutate caller configuration
+  ---
+  duration_ms: 0.183538
+  type: 'test'
+  ...
+# Subtest: shared normalization supplies the same defaults used by room creation
+ok 48 - shared normalization supplies the same defaults used by room creation
+  ---
+  duration_ms: 0.315016
+  type: 'test'
+  ...
+# Subtest: shared normalization accepts the server room configuration shape
+ok 49 - shared normalization accepts the server room configuration shape
+  ---
+  duration_ms: 0.518864
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects null, arrays and non-object configuration
+ok 50 - shared normalization rejects null, arrays and non-object configuration
+  ---
+  duration_ms: 0.153762
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects invalid supplied values rather than replacing them with defaults
+ok 51 - shared normalization rejects invalid supplied values rather than replacing them with defaults
+  ---
+  duration_ms: 0.106021
+  type: 'test'
+  ...
+# Subtest: rejects malformed supplied nested configuration instead of silently using defaults
+ok 52 - rejects malformed supplied nested configuration instead of silently using defaults
+  ---
+  duration_ms: 0.135995
+  type: 'test'
+  ...
+# Subtest: cleared numeric inputs must not silently become zero
+ok 53 - cleared numeric inputs must not silently become zero
+  ---
+  duration_ms: 0.179811
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 54 - stale match identifier rejected
+  ---
+  duration_ms: 146.185289
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 55 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 81.456746
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 433.38952

@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: fixed window permits configured requests and then limits
+ok 1 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.451281
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 2 - expired window resets the counter
+  ---
+  duration_ms: 0.971457
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 3 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.279993
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 4 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.21171
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 5 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.310538
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 6 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.474346
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 7 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 4.597873
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 8 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.217268
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 9 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.467286
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.273706

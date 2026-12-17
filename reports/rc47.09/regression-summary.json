@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "executionMode": "six complete deterministic shard runs invoked individually",
+  "shards": [
+    {
+      "shard": 1,
+      "tests": 92,
+      "pass": 92,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 30685.618566,
+      "status": "passed"
+    },
+    {
+      "shard": 2,
+      "tests": 76,
+      "pass": 76,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 11562.919973,
+      "status": "passed"
+    },
+    {
+      "shard": 3,
+      "tests": 61,
+      "pass": 61,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 21213.732532,
+      "status": "passed"
+    },
+    {
+      "shard": 4,
+      "tests": 78,
+      "pass": 78,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 17427.179133,
+      "status": "passed"
+    },
+    {
+      "shard": 5,
+      "tests": 37,
+      "pass": 37,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 20902.017131,
+      "status": "passed"
+    },
+    {
+      "shard": 6,
+      "tests": 97,
+      "pass": 97,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "durationMs": 5242.169198,
+      "status": "passed"
+    }
+  ],
+  "totals": {
+    "tests": 441,
+    "pass": 441,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "durationMs": 107033.63653300001
+}

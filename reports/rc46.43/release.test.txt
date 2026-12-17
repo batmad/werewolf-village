@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: stale match identifier rejected
+ok 1 - stale match identifier rejected
+  ---
+  duration_ms: 185.178529
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 2 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 143.080441
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 406.713969

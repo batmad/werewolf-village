@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 1 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 2.251628
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 2 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.014927
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 3 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.186531
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 4 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 6.462844
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 5 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 0.748416
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 6 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.483918
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 7 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 0.729858
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 8 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 0.661184
+  type: 'test'
+  ...
+# Subtest: chat signatures distinguish IDs containing commas
+ok 9 - chat signatures distinguish IDs containing commas
+  ---
+  duration_ms: 0.534825
+  type: 'test'
+  ...
+# Subtest: late React adapter receives current rows only; reset and destroy release private messages
+ok 10 - late React adapter receives current rows only; reset and destroy release private messages
+  ---
+  duration_ms: 2.27912
+  type: 'test'
+  ...
+# Subtest: Docker ships the built React bundle from a separate frontend stage
+ok 11 - Docker ships the built React bundle from a separate frontend stage
+  ---
+  duration_ms: 0.895578
+  type: 'test'
+  ...
+# Subtest: hosted browser acceptance requires actual React roster and complete player count
+ok 12 - hosted browser acceptance requires actual React roster and complete player count
+  ---
+  duration_ms: 0.91743
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 80.860865

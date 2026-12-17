@@ -1,0 +1,9 @@
+RC46.39 SSE reconnect Retry-After handling
+
+- Supports delta-seconds values such as `2`.
+- Supports HTTP-date values such as `Tue, 15 Nov 1994 08:12:05 GMT`.
+- Rejects blank, malformed and permissive non-date strings.
+- Past dates clamp to zero.
+- Server-provided wait is capped at 30,000 ms.
+- Reconnect loop uses max(existing jittered exponential delay, parsed Retry-After delay).
+- Focused reconnect tests: 7/7 passed.

@@ -1,0 +1,22 @@
+RC46.41 chat panel module
+
+Files:
+- `src/chat-panel.ts`: typed chat panel controller.
+- `public/chat-panel.js`: generated browser module.
+- `public/app.js`: delegates chat toggle, message rendering and sending to the controller.
+- `tests/chat-panel.test.js`: focused controller tests.
+
+Responsibilities:
+- Toggle chat visibility and keep aria-expanded synchronized.
+- Render messages with safe textContent and channel labels.
+- Avoid unnecessary DOM updates when message IDs are unchanged.
+- Scroll to the latest message after updates.
+- Reject blank submissions and block duplicate sends while pending.
+- Disable submit during send; clear draft only on success.
+- Preserve draft on failure and detach listeners on destroy.
+
+Verification:
+- Focused tests: 5/5.
+- Overall test cases: 360/360 across 93 files (shard 3 run file-by-file after aggregate runner stall).
+- Production smoke serves `/chat-panel.js`.
+- Production acceptance checks `/chat-panel.js`.

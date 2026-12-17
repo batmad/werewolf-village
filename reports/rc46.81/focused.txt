@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: obsolete success cannot update a new session
+ok 1 - obsolete success cannot update a new session
+  ---
+  duration_ms: 1.85454
+  type: 'test'
+  ...
+# Subtest: obsolete errors do not notify new session; current errors still notify
+ok 2 - obsolete errors do not notify new session; current errors still notify
+  ---
+  duration_ms: 1.408987
+  type: 'test'
+  ...
+# Subtest: frontend invalidates session on reconnect, takeover, expiry and manual exit
+ok 3 - frontend invalidates session on reconnect, takeover, expiry and manual exit
+  ---
+  duration_ms: 0.769612
+  type: 'test'
+  ...
+# Subtest: invalidation aborts old request signals and renews scope
+ok 4 - invalidation aborts old request signals and renews scope
+  ---
+  duration_ms: 0.33061
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 5 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 6.988461
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 6 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 0.680298
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 7 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.38409
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 8 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.23198
+  type: 'test'
+  ...
+# Subtest: SSE abort releases reader even if upstream cancellation never settles
+ok 9 - SSE abort releases reader even if upstream cancellation never settles
+  ---
+  duration_ms: 0.493655
+  type: 'test'
+  ...
+# Subtest: already aborted SSE releases reader without waiting on upstream cleanup
+ok 10 - already aborted SSE releases reader without waiting on upstream cleanup
+  ---
+  duration_ms: 0.332242
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 90.174105

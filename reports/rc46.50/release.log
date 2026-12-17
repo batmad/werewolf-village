@@ -1,0 +1,114 @@
+TAP version 13
+# Subtest: release preflight passes packaged source
+ok 1 - release preflight passes packaged source
+  ---
+  duration_ms: 37.181372
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 2 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 109.070315
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 3 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 83.480234
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 4 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 49.16073
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 5 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 59.801393
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 6 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 50.32768
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 7 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 37.848351
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 8 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 36.2079
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 9 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 34.456761
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 10 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 33.028562
+  type: 'test'
+  ...
+# Subtest: request byte limit rejects oversized multibyte JSON
+ok 11 - request byte limit rejects oversized multibyte JSON
+  ---
+  duration_ms: 107.799627
+  type: 'test'
+  ...
+# Subtest: split UTF-8 bytes retain player name
+ok 12 - split UTF-8 bytes retain player name
+  ---
+  duration_ms: 145.626959
+  type: 'test'
+  ...
+# Subtest: health reports degraded storage and recovers after a successful retry
+ok 13 - health reports degraded storage and recovers after a successful retry
+  ---
+  duration_ms: 1423.822015
+  type: 'test'
+  ...
+# (node:24025) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: failed durable join and leave roll back sessions and persisted snapshot
+ok 14 - failed durable join and leave roll back sessions and persisted snapshot
+  ---
+  duration_ms: 1398.475346
+  type: 'test'
+  ...
+# Subtest: SQLite write lock rolls back join and leave, recovers durable snapshot
+ok 15 - SQLite write lock rolls back join and leave, recovers durable snapshot
+  ---
+  duration_ms: 1398.699636
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 16 - stale match identifier rejected
+  ---
+  duration_ms: 173.548209
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 17 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 98.609199
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4554.767932

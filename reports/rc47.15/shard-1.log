@@ -1,0 +1,459 @@
+Running shard 1/6: 19/109 test files
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.170949
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.276743
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.107632
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.124718
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.36374
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.400154
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 7 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 6.097134
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 8 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.380635
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 9 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 0.380686
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 10 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 1.008894
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 11 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.134533
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 12 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 1.574219
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 13 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 0.285361
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 14 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.259112
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — json
+ok 15 - active match and authenticated sessions survive abrupt process kill — json
+  ---
+  duration_ms: 247.034353
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — sqlite
+ok 16 - active match and authenticated sessions survive abrupt process kill — sqlite
+  ---
+  duration_ms: 198.950129
+  type: 'test'
+  ...
+# Subtest: phase transition is emitted once for the same match
+ok 17 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 1.276138
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 18 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.13278
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 19 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 0.764485
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 20 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 0.135815
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 21 - unknown phases fall back safely
+  ---
+  duration_ms: 0.098258
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 22 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.933151
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 23 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.322147
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 24 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.303809
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 25 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.258681
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 26 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.538925
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 27 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.54879
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 28 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.498684
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 29 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.274304
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 30 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 2.271222
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 31 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 1.215317
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 32 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.214694
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 33 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.444021
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 34 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.267053
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 35 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.295186
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 159
+# 90 state requests p95 ms: 31
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 36 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 512.24914
+  type: 'test'
+  ...
+# (node:27042) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 144
+# 90 state requests p95 ms: 18
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 37 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 4448.28709
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 38 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 19.526826
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 39 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 4.58603
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 40 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.584215
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 41 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.470671
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 42 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.616442
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 43 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 8.354084
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 44 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.82102
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 45 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 0.294045
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 46 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.379824
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 47 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 1.264821
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 48 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.579866
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 49 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 1.841022
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 50 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.287134
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 51 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.162275
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 52 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.230538
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 53 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.325492
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 54 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.439654
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 55 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.294816
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 56 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.402559
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 57 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.240083
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 58 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.414887
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 59 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 1.137008
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 60 - frame budget targets and first frame
+  ---
+  duration_ms: 0.160312
+  type: 'test'
+  ...
+# Subtest: reduced motion disables decorative canvas effects without changing frame rate or resolution
+ok 61 - reduced motion disables decorative canvas effects without changing frame rate or resolution
+  ---
+  duration_ms: 0.21135
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 62 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 171.022558
+  type: 'test'
+  ...
+# Subtest: server enforces role-specific night abilities and target restrictions
+ok 63 - server enforces role-specific night abilities and target restrictions
+  ---
+  duration_ms: 20356.550968
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 64 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 95.720587
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 65 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 77.123921
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 66 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4095.480892
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 67 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 158.352208
+  type: 'test'
+  ...
+# Subtest: non-durable daytime movement invalidates SSE snapshot revision
+ok 68 - non-durable daytime movement invalidates SSE snapshot revision
+  ---
+  duration_ms: 14319.929944
+  type: 'test'
+  ...
+# (node:27206) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: json snapshot survives close and reopen
+ok 69 - json snapshot survives close and reopen
+  ---
+  duration_ms: 7.883594
+  type: 'test'
+  ...
+# Subtest: sqlite snapshot survives close and reopen
+ok 70 - sqlite snapshot survives close and reopen
+  ---
+  duration_ms: 6.503189
+  type: 'test'
+  ...
+# Subtest: new SQLite file is private on POSIX even under permissive umask
+ok 71 - new SQLite file is private on POSIX even under permissive umask
+  ---
+  duration_ms: 10.922737
+  type: 'test'
+  ...
+# Subtest: JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+ok 72 - JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+  ---
+  duration_ms: 3.701934
+  type: 'test'
+  ...
+# (node:27217) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 73 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 497.654024
+  type: 'test'
+  ...
+1..73
+# tests 73
+# suites 0
+# pass 73
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 24251.892922

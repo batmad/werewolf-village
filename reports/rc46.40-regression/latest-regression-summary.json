@@ -1,0 +1,120 @@
+{
+  "release": "1.0.0-rc.46.40",
+  "fullRegression": {
+    "passed": 355,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "shards": [
+      {
+        "shard": 1,
+        "tests": 63,
+        "passed": 63,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 2,
+        "tests": 64,
+        "passed": 64,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 3,
+        "tests": 71,
+        "passed": 71,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 4,
+        "tests": 47,
+        "passed": 47,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 5,
+        "tests": 61,
+        "passed": 61,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 6,
+        "tests": 49,
+        "passed": 49,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "lobbyFormFocusedTests": {
+    "passed": 4,
+    "total": 4
+  },
+  "releasePreflight": {
+    "passed": 32,
+    "total": 32
+  },
+  "productionEnvironmentPreflight": "passed",
+  "deploymentSmoke": {
+    "passed": 17,
+    "total": 17
+  },
+  "productionHttpAcceptance": {
+    "passed": 9,
+    "total": 9
+  },
+  "authenticatedGameplay": {
+    "fifteenPlayers": {
+      "passed": 5,
+      "total": 5
+    }
+  },
+  "productionSqliteRuntime": {
+    "startup": "passed",
+    "readiness": "passed",
+    "sigtermExitCode": 0,
+    "persistentDatabase": "verified"
+  },
+  "activeLoadSmoke": {
+    "passed": 2,
+    "total": 2,
+    "roomsPerBackend": 3,
+    "playersPerRoom": 10,
+    "backends": [
+      "json",
+      "sqlite"
+    ]
+  },
+  "javascriptSyntax": "passed",
+  "typescriptStrictBuild": "passed",
+  "systemdUnitVerification": "passed",
+  "phaseEstimates": {
+    "F01_game_development": 99,
+    "F02_stabilization": 100,
+    "F03_production": 98
+  },
+  "overallEqualWeightPlanningEstimate": 99,
+  "formalPhaseAcceptance": "0/3",
+  "notVerified": [
+    "full React migration/final visual acceptance",
+    "hosted browser acceptance",
+    "Docker/Compose image build and runtime on target",
+    "hosted CI execution",
+    "public HTTPS staging",
+    "physical Android/iOS acceptance",
+    "60-120 minute external soak",
+    "independent security review",
+    "formal production sign-off"
+  ],
+  "releaseStatus": "private release candidate; not production v1.0.0"
+}

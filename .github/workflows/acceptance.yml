@@ -1,0 +1,166 @@
+name: Release acceptance
+on: [push, pull_request, workflow_dispatch, workflow_call]
+permissions:
+  contents: read
+concurrency:
+  group: acceptance-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify strict TypeScript and committed browser modules
+        run: |
+          npm run lock:verify
+          npm ci --include=dev --no-audit --no-fund
+          npm run build:types
+          git diff --exit-code -- public/
+      - name: Run static checks and release preflight
+        run: |
+          set -o pipefail
+          npm run check
+          mkdir -p artifacts/preflight
+          npm run preflight | tee artifacts/preflight/preflight.log
+      - name: Upload preflight evidence
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-preflight-evidence
+          path: artifacts/preflight/
+          if-no-files-found: error
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked dependencies
+        run: npm ci --include=dev --no-audit --no-fund
+      - name: Run isolated regression shard
+        env:
+          TEST_SHARD_INDEX: ${{ matrix.shard }}
+          TEST_SHARD_COUNT: 6
+          TEST_CONCURRENCY: 2
+          TEST_CASE_TIMEOUT_MS: 90000
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/regression
+          npm run test:shard 2>&1 | tee artifacts/regression/shard-${{ matrix.shard }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regression-shard-${{ matrix.shard }}
+          path: artifacts/regression/
+          if-no-files-found: error
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        players: [5, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build React production bundle
+        run: npm run lock:verify && npm ci --include=dev --no-audit --no-fund && npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Verify responsive mobile layout
+        run: |
+          mkdir -p reports/browser/${{ matrix.players }}
+          set -o pipefail
+          python -u deploy/mobile-layout-fixture.py 2>&1 | tee reports/browser/${{ matrix.players }}/mobile-layout.log
+      - name: Run browser acceptance and capture diagnostics
+        run: |
+          mkdir -p reports/browser/${{ matrix.players }}
+          set -o pipefail
+          python -u deploy/browser-acceptance.py --players ${{ matrix.players }} --output reports/browser/${{ matrix.players }} --require-react 2>&1 | tee reports/browser/${{ matrix.players }}/acceptance.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-evidence-${{ matrix.players }}-players
+          path: reports/browser/${{ matrix.players }}
+          if-no-files-found: error
+  docker:
+    env:
+      TRUSTED_PROXY_IPS: 127.0.0.1
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate production Compose configuration
+        run: docker compose config --quiet
+      - name: Build and start hardened production stack
+        run: docker compose up --build -d --wait --wait-timeout 120
+      - name: Run HTTP, security and authenticated gameplay acceptance
+        run: |
+          npm run smoke -- http://127.0.0.1:3000
+          npm run production:acceptance -- http://127.0.0.1:3000
+          npm run production:gameplay -- http://127.0.0.1:3000 5
+          npm run production:gameplay -- http://127.0.0.1:3000 15
+      - name: Verify persistent session after container replacement
+        run: CI_CONTAINER_RECOVERY=true node deploy/container-recovery-acceptance.mjs
+      - name: Capture Docker diagnostics
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p artifacts/docker
+          docker compose ps --all > artifacts/docker/ps.txt 2>&1 || true
+          docker compose logs --no-color > artifacts/docker/compose.log 2>&1 || true
+          docker compose images > artifacts/docker/images.txt 2>&1 || true
+          cid="$(docker compose ps -q werewolf 2>/dev/null || true)"
+          if [ -n "$cid" ]; then docker inspect "$cid" > artifacts/docker/container-inspect.json 2>&1 || true; fi
+      - name: Upload Docker diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: docker-acceptance-diagnostics
+          path: artifacts/docker
+          if-no-files-found: warn
+      - name: Tear down Docker stack
+        if: always()
+        run: docker compose down -v --remove-orphans || true
+  local-https:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install local proxy test dependencies
+        run: sudo apt-get update && sudo apt-get install -y nginx openssl
+      - name: Verify production SQLite through real HTTPS and SSE proxy
+        run: |
+          mkdir -p reports
+          set -o pipefail
+          python deploy/local-https-acceptance.py 2>&1 | tee reports/local-https-acceptance.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-https-evidence
+          path: reports/local-https-acceptance.txt
+          if-no-files-found: warn

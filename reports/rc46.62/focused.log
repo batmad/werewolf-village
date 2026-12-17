@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 1 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.681923
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 2 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.124098
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 3 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 0.338042
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 4 - invalid dimensions are rejected
+  ---
+  duration_ms: 1.43348
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 5 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.158684
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 6 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.16506
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 7 - empty samples are represented safely
+  ---
+  duration_ms: 0.801123
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 8 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.361607
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 9 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.229888
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 10 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.256038
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 73.205778

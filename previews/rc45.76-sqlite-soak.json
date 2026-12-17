@@ -1,0 +1,78 @@
+{
+  "runtime": "v22.16.0",
+  "backend": "sqlite",
+  "rooms": 2,
+  "playersPerRoom": 8,
+  "totalPlayers": 16,
+  "sseStreams": 16,
+  "activeWindowMs": 30146,
+  "movementRounds": 182,
+  "movementRequests": 2912,
+  "movementsWithCoordinateChange": 2912,
+  "movementLatencyP95Ms": 12.87,
+  "serverCpuMs": 2535,
+  "serverCpuPercent": 8.41,
+  "serverHeapStartMiB": 8.66,
+  "serverHeapEndMiB": 8.42,
+  "serverHeapDeltaMiB": -0.24,
+  "serverRssMiB": 74.42,
+  "sseDataPackets": 2984,
+  "uniquePlayersWithSseSnapshot": 16,
+  "roomIsolation": "passed",
+  "rolePrivacy": "passed",
+  "allPlayersConnected": true,
+  "heapSamples": [
+    {
+      "elapsedMs": 5,
+      "heapBeforeGcMiB": 8.68,
+      "heapAfterGcMiB": 7.39,
+      "rssMiB": 42.65,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 5141,
+      "heapBeforeGcMiB": 13.28,
+      "heapAfterGcMiB": 7.63,
+      "rssMiB": 59.15,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 10152,
+      "heapBeforeGcMiB": 12.49,
+      "heapAfterGcMiB": 7.86,
+      "rssMiB": 61.95,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 15157,
+      "heapBeforeGcMiB": 16.63,
+      "heapAfterGcMiB": 8.03,
+      "rssMiB": 77.57,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 20163,
+      "heapBeforeGcMiB": 16.89,
+      "heapAfterGcMiB": 8.19,
+      "rssMiB": 76.82,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 25146,
+      "heapBeforeGcMiB": 17.81,
+      "heapAfterGcMiB": 8.18,
+      "rssMiB": 77.45,
+      "gcExecuted": true
+    },
+    {
+      "elapsedMs": 30142,
+      "heapBeforeGcMiB": 17.59,
+      "heapAfterGcMiB": 8.24,
+      "rssMiB": 74.42,
+      "gcExecuted": true
+    }
+  ],
+  "postGcHeapRangeMiB": 0.85,
+  "postGcHeapDriftMiB": 0.85,
+  "postGcHeapSlopeMiBPerMinute": 1.692
+}

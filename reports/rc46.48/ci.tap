@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.13213
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.167273
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.127142
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.142114
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.255025
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.232091
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.203257
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.147843
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.418031
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.458572
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.260053
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.204328
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 13 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.156776
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67.467491

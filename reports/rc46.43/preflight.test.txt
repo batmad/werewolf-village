@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: release preflight passes packaged source
+ok 1 - release preflight passes packaged source
+  ---
+  duration_ms: 59.434486
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 2 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 173.089958
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 3 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 47.16653
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 4 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 121.102441
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 5 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 126.095987
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 6 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 45.378826
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 7 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 65.521519
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 8 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 64.198949
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 9 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 45.503995
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 10 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 81.705793
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 968.458294

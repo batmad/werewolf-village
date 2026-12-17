@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 1 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.299461
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 2 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.571883
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 3 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.39085
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 4 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.303688
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.630238

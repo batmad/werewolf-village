@@ -1,0 +1,7 @@
+# RC47.01 — Feature freeze closure (implementation only)
+
+- Closed two named UI ownership items from RC47.00: SaveConfig React component subscribes to shared config validity, and the React chat composer reads/writes shared chat visibility. Legacy fallback retained. Both TypeScript and distributed chat source updated manually; compilation deferred. Lobby adapter clears validity on destruction. Browser acceptance now requires saveHost React marker.
+- Docker and hosted browser workflows now require package-lock.json and use npm ci. This deliberately fails closed until the real lockfile is generated and committed using the existing dependency-lock workflow. No synthetic lockfile, registry retry, hosted run or deployment in this batch.
+- Fixed remaining-task inventory from previous checkpoint: save state and chat visibility implemented; actual lockfile outstanding (0/3 to 2/3 source closure, 66.67%). Artwork sign-off and full React runtime parity remain outstanding; no new art changes. Historical F01 99%, F02 local 100%, F03 98%, overall 99% unchanged; formal acceptance 0/6, production NO-GO.
+- No application tests, compilation, bundling, runtime debugging or visual acceptance executed per development-first instruction. Next: obtain real lockfile in network-enabled environment; review source freeze and run consolidated acceptance when authorized. Do not inflate historical estimates.
+

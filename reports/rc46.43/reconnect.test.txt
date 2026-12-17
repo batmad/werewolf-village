@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: reconnect delay grows exponentially with bounded jitter
+ok 1 - reconnect delay grows exponentially with bounded jitter
+  ---
+  duration_ms: 2.231599
+  type: 'test'
+  ...
+# Subtest: reconnect delay is capped and tolerates invalid attempt values
+ok 2 - reconnect delay is capped and tolerates invalid attempt values
+  ---
+  duration_ms: 0.321405
+  type: 'test'
+  ...
+# Subtest: short-lived SSE connections do not reset reconnect backoff
+ok 3 - short-lived SSE connections do not reset reconnect backoff
+  ---
+  duration_ms: 2.600217
+  type: 'test'
+  ...
+# Subtest: stable connection reset rejects invalid and backwards timestamps
+ok 4 - stable connection reset rejects invalid and backwards timestamps
+  ---
+  duration_ms: 0.312131
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts delta-seconds and caps excessive server delays
+ok 5 - Retry-After accepts delta-seconds and caps excessive server delays
+  ---
+  duration_ms: 0.315567
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts HTTP dates and clamps past dates to zero
+ok 6 - Retry-After accepts HTTP dates and clamps past dates to zero
+  ---
+  duration_ms: 0.205911
+  type: 'test'
+  ...
+# Subtest: Retry-After rejects malformed headers and invalid clock inputs
+ok 7 - Retry-After rejects malformed headers and invalid clock inputs
+  ---
+  duration_ms: 0.308966
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.708735

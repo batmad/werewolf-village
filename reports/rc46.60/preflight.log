@@ -1,0 +1,5 @@
+
+> werewolf-village@1.0.0-rc.46.60 preflight
+> node deploy/preflight.mjs
+
+32/32 release checks passed

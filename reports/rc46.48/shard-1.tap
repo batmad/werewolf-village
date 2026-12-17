@@ -1,0 +1,331 @@
+Running shard 1/6: 16/94 test files
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.33182
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.303257
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.31197
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.263307
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.540055
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.623591
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 7 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 20.7228
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 8 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.893478
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 9 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 0.433173
+  type: 'test'
+  ...
+# Subtest: walking frames depend on distance, not absolute clock
+ok 10 - walking frames depend on distance, not absolute clock
+  ---
+  duration_ms: 1.508737
+  type: 'test'
+  ...
+# Subtest: zone changes and large jumps snap immediately
+ok 11 - zone changes and large jumps snap immediately
+  ---
+  duration_ms: 9.726528
+  type: 'test'
+  ...
+# Subtest: elimination and settled players stop walking
+ok 12 - elimination and settled players stop walking
+  ---
+  duration_ms: 0.52358
+  type: 'test'
+  ...
+# Subtest: departed players and invalid coordinates are removed from cache
+ok 13 - departed players and invalid coordinates are removed from cache
+  ---
+  duration_ms: 0.274695
+  type: 'test'
+  ...
+# Subtest: Cupid victory requires reciprocal living-player bonds
+ok 14 - Cupid victory requires reciprocal living-player bonds
+  ---
+  duration_ms: 5.842396
+  type: 'test'
+  ...
+# Subtest: reciprocal Cupid pair wins when exactly the two bonded players remain
+ok 15 - reciprocal Cupid pair wins when exactly the two bonded players remain
+  ---
+  duration_ms: 0.35164
+  type: 'test'
+  ...
+# Subtest: Cupid pair does not win while a third player remains alive
+ok 16 - Cupid pair does not win while a third player remains alive
+  ---
+  duration_ms: 0.288195
+  type: 'test'
+  ...
+# Subtest: one surviving Cupid partner does not trigger couple victory
+ok 17 - one surviving Cupid partner does not trigger couple victory
+  ---
+  duration_ms: 0.279071
+  type: 'test'
+  ...
+# (node:18748) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite backup round trip preserves entire snapshot and refuses overwrite
+ok 18 - SQLite backup round trip preserves entire snapshot and refuses overwrite
+  ---
+  duration_ms: 56.959451
+  type: 'test'
+  ...
+# Subtest: backup rejects missing database and empty snapshot without creating output
+ok 19 - backup rejects missing database and empty snapshot without creating output
+  ---
+  duration_ms: 16.915034
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 20 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 1.549488
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 21 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.223468
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 22 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.394946
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 23 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.413354
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 24 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.285952
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 70
+# 90 state requests p95 ms: 121
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 25 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 5546.806763
+  type: 'test'
+  ...
+# (node:19317) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 139
+# 90 state requests p95 ms: 34
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 26 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 470.893113
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 27 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 205.94592
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 28 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.524761
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 29 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.375947
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 30 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 2.055171
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 31 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.956072
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 32 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 594.882422
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 33 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 19.534657
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 34 - expired window resets the counter
+  ---
+  duration_ms: 1.376758
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 35 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.315226
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 36 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.228145
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 37 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 8.953912
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 38 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.439252
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 39 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 50.403147
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 40 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.367214
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 41 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 1.061271
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 42 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.937675
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 43 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.390139
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 44 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.469248
+  type: 'test'
+  ...
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+ok 45 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 92.770129
+  type: 'test'
+  ...
+# Subtest: expired phase remains unpublished while storage fails, commits exactly once after recovery
+ok 46 - expired phase remains unpublished while storage fails, commits exactly once after recovery
+  ---
+  duration_ms: 1216.313256
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 47 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 430.53955
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 48 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 19.542389
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 49 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 10.741299
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 50 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.459143
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 51 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.277108
+  type: 'test'
+  ...
+# Subtest: API rejects non-string names, room codes, passwords and chat payloads
+ok 52 - API rejects non-string names, room codes, passwords and chat payloads
+  ---
+  duration_ms: 208.546766
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7130.892996

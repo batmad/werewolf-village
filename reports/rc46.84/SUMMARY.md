@@ -1,0 +1,1 @@
+RC46.84: direct full regression 426/426 passed in 32.389 s, zero failed/cancelled/skipped/TODO; focused 21/21; preflight 32/32; strict TypeScript passed. Prior RC46.84 two-match attempt partial (1/2), before parser patch. React, artwork, external deployment and endurance remain unverified. Historical estimate 99%, formal acceptance 0/3, production NO-GO.

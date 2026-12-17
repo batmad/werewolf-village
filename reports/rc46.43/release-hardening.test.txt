@@ -1,0 +1,42 @@
+TAP version 13
+# Subtest: request byte limit rejects oversized multibyte JSON
+ok 1 - request byte limit rejects oversized multibyte JSON
+  ---
+  duration_ms: 121.990586
+  type: 'test'
+  ...
+# Subtest: split UTF-8 bytes retain player name
+ok 2 - split UTF-8 bytes retain player name
+  ---
+  duration_ms: 169.220424
+  type: 'test'
+  ...
+# Subtest: health reports degraded storage and recovers after a successful retry
+ok 3 - health reports degraded storage and recovers after a successful retry
+  ---
+  duration_ms: 1464.597495
+  type: 'test'
+  ...
+# (node:3539) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: failed durable join and leave roll back sessions and persisted snapshot
+ok 4 - failed durable join and leave roll back sessions and persisted snapshot
+  ---
+  duration_ms: 1393.233844
+  type: 'test'
+  ...
+# Subtest: SQLite write lock rolls back join and leave, recovers durable snapshot
+ok 5 - SQLite write lock rolls back join and leave, recovers durable snapshot
+  ---
+  duration_ms: 1401.514119
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4645.364051

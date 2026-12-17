@@ -1,0 +1,214 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 3.045378
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.276147
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.266262
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.243207
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.426344
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.297269
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.284629
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.19857
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.542028
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.64875
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.317289
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.229487
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 13 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 184.423587
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 14 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 138.925715
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 15 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 104.205787
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 16 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 110.763795
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 17 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 129.808003
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 18 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 174.692928
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 19 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 126.321961
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 20 - release preflight passes packaged source
+  ---
+  duration_ms: 72.685706
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 21 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 102.316781
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 22 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 108.487072
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 23 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 83.904995
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 24 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 93.525587
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 25 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 75.914652
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 26 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 92.029737
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 27 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 84.036289
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 28 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 43.444195
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 29 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 64.006867
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 30 - stale match identifier rejected
+  ---
+  duration_ms: 244.026239
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 31 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 156.926254
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 32 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 180.487453
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 33 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 156.743303
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 34 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4179.841124
+  type: 'test'
+  ...
+1..34
+# tests 34
+# suites 0
+# pass 34
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5143.930151

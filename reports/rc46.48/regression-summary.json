@@ -1,0 +1,88 @@
+{
+  "version": "RC46.48",
+  "method": "5 aggregate shards plus 16 individual files for shard 3; CI contract added before shard 1 and 2; shards 4\u20136 ran before CI-only change",
+  "total_passed": 366,
+  "shards": [
+    {
+      "shard": 1,
+      "tests": 52,
+      "pass": 52,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/shard-1.tap"
+      ]
+    },
+    {
+      "shard": 2,
+      "tests": 73,
+      "pass": 73,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/shard-2.tap"
+      ]
+    },
+    {
+      "shard": 3,
+      "tests": 44,
+      "pass": 44,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/individual/animation.test.js.tap",
+        "reports/rc46.48/individual/beta.test.js.tap",
+        "reports/rc46.48/individual/concurrency.test.js.tap",
+        "reports/rc46.48/individual/deployment-storage.test.js.tap",
+        "reports/rc46.48/individual/interior.test.js.tap",
+        "reports/rc46.48/individual/lobby-start-guidance.test.js.tap",
+        "reports/rc46.48/individual/multiplayer-sync.test.js.tap",
+        "reports/rc46.48/individual/production-acceptance.test.js.tap",
+        "reports/rc46.48/individual/production-startup.test.js.tap",
+        "reports/rc46.48/individual/recovery.test.js.tap",
+        "reports/rc46.48/individual/role-permissions.test.js.tap",
+        "reports/rc46.48/individual/security.test.js.tap",
+        "reports/rc46.48/individual/snapshot.test.js.tap",
+        "reports/rc46.48/individual/static-path-security.test.js.tap",
+        "reports/rc46.48/individual/targeting.test.js.tap",
+        "reports/rc46.48/individual/full-match.retry.tap"
+      ]
+    },
+    {
+      "shard": 4,
+      "tests": 62,
+      "pass": 62,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/shard-4.tap"
+      ]
+    },
+    {
+      "shard": 5,
+      "tests": 62,
+      "pass": 62,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/shard-5.tap"
+      ]
+    },
+    {
+      "shard": 6,
+      "tests": 73,
+      "pass": 73,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "evidence": [
+        "reports/rc46.48/shard-6.tap"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: complete endurance evidence is accepted
+ok 1 - complete endurance evidence is accepted
+  ---
+  duration_ms: 1.773688
+  type: 'test'
+  ...
+# Subtest: short or incomplete run is rejected
+ok 2 - short or incomplete run is rejected
+  ---
+  duration_ms: 0.875928
+  type: 'test'
+  ...
+# Subtest: manual hosted workflow runs and verifies endurance and retains evidence
+ok 3 - manual hosted workflow runs and verifies endurance and retains evidence
+  ---
+  duration_ms: 0.558821
+  type: 'test'
+  ...
+# Subtest: elapsed duration alone cannot substitute for 60 minutes of memory observations
+ok 4 - elapsed duration alone cannot substitute for 60 minutes of memory observations
+  ---
+  duration_ms: 0.533302
+  type: 'test'
+  ...
+# Subtest: null memory sample is rejected
+ok 5 - null memory sample is rejected
+  ---
+  duration_ms: 1.587147
+  type: 'test'
+  ...
+# Subtest: endurance rejects another release version
+ok 6 - endurance rejects another release version
+  ---
+  duration_ms: 0.236967
+  type: 'test'
+  ...
+# Subtest: endurance requires unique match IDs and per-player packet evidence
+ok 7 - endurance requires unique match IDs and per-player packet evidence
+  ---
+  duration_ms: 1.125183
+  type: 'test'
+  ...
+# Subtest: endurance rejects excessive retained heap or peak RSS
+ok 8 - endurance rejects excessive retained heap or peak RSS
+  ---
+  duration_ms: 0.648195
+  type: 'test'
+  ...
+# Subtest: roster preserves host, readiness and offline labels as plain text
+ok 9 - roster preserves host, readiness and offline labels as plain text
+  ---
+  duration_ms: 1.883904
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 75.238902

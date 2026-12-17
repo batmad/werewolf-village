@@ -1,0 +1,51 @@
+[Unit]
+Description=Werewolf Village production server
+Documentation=file:/opt/werewolf/DEPLOYMENT.md
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=werewolf
+Group=werewolf
+WorkingDirectory=/opt/werewolf
+Environment=NODE_ENV=production
+Environment=WEREWOLF_REQUIRE_REACT=true
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+Environment=STATE_BACKEND=sqlite
+Environment=STATE_FILE=/var/lib/werewolf/sessions.sqlite
+# Assumes Nginx runs on this same host. If the proxy is elsewhere/containerized,
+# replace this with its exact TCP peer IP as observed by the Node service.
+Environment=TRUSTED_PROXY_IPS=127.0.0.1
+UMask=0077
+StateDirectory=werewolf
+StateDirectoryMode=0700
+ExecStartPre=/usr/bin/env node /opt/werewolf/deploy/production-preflight.mjs
+ExecStart=/usr/bin/env node /opt/werewolf/server.js
+Restart=on-failure
+RestartSec=3
+KillSignal=SIGTERM
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+ProcSubset=pid
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+SystemCallArchitectures=native
+ReadWritePaths=/var/lib/werewolf
+
+[Install]
+WantedBy=multi-user.target

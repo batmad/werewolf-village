@@ -1,0 +1,9 @@
+# Replace the hostname with your DuckDNS name before installing this file.
+# Caddy obtains and renews a publicly trusted HTTPS certificate automatically.
+werewolf-village.duckdns.org {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:3000 {
+        # The app trusts only the host-local Caddy peer and uses X-Real-IP for per-client rate limits.
+        header_up X-Real-IP {remote_host}
+    }
+}

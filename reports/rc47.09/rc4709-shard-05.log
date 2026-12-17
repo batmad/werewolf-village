@@ -1,0 +1,243 @@
+Running shard 5/6: 18/107 test files
+TAP version 13
+# Subtest: known API endpoints reject unsupported methods with an Allow header
+ok 1 - known API endpoints reject unsupported methods with an Allow header
+  ---
+  duration_ms: 187.796205
+  type: 'test'
+  ...
+# Subtest: unknown API namespace paths never fall through to static file serving
+ok 2 - unknown API namespace paths never fall through to static file serving
+  ---
+  duration_ms: 124.886113
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+ok 3 - invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+  ---
+  duration_ms: 101.579678
+  type: 'test'
+  ...
+# Subtest: late React adapter receives current rows only; reset and destroy release private messages
+ok 4 - late React adapter receives current rows only; reset and destroy release private messages
+  ---
+  duration_ms: 2.472265
+  type: 'test'
+  ...
+# Subtest: room configuration rejects malformed objects and invalid role counts
+ok 5 - room configuration rejects malformed objects and invalid role counts
+  ---
+  duration_ms: 157.978092
+  type: 'test'
+  ...
+# Subtest: room configuration enforces player and timer boundaries
+ok 6 - room configuration enforces player and timer boundaries
+  ---
+  duration_ms: 109.106427
+  type: 'test'
+  ...
+# Subtest: room configuration rejects coerced role and timer values
+ok 7 - room configuration rejects coerced role and timer values
+  ---
+  duration_ms: 86.366757
+  type: 'test'
+  ...
+# Subtest: SQLite startup refuses unmigrated legacy data
+ok 8 - SQLite startup refuses unmigrated legacy data
+  ---
+  duration_ms: 89.993445
+  type: 'test'
+  ...
+# Subtest: deployment templates select SQLite and include migration utility
+ok 9 - deployment templates select SQLite and include migration utility
+  ---
+  duration_ms: 0.290435
+  type: 'test'
+  ...
+# (node:3440) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite startup refuses an existing empty database beside legacy data
+ok 10 - SQLite startup refuses an existing empty database beside legacy data
+  ---
+  duration_ms: 85.040234
+  type: 'test'
+  ...
+# (node:3484) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite backup round trip preserves entire snapshot and refuses overwrite
+ok 11 - SQLite backup round trip preserves entire snapshot and refuses overwrite
+  ---
+  duration_ms: 33.015234
+  type: 'test'
+  ...
+# Subtest: backup rejects missing database and empty snapshot without creating output
+ok 12 - backup rejects missing database and empty snapshot without creating output
+  ---
+  duration_ms: 9.814768
+  type: 'test'
+  ...
+# Subtest: HUD handoff transfers only current text and skips duplicate updates
+ok 13 - HUD handoff transfers only current text and skips duplicate updates
+  ---
+  duration_ms: 3.511923
+  type: 'test'
+  ...
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 14 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.86752
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 15 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.140381
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 16 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 0.348051
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 17 - invalid dimensions are rejected
+  ---
+  duration_ms: 0.942092
+  type: 'test'
+  ...
+# (node:3557) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: offline migration preserves source and complete snapshot; refuses overwrite
+ok 18 - offline migration preserves source and complete snapshot; refuses overwrite
+  ---
+  duration_ms: 10.813083
+  type: 'test'
+  ...
+# Subtest: invalid snapshot does not create destination
+ok 19 - invalid snapshot does not create destination
+  ---
+  duration_ms: 0.89416
+  type: 'test'
+  ...
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 20 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 12.871462
+  type: 'test'
+  ...
+# Subtest: production gameplay acceptance passes against a live application
+ok 21 - production gameplay acceptance passes against a live application
+  ---
+  duration_ms: 544.996082
+  type: 'test'
+  ...
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 22 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 254.407763
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 23 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 116.990862
+  type: 'test'
+  ...
+# Subtest: complete positive regression evidence accepted
+ok 24 - complete positive regression evidence accepted
+  ---
+  duration_ms: 0.977344
+  type: 'test'
+  ...
+# Subtest: empty or duplicate summaries rejected
+ok 25 - empty or duplicate summaries rejected
+  ---
+  duration_ms: 0.216354
+  type: 'test'
+  ...
+# Subtest: todo and interrupted regression rejected
+ok 26 - todo and interrupted regression rejected
+  ---
+  duration_ms: 0.830304
+  type: 'test'
+  ...
+# Subtest: server enforces role-specific night abilities and target restrictions
+ok 27 - server enforces role-specific night abilities and target restrictions
+  ---
+  duration_ms: 20344.065555
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 28 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 154.032279
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 29 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 166.406251
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 30 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4108.288488
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 31 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 135.798605
+  type: 'test'
+  ...
+# Subtest: non-durable daytime movement invalidates SSE snapshot revision
+ok 32 - non-durable daytime movement invalidates SSE snapshot revision
+  ---
+  duration_ms: 14301.283025
+  type: 'test'
+  ...
+# (node:3809) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: json snapshot survives close and reopen
+ok 33 - json snapshot survives close and reopen
+  ---
+  duration_ms: 5.434022
+  type: 'test'
+  ...
+# Subtest: sqlite snapshot survives close and reopen
+ok 34 - sqlite snapshot survives close and reopen
+  ---
+  duration_ms: 9.401519
+  type: 'test'
+  ...
+# Subtest: new SQLite file is private on POSIX even under permissive umask
+ok 35 - new SQLite file is private on POSIX even under permissive umask
+  ---
+  duration_ms: 8.919176
+  type: 'test'
+  ...
+# Subtest: JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+ok 36 - JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+  ---
+  duration_ms: 4.599112
+  type: 'test'
+  ...
+# (node:3820) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 37 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 472.501357
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20902.017131

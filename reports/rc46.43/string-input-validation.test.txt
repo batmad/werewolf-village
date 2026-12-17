@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: API rejects non-string names, room codes, passwords and chat payloads
+ok 1 - API rejects non-string names, room codes, passwords and chat payloads
+  ---
+  duration_ms: 151.893634
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 230.484422

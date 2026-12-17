@@ -1,0 +1,29 @@
+{
+  "release": "1.0.0-rc.47.15",
+  "dependencyLock": {"status": "passed", "packages": 31},
+  "frozenBuild": {"status": "passed", "files": 61},
+  "syntaxCheck": {"status": "passed"},
+  "releasePreflight": {"status": "passed", "checks": 32},
+  "focusedTests": {"status": "passed", "tests": 47, "failed": 0, "skipped": 0},
+  "workflowYaml": {"status": "passed", "files": 5},
+  "shellSyntax": {"status": "passed", "scripts": 4},
+  "duckdnsPythonSyntax": {"status": "passed"},
+  "regression": {
+    "status": "incomplete",
+    "shard1": {"status": "passed", "tests": 73, "passed": 73},
+    "shard2": {"status": "interrupted", "reportedCasesBeforeExecutionLimit": 48},
+    "shards3to6": "not run",
+    "note": "No RC47.15 full-regression pass is claimed. RC47.14 historical baseline was 459/459."
+  },
+  "externalAcceptance": {
+    "oracleVm": "not provisioned",
+    "githubRepository": "not created; bootstrap script ready",
+    "hostedActions": "not executed",
+    "dockerArm64Runtime": "not executed; Docker CLI unavailable in packaging environment",
+    "duckdnsHttps": "not deployed",
+    "publicStaging": "not deployed",
+    "visualSignoff": "pending",
+    "independentSecurityReview": "pending"
+  },
+  "productionDecision": "NO-GO"
+}

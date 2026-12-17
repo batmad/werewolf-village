@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: known API endpoints reject unsupported methods with an Allow header
+ok 1 - known API endpoints reject unsupported methods with an Allow header
+  ---
+  duration_ms: 163.769439
+  type: 'test'
+  ...
+# Subtest: unknown API namespace paths never fall through to static file serving
+ok 2 - unknown API namespace paths never fall through to static file serving
+  ---
+  duration_ms: 140.118653
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+ok 3 - invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+  ---
+  duration_ms: 129.083901
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 4 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 175.018252
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 5 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 139.606017
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 6 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 121.038787
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 7 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 110.486216
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 8 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 153.601455
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 9 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 143.046951
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 10 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 111.649566
+  type: 'test'
+  ...
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 11 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 285.410539
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 12 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 109.051543
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 13 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 179.545369
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 14 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 182.184014
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 15 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4166.666921
+  type: 'test'
+  ...
+# Subtest: authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+ok 16 - authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+  ---
+  duration_ms: 1028.754771
+  type: 'test'
+  ...
+# Subtest: static file server refuses symlinks that resolve outside public root
+ok 17 - static file server refuses symlinks that resolve outside public root
+  ---
+  duration_ms: 197.841384
+  type: 'test'
+  ...
+# Subtest: static server still serves files inside public root
+ok 18 - static server still serves files inside public root
+  ---
+  duration_ms: 120.384975
+  type: 'test'
+  ...
+# Subtest: static file server rejects encoded traversal attempts without exposing outside files
+ok 19 - static file server rejects encoded traversal attempts without exposing outside files
+  ---
+  duration_ms: 96.596402
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5062.556635

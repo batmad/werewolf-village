@@ -1,0 +1,3 @@
+320x568: PASS {'formBottom': 317, 'chatBottom': 328, 'chatTop': 124, 'exitHeight': 44, 'hudTop': 338}
+390x844: PASS {'formBottom': 593, 'chatBottom': 604, 'chatTop': 400, 'exitHeight': 44, 'hudTop': 614}
+844x390: PASS {'formBottom': 243, 'chatBottom': 250, 'chatTop': 54, 'exitHeight': 44, 'hudTop': 264}

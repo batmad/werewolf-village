@@ -1,0 +1,144 @@
+TAP version 13
+# (node:1981) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: backup/restore preserves json -> json state
+ok 1 - backup/restore preserves json -> json state
+  ---
+  duration_ms: 12.323906
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves json -> sqlite state
+ok 2 - backup/restore preserves json -> sqlite state
+  ---
+  duration_ms: 34.359144
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> json state
+ok 3 - backup/restore preserves sqlite -> json state
+  ---
+  duration_ms: 10.011246
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> sqlite state
+ok 4 - backup/restore preserves sqlite -> sqlite state
+  ---
+  duration_ms: 20.090375
+  type: 'test'
+  ...
+# Subtest: backup refuses to overwrite an existing destination
+ok 5 - backup refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.107952
+  type: 'test'
+  ...
+# Subtest: restore rejects malformed backup and does not create destination
+ok 6 - restore rejects malformed backup and does not create destination
+  ---
+  duration_ms: 7.676362
+  type: 'test'
+  ...
+# Subtest: restore refuses to overwrite an existing destination
+ok 7 - restore refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.223196
+  type: 'test'
+  ...
+# Subtest: backup rejects duplicate room, player, action and session identifiers without creating an artifact
+ok 8 - backup rejects duplicate room, player, action and session identifiers without creating an artifact
+  ---
+  duration_ms: 19.057817
+  type: 'test'
+  ...
+# Subtest: backup rejects a corrupt SQLite database and does not create a backup artifact
+ok 9 - backup rejects a corrupt SQLite database and does not create a backup artifact
+  ---
+  duration_ms: 1.395997
+  type: 'test'
+  ...
+# Subtest: restore rejects duplicate session tokens and preserves destination absence
+ok 10 - restore rejects duplicate session tokens and preserves destination absence
+  ---
+  duration_ms: 0.962573
+  type: 'test'
+  ...
+# Subtest: restore refuses to proceed when SQLite sidecar destination already exists
+ok 11 - restore refuses to proceed when SQLite sidecar destination already exists
+  ---
+  duration_ms: 5.011292
+  type: 'test'
+  ...
+# Subtest: backup rejects actions whose actor or target is missing from the room
+ok 12 - backup rejects actions whose actor or target is missing from the room
+  ---
+  duration_ms: 1.012709
+  type: 'test'
+  ...
+# Subtest: backup rejects a session whose player is absent from its room
+ok 13 - backup rejects a session whose player is absent from its room
+  ---
+  duration_ms: 0.70854
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects empty room, player and session identifiers
+ok 14 - snapshot validator rejects empty room, player and session identifiers
+  ---
+  duration_ms: 1.741718
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects room code, host and player identity mismatches
+ok 15 - snapshot validator rejects room code, host and player identity mismatches
+  ---
+  duration_ms: 2.091186
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects malformed session tokens and active client IDs
+ok 16 - snapshot validator rejects malformed session tokens and active client IDs
+  ---
+  duration_ms: 1.030986
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects invalid phase, round and role state
+ok 17 - snapshot validator rejects invalid phase, round and role state
+  ---
+  duration_ms: 15.17697
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects inconsistent room configuration and invalid timers
+ok 18 - snapshot validator rejects inconsistent room configuration and invalid timers
+  ---
+  duration_ms: 1.63072
+  type: 'test'
+  ...
+# Subtest: snapshot validator enforces singleton role limits and room occupancy
+ok 19 - snapshot validator enforces singleton role limits and room occupancy
+  ---
+  duration_ms: 2.543819
+  type: 'test'
+  ...
+# Subtest: snapshot validation indexes room players once for large multi-room session sets
+ok 20 - snapshot validation indexes room players once for large multi-room session sets
+  ---
+  duration_ms: 30.597949
+  type: 'test'
+  ...
+# Subtest: snapshot validator scopes session player references to the referenced room
+ok 21 - snapshot validator scopes session player references to the referenced room
+  ---
+  duration_ms: 0.415387
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects sessions that reference an unknown room
+ok 22 - snapshot validator rejects sessions that reference an unknown room
+  ---
+  duration_ms: 0.201484
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 365.128683

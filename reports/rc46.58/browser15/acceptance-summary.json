@@ -1,0 +1,7 @@
+{
+  "players": 15,
+  "status": "failed",
+  "stage": "browser navigation",
+  "error_type": "Error",
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:45631/\nCall log:\n  - navigating to \"http://127.0.0.1:45631/\", waiting until \"domcontentloaded\"\n"
+}

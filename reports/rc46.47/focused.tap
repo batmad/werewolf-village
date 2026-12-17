@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.479104
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.191369
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.508558
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.182595
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.340705
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.1984
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.209907
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.256307
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.468237
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.493004
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.296948
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.186622
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 13 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.477872
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 14 - expired window resets the counter
+  ---
+  duration_ms: 0.975793
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 15 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.133963
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 16 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.105669
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 17 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.402749
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 18 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.465332
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 19 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 4.120964
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 20 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.214334
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 21 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.377711
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 22 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.491573
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 23 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.233152
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 24 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.147092
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 25 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 128.473453
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 187.239616

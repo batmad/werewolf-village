@@ -1,0 +1,503 @@
+Running shard 1/6: 18/108 test files
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.38357
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.29789
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.256137
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.28504
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.566085
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.663112
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 7 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 11.82704
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 8 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.602521
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 9 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 0.511453
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 10 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 2.619287
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 11 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.31751
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 12 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 4.961707
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 13 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 0.283468
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 14 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.592696
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — json
+ok 15 - active match and authenticated sessions survive abrupt process kill — json
+  ---
+  duration_ms: 500.153617
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — sqlite
+ok 16 - active match and authenticated sessions survive abrupt process kill — sqlite
+  ---
+  duration_ms: 223.246958
+  type: 'test'
+  ...
+# Subtest: phase transition is emitted once for the same match
+ok 17 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 1.734922
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 18 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.424151
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 19 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 2.566828
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 20 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 0.209186
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 21 - unknown phases fall back safely
+  ---
+  duration_ms: 0.183327
+  type: 'test'
+  ...
+# Subtest: full match, isolation, vote, winner, rematch, host transfer
+ok 22 - full match, isolation, vote, winner, rematch, host transfer
+  ---
+  duration_ms: 30570.901859
+  type: 'test'
+  ...
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 23 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 276.988042
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 24 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 138.286413
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 25 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 3.129759
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 26 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 1.088204
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 27 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.711405
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 28 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.5625
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 29 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 1.083467
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 30 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 84.770743
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 31 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.528228
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 32 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.42381
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 33 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 1.475619
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 34 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.434487
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 35 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 169.459879
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 36 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.978731
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 37 - expired window resets the counter
+  ---
+  duration_ms: 1.204049
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 38 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.269077
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 39 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.242937
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 40 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.872548
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 41 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.281145
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 42 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 8.568417
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 43 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.246503
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 44 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.472394
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 45 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.521768
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 46 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.273093
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 47 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.208315
+  type: 'test'
+  ...
+# Subtest: release evidence index records commit context and sorted SHA-256 inventory
+ok 48 - release evidence index records commit context and sorted SHA-256 inventory
+  ---
+  duration_ms: 22.081564
+  type: 'test'
+  ...
+# Subtest: release evidence index rejects malformed commit identity
+ok 49 - release evidence index rejects malformed commit identity
+  ---
+  duration_ms: 2.076107
+  type: 'test'
+  ...
+# Subtest: release evidence index rejects empty collection and missing required artifact
+ok 50 - release evidence index rejects empty collection and missing required artifact
+  ---
+  duration_ms: 8.473283
+  type: 'test'
+  ...
+# Subtest: release evidence index rejects incomplete upstream job outcomes
+ok 51 - release evidence index rejects incomplete upstream job outcomes
+  ---
+  duration_ms: 12.578114
+  type: 'test'
+  ...
+# Subtest: release evidence index requires every declared artifact to contain evidence
+ok 52 - release evidence index requires every declared artifact to contain evidence
+  ---
+  duration_ms: 13.754553
+  type: 'test'
+  ...
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 53 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 2.619348
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 54 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.328126
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 55 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.286333
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 56 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.61554
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 57 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.398122
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 58 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.546075
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 59 - all presets pass the same server validator
+  ---
+  duration_ms: 0.567708
+  type: 'test'
+  ...
+# Subtest: HTTP security, invalid credentials, malformed body and duplicate streams
+ok 60 - HTTP security, invalid credentials, malformed body and duplicate streams
+  ---
+  duration_ms: 125.04428
+  type: 'test'
+  ...
+# Subtest: SSE reconnect churn is rate limited per authenticated session
+ok 61 - SSE reconnect churn is rate limited per authenticated session
+  ---
+  duration_ms: 4129.92352
+  type: 'test'
+  ...
+# Subtest: next view refresh is bounded by the next online expiry
+ok 62 - next view refresh is bounded by the next online expiry
+  ---
+  duration_ms: 0.747379
+  type: 'test'
+  ...
+# Subtest: next view refresh includes daytime emote expiry
+ok 63 - next view refresh includes daytime emote expiry
+  ---
+  duration_ms: 0.128314
+  type: 'test'
+  ...
+# Subtest: expired emotes and already-offline players do not schedule useless refreshes
+ok 64 - expired emotes and already-offline players do not schedule useless refreshes
+  ---
+  duration_ms: 0.302878
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 65 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.144139
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 66 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.252462
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 67 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.393945
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 68 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.201455
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 69 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 0.642551
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 70 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.21171
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 71 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.246693
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 72 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.187603
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 73 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.308977
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 74 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.308917
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 75 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 0.214645
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds empty data fields independently of character limits
+ok 76 - SSE parser bounds empty data fields independently of character limits
+  ---
+  duration_ms: 0.1259
+  type: 'test'
+  ...
+# Subtest: SSE parser resets data field budget after dispatch
+ok 77 - SSE parser resets data field budget after dispatch
+  ---
+  duration_ms: 0.130627
+  type: 'test'
+  ...
+# Subtest: snapshot deduplication preserves changes and heartbeat
+ok 78 - snapshot deduplication preserves changes and heartbeat
+  ---
+  duration_ms: 1.227605
+  type: 'test'
+  ...
+# Subtest: live SSE suppresses identical snapshots and delivers changed state
+ok 79 - live SSE suppresses identical snapshots and delivers changed state
+  ---
+  duration_ms: 985.336565
+  type: 'test'
+  ...
+# Subtest: heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+ok 80 - heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+  ---
+  duration_ms: 0.5225
+  type: 'test'
+  ...
+# Subtest: snapshot refresh is skipped until revision or timed boundary changes
+ok 81 - snapshot refresh is skipped until revision or timed boundary changes
+  ---
+  duration_ms: 0.261786
+  type: 'test'
+  ...
+# Subtest: heartbeat-only packet uses valid SSE line endings
+ok 82 - heartbeat-only packet uses valid SSE line endings
+  ---
+  duration_ms: 0.280855
+  type: 'test'
+  ...
+1..82
+# tests 82
+# suites 0
+# pass 82
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 30770.569505

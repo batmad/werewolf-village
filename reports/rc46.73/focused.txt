@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 2.576245
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.259318
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.481481
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.253379
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 5.575684
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.241001
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 7 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.309142
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 8 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 5.543411
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 9 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 31.219041
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 10 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 0.812386
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 11 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 2.183828
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 12 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.170545
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 13 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 6.125367
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 14 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 0.811865
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 15 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.756792
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 16 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 3.038798
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 17 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 1.000277
+  type: 'test'
+  ...
+# Subtest: obsolete success cannot update a new session
+ok 18 - obsolete success cannot update a new session
+  ---
+  duration_ms: 1.254588
+  type: 'test'
+  ...
+# Subtest: obsolete errors do not notify new session; current errors still notify
+ok 19 - obsolete errors do not notify new session; current errors still notify
+  ---
+  duration_ms: 1.306185
+  type: 'test'
+  ...
+# Subtest: frontend invalidates session on reconnect, takeover, expiry and manual exit
+ok 20 - frontend invalidates session on reconnect, takeover, expiry and manual exit
+  ---
+  duration_ms: 0.564024
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.620087

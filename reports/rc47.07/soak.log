@@ -1,0 +1,66 @@
+(node:29486) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Match 1/2 passed
+Match 2/2 passed
+{
+  "status": "passed",
+  "releaseVersion": "1.0.0-rc.47.06",
+  "matchEvidence": [
+    {
+      "matchId": "0ce24d008c56284243deaeab7b327ef920d30d5d6560cb8e",
+      "packets": [
+        6,
+        7,
+        7,
+        6,
+        7
+      ]
+    },
+    {
+      "matchId": "68e326f3d5f9c70c05d89b0d04c907b67735d163aa008772",
+      "packets": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "backend": "sqlite",
+  "requestedMatches": 2,
+  "completedMatches": 2,
+  "players": 5,
+  "sameServer": true,
+  "sameSessions": true,
+  "elapsedMs": 61338,
+  "ssePackets": [
+    12,
+    13,
+    13,
+    12,
+    13
+  ],
+  "heapSamples": [
+    {
+      "elapsedMs": 238.673056,
+      "heapAfterGcMiB": 6.960395812988281,
+      "rssMiB": 36.70703125
+    },
+    {
+      "elapsedMs": 30846.963309,
+      "heapAfterGcMiB": 7.337989807128906,
+      "rssMiB": 40.8125
+    },
+    {
+      "elapsedMs": 61335.708294000004,
+      "heapAfterGcMiB": 7.402000427246094,
+      "rssMiB": 42.15625
+    }
+  ],
+  "heapTrend": {
+    "postGcHeapRangeMiB": 0.44,
+    "postGcHeapDriftMiB": 0.44,
+    "postGcHeapSlopeMiBPerMinute": 0.434
+  }
+}

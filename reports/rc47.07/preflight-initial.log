@@ -1,0 +1,6 @@
+
+> werewolf-village@1.0.0-rc.47.07 preflight
+> node deploy/preflight.mjs
+
+FAIL release checkpoint version: README.md does not identify RC47.07 as current
+31/32 release checks passed

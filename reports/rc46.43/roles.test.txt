@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: wolf tie and abstention have no victim
+ok 1 - wolf tie and abstention have no victim
+  ---
+  duration_ms: 2.01981
+  type: 'test'
+  ...
+# Subtest: seer learns alignment; doctor prevents attack
+ok 2 - seer learns alignment; doctor prevents attack
+  ---
+  duration_ms: 0.257749
+  type: 'test'
+  ...
+# Subtest: bodyguard substitutes for victim
+ok 3 - bodyguard substitutes for victim
+  ---
+  duration_ms: 0.263898
+  type: 'test'
+  ...
+# Subtest: witch spends each potion once
+ok 4 - witch spends each potion once
+  ---
+  duration_ms: 0.717214
+  type: 'test'
+  ...
+# Subtest: hunter last shot triggers once on elimination
+ok 5 - hunter last shot triggers once on elimination
+  ---
+  duration_ms: 0.204178
+  type: 'test'
+  ...
+# Subtest: Cupid bonds players and cascades death
+ok 6 - Cupid bonds players and cascades death
+  ---
+  duration_ms: 0.166291
+  type: 'test'
+  ...
+# Subtest: Jester wins only by direct vote
+ok 7 - Jester wins only by direct vote
+  ---
+  duration_ms: 0.29823
+  type: 'test'
+  ...
+# Subtest: vote tie advances round; wolf parity wins
+ok 8 - vote tie advances round; wolf parity wins
+  ---
+  duration_ms: 0.299432
+  type: 'test'
+  ...
+# Subtest: last surviving lovers win; no survivors handled
+ok 9 - last surviving lovers win; no survivors handled
+  ---
+  duration_ms: 1.384801
+  type: 'test'
+  ...
+# Subtest: hunter shot can end the match after a vote elimination
+ok 10 - hunter shot can end the match after a vote elimination
+  ---
+  duration_ms: 0.365261
+  type: 'test'
+  ...
+# Subtest: mutual hunter targets resolve once without recursive elimination
+ok 11 - mutual hunter targets resolve once without recursive elimination
+  ---
+  duration_ms: 0.162806
+  type: 'test'
+  ...
+# Subtest: elimination cascades are iterative and handle long linked chains
+ok 12 - elimination cascades are iterative and handle long linked chains
+  ---
+  duration_ms: 21.633587
+  type: 'test'
+  ...
+# Subtest: cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+ok 13 - cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+  ---
+  duration_ms: 0.465623
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice on the same target
+ok 14 - doctor protection prevents bodyguard sacrifice on the same target
+  ---
+  duration_ms: 0.181494
+  type: 'test'
+  ...
+# Subtest: witch healing and doctor protection are both consumed when stacked
+ok 15 - witch healing and doctor protection are both consumed when stacked
+  ---
+  duration_ms: 0.156075
+  type: 'test'
+  ...
+# Subtest: witch poison resolves even when the same player is protected from wolf attack
+ok 16 - witch poison resolves even when the same player is protected from wolf attack
+  ---
+  duration_ms: 0.233072
+  type: 'test'
+  ...
+# Subtest: wolf attack and witch poison cascades do not eliminate a player twice
+ok 17 - wolf attack and witch poison cascades do not eliminate a player twice
+  ---
+  duration_ms: 0.170517
+  type: 'test'
+  ...
+# Subtest: terminal victory is idempotent and cannot be overwritten by later finish checks
+ok 18 - terminal victory is idempotent and cannot be overwritten by later finish checks
+  ---
+  duration_ms: 0.128344
+  type: 'test'
+  ...
+# Subtest: repeated win calls do not append duplicate terminal messages
+ok 19 - repeated win calls do not append duplicate terminal messages
+  ---
+  duration_ms: 0.119381
+  type: 'test'
+  ...
+# Subtest: terminal room rejects phase changes, eliminations and further advancement
+ok 20 - terminal room rejects phase changes, eliminations and further advancement
+  ---
+  duration_ms: 0.27826
+  type: 'test'
+  ...
+# Subtest: terminal victory clears obsolete pending actions
+ok 21 - terminal victory clears obsolete pending actions
+  ---
+  duration_ms: 0.103937
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 134.523501

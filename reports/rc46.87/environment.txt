@@ -1,0 +1,1 @@
+Node v22.16.0; npm 10.9.2; tsc available; Chromium available; Docker not found; npm view react failed EAI_AGAIN registry.npmjs.org; bundled local React 16.0.0 rejected.

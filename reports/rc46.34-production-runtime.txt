@@ -1,0 +1,13 @@
+RC46.34 Production SQLite runtime integration
+
+Automated test: tests/production-runtime-smoke.test.js
+Result: 1/1 passed.
+
+Verified:
+- Actual server starts with NODE_ENV=production and SQLite backend.
+- Persistent state path under /mnt/data (not an ephemeral runtime directory).
+- /live, /ready and /health each return HTTP 200.
+- SIGTERM initiates graceful shutdown and process exits with code 0.
+- SQLite database file remains present after shutdown.
+
+This is local runtime acceptance, not deployment on the final target host.

@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 1.385756
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.283174
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.187061
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.215933
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.359408
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.214241
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.478447
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.22684
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.530955
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.609323
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.388602
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.248022
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 13 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.205458
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 14 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.175563
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 15 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 1.008621
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 16 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.421852
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 17 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.103205
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance uses an isolated disposable Compose project
+ok 18 - local Docker acceptance uses an isolated disposable Compose project
+  ---
+  duration_ms: 0.682292
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+ok 19 - local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+  ---
+  duration_ms: 0.187671
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+ok 20 - local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+  ---
+  duration_ms: 0.758707
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance records preflight diagnostics before requiring Docker
+ok 21 - local Docker acceptance records preflight diagnostics before requiring Docker
+  ---
+  duration_ms: 0.234602
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance records image and container inspection evidence
+ok 22 - local Docker acceptance records image and container inspection evidence
+  ---
+  duration_ms: 0.102343
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 23 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 2.201308
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 24 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.524025
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 25 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 0.374481
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 26 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.395833
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 27 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.280771
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 77.701367

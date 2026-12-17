@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 0.890446
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.174961
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.123765
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.151466
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.281939
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.341769
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.356061
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.421428
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.37634
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.475097
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.365935
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.292726
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 13 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.240368
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 14 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.160258
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 15 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 1.069934
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 16 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.285705
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 17 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.079558
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance uses an isolated disposable Compose project
+ok 18 - local Docker acceptance uses an isolated disposable Compose project
+  ---
+  duration_ms: 0.948432
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+ok 19 - local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+  ---
+  duration_ms: 0.265555
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+ok 20 - local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+  ---
+  duration_ms: 0.159747
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 21 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 2.425532
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 22 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.518983
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 23 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 0.378574
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 24 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.412554
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 25 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.269571
+  type: 'test'
+  ...
+# Subtest: staging requires a clean HTTPS origin
+ok 26 - staging requires a clean HTTPS origin
+  ---
+  duration_ms: 0.988482
+  type: 'test'
+  ...
+# Subtest: matching staging release passes all read-only checks
+ok 27 - matching staging release passes all read-only checks
+  ---
+  duration_ms: 22.732154
+  type: 'test'
+  ...
+# Subtest: wrong release version fails closed
+ok 28 - wrong release version fails closed
+  ---
+  duration_ms: 1.693532
+  type: 'test'
+  ...
+# Subtest: network errors fail closed
+ok 29 - network errors fail closed
+  ---
+  duration_ms: 0.392234
+  type: 'test'
+  ...
+# Subtest: version prefix is not sufficient
+ok 30 - version prefix is not sufficient
+  ---
+  duration_ms: 0.872519
+  type: 'test'
+  ...
+# Subtest: staging health rejects misleading text and invalid status
+ok 31 - staging health rejects misleading text and invalid status
+  ---
+  duration_ms: 2.703125
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 154.879342

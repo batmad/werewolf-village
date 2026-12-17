@@ -1,0 +1,6 @@
+RC47.15 full regression was not completed in this execution environment.
+Shard 1: PASS, 73/73.
+Shard 2: interrupted by environment execution limit after 48 reported test cases; no completed TAP summary.
+Shards 3-6: not run.
+No aggregate RC47.15 full-regression pass is claimed.
+RC47.14 historical baseline: 459/459 across six individually completed shards.

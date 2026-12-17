@@ -1,0 +1,6 @@
+
+> werewolf-village@1.0.0-rc.46.49 test
+> node deploy/test-shards.mjs
+
+Shard 1/6: 52/52 passed; failed=0; skipped=0
+Shard 2/6: 73/73 passed; failed=0; skipped=0

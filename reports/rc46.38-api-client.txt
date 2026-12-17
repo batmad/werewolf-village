@@ -1,0 +1,10 @@
+RC46.38 client API payload integrity
+
+Implementation:
+- Request body now composes `{...data, action, ...expected}`.
+- Caller-supplied `action` cannot change the intended endpoint action.
+- Caller-supplied `expectedPhase`, `expectedRound` and `expectedMatchId` cannot bypass trusted stale-action metadata.
+- Existing 10-second timeout, auth/client-instance headers and controlled error messages retained.
+
+Regression:
+- Six API client tests passed, including explicit attempted override test.

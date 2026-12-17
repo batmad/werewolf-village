@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: full match, isolation, vote, winner, rematch, host transfer
+ok 1 - full match, isolation, vote, winner, rematch, host transfer
+  ---
+  duration_ms: 30560.911741
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 30674.600191

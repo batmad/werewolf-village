@@ -1,0 +1,452 @@
+Running shard 6/6: 15/94 test files
+TAP version 13
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 1 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 16.966325
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+ok 2 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 149.600007
+  type: 'test'
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 3 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 9.818207
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 4 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 5.21557
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 5 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.233753
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 6 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 1.027062
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 7 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 1.325002
+  type: 'test'
+  ...
+# Subtest: Cupid selection survives a rerender and duplicate first click
+ok 8 - Cupid selection survives a rerender and duplicate first click
+  ---
+  duration_ms: 1.459145
+  type: 'test'
+  ...
+# Subtest: Cupid selection resets on match change and ignores stale completion
+ok 9 - Cupid selection resets on match change and ignores stale completion
+  ---
+  duration_ms: 0.243157
+  type: 'test'
+  ...
+# Subtest: Cupid selection clears on invalid target or loss of eligibility
+ok 10 - Cupid selection clears on invalid target or loss of eligibility
+  ---
+  duration_ms: 0.100282
+  type: 'test'
+  ...
+# Subtest: Cupid failed request permits retry without losing first target
+ok 11 - Cupid failed request permits retry without losing first target
+  ---
+  duration_ms: 3.63979
+  type: 'test'
+  ...
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 12 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 1.88005
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 13 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.398412
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 14 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 0.659797
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 15 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.38376
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 16 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.268716
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 17 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 0.371191
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 18 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.369068
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 19 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 6.62436
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 20 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 0.759718
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 21 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 747.787802
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 22 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 363.036971
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 23 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 349.672773
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 24 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 345.78245
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 25 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 214.01385
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 26 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 387.827795
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 27 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 449.417823
+  type: 'test'
+  ...
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 28 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.797355
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 29 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.173842
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 30 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 11.7338
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 31 - invalid dimensions are rejected
+  ---
+  duration_ms: 1.679087
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 32 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 222.341319
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 33 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 35.439889
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 34 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 17.40523
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 35 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.702822
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 36 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 9.167582
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 37 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 62.599679
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 38 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 13.80546
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 39 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 0.739568
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 40 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.613107
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 41 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 1.234495
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 42 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 16.195011
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 43 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 2.540408
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 44 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.440095
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 45 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.265471
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 46 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.281926
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 47 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.338301
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 48 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 7.66392
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 49 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.748291
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 50 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 34.458457
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 51 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.538143
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 52 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.781291
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 53 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 6.330936
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 54 - frame budget targets and first frame
+  ---
+  duration_ms: 0.420715
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 55 - stale match identifier rejected
+  ---
+  duration_ms: 891.24737
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 56 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 532.454615
+  type: 'test'
+  ...
+# Subtest: repeated room create/leave releases room capacity and server stays ready
+ok 57 - repeated room create/leave releases room capacity and server stays ready
+  ---
+  duration_ms: 1205.184361
+  type: 'test'
+  ...
+# Subtest: server uses the shared lobby validator for create and configure
+ok 58 - server uses the shared lobby validator for create and configure
+  ---
+  duration_ms: 502.650903
+  type: 'test'
+  ...
+# Subtest: non-host cannot use shared configuration to alter a room
+ok 59 - non-host cannot use shared configuration to alter a room
+  ---
+  duration_ms: 250.199243
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 60 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 43.9308
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 61 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.369758
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 62 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.297219
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 63 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.204429
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 64 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 33.854244
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 65 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.314485
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 66 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.25793
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 67 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.192361
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 68 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.488098
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 69 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.453245
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 70 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 3.877289
+  type: 'test'
+  ...
+# players=5 initialSSE=65ms reconnect=140ms stateP95=9ms
+# Subtest: stress: 5 players connect, synchronize and reconnect concurrently
+ok 71 - stress: 5 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 4692.090007
+  type: 'test'
+  ...
+# players=10 initialSSE=131ms reconnect=129ms stateP95=11ms
+# Subtest: stress: 10 players connect, synchronize and reconnect concurrently
+ok 72 - stress: 10 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 4427.077133
+  type: 'test'
+  ...
+# players=15 initialSSE=105ms reconnect=147ms stateP95=8ms
+# Subtest: stress: 15 players connect, synchronize and reconnect concurrently
+ok 73 - stress: 15 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 382.798105
+  type: 'test'
+  ...
+1..73
+# tests 73
+# suites 0
+# pass 73
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13482.827712

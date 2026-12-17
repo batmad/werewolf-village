@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 1.429421
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.967722
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.536131
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.269267
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 6.482718
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.237749
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 7 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 1.29649
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 8 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.711587
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 9 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.282077
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 10 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 5.793186
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 11 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 1.757126
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 12 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.726869
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 13 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.584245
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 14 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.240624
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 15 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.307625
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 16 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.215996
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 17 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.385763
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 18 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.227834
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 19 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.294695
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 20 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.23126
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 21 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.534387
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 22 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.74741
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 23 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.375207
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 24 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.353264
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 25 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.232091
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 26 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.790457
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 27 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.691555
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 28 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.228936
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 29 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.20512
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 30 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.260216
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 31 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.632125
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 32 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.45684
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 33 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.321376
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 34 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 0.58265
+  type: 'test'
+  ...
+# Subtest: accepts the default five-player role setup and valid timers
+ok 35 - accepts the default five-player role setup and valid timers
+  ---
+  duration_ms: 3.094737
+  type: 'test'
+  ...
+# Subtest: accepts all built-in lobby presets and the maximum supported capacity
+ok 36 - accepts all built-in lobby presets and the maximum supported capacity
+  ---
+  duration_ms: 0.302778
+  type: 'test'
+  ...
+# Subtest: rejects fewer than five or more than fifteen players
+ok 37 - rejects fewer than five or more than fifteen players
+  ---
+  duration_ms: 0.231741
+  type: 'test'
+  ...
+# Subtest: rejects zero wolves and wolf parity or majority
+ok 38 - rejects zero wolves and wolf parity or majority
+  ---
+  duration_ms: 0.129226
+  type: 'test'
+  ...
+# Subtest: rejects invalid role counts and duplicate singleton roles
+ok 39 - rejects invalid role counts and duplicate singleton roles
+  ---
+  duration_ms: 0.185
+  type: 'test'
+  ...
+# Subtest: rejects timers outside server-supported bounds
+ok 40 - rejects timers outside server-supported bounds
+  ---
+  duration_ms: 0.157729
+  type: 'test'
+  ...
+# Subtest: fills omitted settings from defaults and rejects supplied non-integer values
+ok 41 - fills omitted settings from defaults and rejects supplied non-integer values
+  ---
+  duration_ms: 0.126011
+  type: 'test'
+  ...
+# Subtest: does not mutate caller configuration
+ok 42 - does not mutate caller configuration
+  ---
+  duration_ms: 0.208896
+  type: 'test'
+  ...
+# Subtest: shared normalization supplies the same defaults used by room creation
+ok 43 - shared normalization supplies the same defaults used by room creation
+  ---
+  duration_ms: 0.329958
+  type: 'test'
+  ...
+# Subtest: shared normalization accepts the server room configuration shape
+ok 44 - shared normalization accepts the server room configuration shape
+  ---
+  duration_ms: 0.373465
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects null, arrays and non-object configuration
+ok 45 - shared normalization rejects null, arrays and non-object configuration
+  ---
+  duration_ms: 0.157678
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects invalid supplied values rather than replacing them with defaults
+ok 46 - shared normalization rejects invalid supplied values rather than replacing them with defaults
+  ---
+  duration_ms: 0.10582
+  type: 'test'
+  ...
+# Subtest: rejects malformed supplied nested configuration instead of silently using defaults
+ok 47 - rejects malformed supplied nested configuration instead of silently using defaults
+  ---
+  duration_ms: 0.133843
+  type: 'test'
+  ...
+# Subtest: cleared numeric inputs must not silently become zero
+ok 48 - cleared numeric inputs must not silently become zero
+  ---
+  duration_ms: 0.098388
+  type: 'test'
+  ...
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 49 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 1.994495
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 50 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.281545
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 51 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.129786
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 52 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.348667
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 53 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.150056
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 54 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.309368
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 55 - all presets pass the same server validator
+  ---
+  duration_ms: 0.364901
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 178.889292

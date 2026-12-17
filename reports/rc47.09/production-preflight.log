@@ -1,0 +1,5 @@
+
+> werewolf-village@1.0.0-rc.47.09 preflight:production
+> node deploy/production-preflight.mjs
+
+Production environment configuration passed

@@ -1,0 +1,47 @@
+{
+  "status": "partial",
+  "releaseVersion": "1.0.0-rc.46.77",
+  "matchEvidence": [
+    {
+      "matchId": "4519b2b99d4db6c4fe482ad15b6b18327a8c46c4a6ea1d3b",
+      "packets": [
+        5,
+        6,
+        5,
+        6,
+        6
+      ]
+    }
+  ],
+  "backend": "sqlite",
+  "requestedMatches": 2,
+  "completedMatches": 1,
+  "players": 5,
+  "sameServer": true,
+  "sameSessions": true,
+  "elapsedMs": 30768,
+  "ssePackets": [
+    5,
+    6,
+    5,
+    6,
+    6
+  ],
+  "heapSamples": [
+    {
+      "elapsedMs": 207.66905999999997,
+      "heapAfterGcMiB": 6.956939697265625,
+      "rssMiB": 37.07421875
+    },
+    {
+      "elapsedMs": 30767.910482,
+      "heapAfterGcMiB": 7.338279724121094,
+      "rssMiB": 40.8984375
+    }
+  ],
+  "heapTrend": {
+    "postGcHeapRangeMiB": 0.38,
+    "postGcHeapDriftMiB": 0.38,
+    "postGcHeapSlopeMiBPerMinute": 0.749
+  }
+}

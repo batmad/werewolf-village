@@ -1,0 +1,62 @@
+{
+  "release": "1.0.0-rc.47.10",
+  "baseline": "RC47.09",
+  "scope": "Windows Docker acceptance harness diagnostics and evidence hardening; no gameplay, React source, artwork, or compiled bundle changes.",
+  "freshRegression": {
+    "status": "passed",
+    "shards": [
+      92,
+      76,
+      61,
+      78,
+      37,
+      99
+    ],
+    "passed": 443,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "note": "The npm test orchestrator hit the environment command timeout after shard 1; all six shards were then run independently to completion."
+  },
+  "focusedTests": {
+    "status": "passed",
+    "passed": 27,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "releasePreflight": {
+    "passed": 32,
+    "total": 32
+  },
+  "productionPreflight": {
+    "status": "passed",
+    "environment": "NODE_ENV=production, STATE_BACKEND=sqlite, STATE_FILE=/var/lib/werewolf/sessions.sqlite, HOST=127.0.0.1, TRUSTED_PROXY_IPS=127.0.0.1"
+  },
+  "dependencyLock": {
+    "status": "passed",
+    "packages": 31,
+    "sha256": "b3ae4711ffc91ff2fc364b4a59691cb0b6dec56c7583b2ec305777bc995b6913"
+  },
+  "frozenArtifact": {
+    "status": "matched",
+    "files": 60
+  },
+  "syntaxCheck": "passed",
+  "dockerRuntime": {
+    "status": "blocked",
+    "reason": "Docker CLI/engine is not installed in the packaging environment. Windows runtime acceptance must be executed by the user with Docker Desktop."
+  },
+  "hostedCI": "pending",
+  "publicHTTPSStaging": "pending",
+  "visualSignoff": "pending",
+  "independentSecurityReview": "pending",
+  "progress": {
+    "F01": "100% of frozen implementation inventory",
+    "F02": "75%",
+    "F03": "0%",
+    "priorityGates": "2/6 (33.3%)"
+  },
+  "productionDecision": "NO-GO"
+}

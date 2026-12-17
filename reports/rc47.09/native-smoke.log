@@ -1,0 +1,23 @@
+
+> werewolf-village@1.0.0-rc.47.09 smoke
+> node deploy/smoke.mjs http://127.0.0.1:3187
+
+PASS /live
+PASS /ready
+PASS /health
+PASS /
+PASS /app.js
+PASS /art.js
+PASS /style.css
+PASS /assets/ravenwood.svg
+PASS /assets/day.png
+PASS /assets/night.png
+PASS /assets/characters.png
+PASS /assets/hall-interior.svg
+PASS /interior.js
+PASS /lobby-validation.js
+PASS /lobby-form.js
+PASS /chat-panel.js
+PASS /api-client.js
+PASS unauthenticated stream rejected
+18/18 checks passed

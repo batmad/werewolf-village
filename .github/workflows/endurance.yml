@@ -1,0 +1,25 @@
+name: Endurance acceptance
+on: [workflow_dispatch, workflow_call]
+permissions:
+  contents: read
+jobs:
+  endurance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run continuous SQLite matches
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/endurance
+          node deploy/multi-match-soak.mjs --backend=sqlite --matches=125 --report=artifacts/endurance/final.json 2>&1 | tee artifacts/endurance/run.log
+          node deploy/verify-endurance.mjs artifacts/endurance/final.json | tee artifacts/endurance/verification.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: endurance-evidence
+          path: artifacts/endurance/
+          if-no-files-found: error

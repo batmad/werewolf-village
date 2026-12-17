@@ -1,0 +1,1 @@
+RC46.36 full regression: 342/342 passed across six shards; zero failed, cancelled or skipped. Shard totals: 98, 39, 48, 59, 57, 41. Focused accessibility tests: 4/4. Release preflight: 32/32. Production environment preflight, JavaScript syntax, strict TypeScript build, systemd unit verification and CI workflow YAML parse passed. Hosted CI and browser execution remain outstanding.

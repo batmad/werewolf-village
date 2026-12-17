@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: phase transition is emitted once for the same match
+ok 1 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 1.974058
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 2 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.726766
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 3 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 1.747847
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 4 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 2.049172
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 5 - unknown phases fall back safely
+  ---
+  duration_ms: 0.195284
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 202.148962

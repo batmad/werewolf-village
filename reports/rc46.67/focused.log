@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 2.252925
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 1.717696
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.700759
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.340234
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 7.883255
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.361026
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 7 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.567688
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 8 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 0.882694
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 9 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.605477
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 10 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.170318
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 11 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 3.522824
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 12 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 2.09749
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 13 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.406314
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 14 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 0.615471
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 15 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 0.610092
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 16 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 9.852351
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 17 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.481788
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 18 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.492475
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 19 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.264881
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 20 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.464312
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 21 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.333464
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 22 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.388127
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 23 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 1.591821
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 24 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 0.514558
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.855285

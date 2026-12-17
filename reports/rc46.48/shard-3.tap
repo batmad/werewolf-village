@@ -1,0 +1,62 @@
+Running shard 3/6: 16/94 test files
+TAP version 13
+# Subtest: cosmetic sprite animation validates skin and direction and cycles four frames
+ok 1 - cosmetic sprite animation validates skin and direction and cycles four frames
+  ---
+  duration_ms: 17.873457
+  type: 'test'
+  ...
+# Subtest: configuration resets ready and sessions have independent request quotas
+ok 2 - configuration resets ready and sessions have independent request quotas
+  ---
+  duration_ms: 3468.424745
+  type: 'test'
+  ...
+# Subtest: json: concurrent final-seat joins cannot overfill a room
+ok 3 - json: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 735.616206
+  type: 'test'
+  ...
+# Subtest: json: concurrent host start requests start a match exactly once
+ok 4 - json: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 697.935911
+  type: 'test'
+  ...
+# (node:16079) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent final-seat joins cannot overfill a room
+ok 5 - sqlite: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 542.481031
+  type: 'test'
+  ...
+# (node:16223) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent host start requests start a match exactly once
+ok 6 - sqlite: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 450.755004
+  type: 'test'
+  ...
+# Subtest: SQLite startup refuses unmigrated legacy data
+ok 7 - SQLite startup refuses unmigrated legacy data
+  ---
+  duration_ms: 315.20068
+  type: 'test'
+  ...
+# Subtest: deployment templates select SQLite and include migration utility
+ok 8 - deployment templates select SQLite and include migration utility
+  ---
+  duration_ms: 0.507286
+  type: 'test'
+  ...
+# (node:15719) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite startup refuses an existing empty database beside legacy data
+ok 9 - SQLite startup refuses an existing empty database beside legacy data
+  ---
+  duration_ms: 759.567996
+  type: 'test'
+  ...

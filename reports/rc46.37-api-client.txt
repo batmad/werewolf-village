@@ -1,0 +1,19 @@
+RC46.37 client API request resilience
+
+Implementation:
+- Added typed TypeScript module `src/api-client.ts`; compiled output `public/api-client.js`.
+- Client API requests use a 10-second AbortSignal timeout.
+- Preserves bearer token and client-instance request headers.
+- Preserves expected phase, round and match ID metadata for phase-sensitive actions: act, pair, potion and hunt.
+- Malformed JSON responses return a controlled Indonesian error.
+- Failed HTTP responses surface server validation messages or a controlled HTTP error.
+
+Focused tests:
+- Authentication headers and phase guards: passed.
+- Non-phase action metadata: passed.
+- Server validation errors: passed.
+- Malformed JSON response: passed.
+- Timeout cancellation: passed.
+- Total 5/5.
+
+Deployment smoke now checks `/api-client.js` as a served JavaScript asset.

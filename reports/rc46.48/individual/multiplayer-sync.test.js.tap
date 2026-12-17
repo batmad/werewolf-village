@@ -1,0 +1,24 @@
+TAP version 13
+# Subtest: json: all connected players receive the same phase and village chat updates
+ok 1 - json: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 10513.845706
+  type: 'test'
+  ...
+# (node:17742) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: all connected players receive the same phase and village chat updates
+ok 2 - sqlite: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 10308.138679
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20919.254555

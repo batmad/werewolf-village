@@ -1,0 +1,46 @@
+{
+  "name": "werewolf-village",
+  "version": "1.0.0-rc.47.15",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node deploy/test-shards.mjs",
+    "check": "node --check server.js && node --check rate-limit.js && node --check engine.js && node --check public/input.js && node --check public/app.js && node --check public/player-label.js && node --check public/art.js && node --check public/sprites.js && node --check public/audio.js && node --check public/quality.js && node --check public/landmarks.js && node --check public/emotes.js && node --check storage.js && node --check deploy/migrate-state.mjs && node --check public/hud.js && node --check movement.js && node --check stream.js && node --check public/interior.js && node --check snapshot.js && node --check deploy/export-state.mjs && node --check deploy/preflight.mjs && node --check deploy/production-preflight.mjs && node --check public/motion.js && node --check public/effects.js && node --check deploy/profile-sse.mjs && node --check tests/crash-recovery.test.js && node --check deploy/active-gameplay-load.mjs && node --check deploy/multiroom-active-load.mjs && node --check deploy/soak-active-load.mjs && node --check public/reconnect.js && node --check tests/network-reconnect.test.js && node --check tests/multiplayer-sync.test.js && node --check tests/concurrency.test.js && node --check deploy/state-snapshot.js && node --check deploy/backup-state.mjs && node --check deploy/restore-state.mjs && node --check tests/backup-restore.test.js && node --check deploy/soak-metrics.js && node --check tests/soak-metrics.test.js && node --check deploy/load-guard.js && node --check tests/load-guard.test.js && node --check tests/preflight.test.js && node --check tests/proxy-rate-limit.test.js && node --check tests/production-startup.test.js && node --check tests/production-preflight.test.js && node --check tests/session-takeover.test.js && node --check tests/nginx-config.test.js && node --check tests/security-headers.test.js && node --check tests/http-body.test.js && node --check tests/static-path-security.test.js && node --check tests/api-routing.test.js && node --check tests/cupid-win-condition.test.js && node --check tests/stale-role-actions.test.js && node --check tests/session-rate-limit.test.js && node --check tests/active-soak-smoke.check.mjs && node --check tests/production-compose-hardening.test.js && node --check public/sse-parser.js && node --check tests/sse-parser.test.js && node --check public/presets.js && node --check tests/role-presets.test.js && node --check public/lobby-validation.js && node --check tests/lobby-validation.test.js && node --check tests/engine-invariants.test.js && node --check tests/shared-config-api.test.js && node --check tests/ci-pipeline.test.js && node --check deploy/smoke.mjs && node --check public/targeting.js && node --check tests/targeting.test.js && node --check deploy/production-acceptance.mjs && node --check tests/lobby-start-guidance.test.js && node --check deploy/production-gameplay-acceptance.mjs && node --check tests/production-gameplay-acceptance.test.js && node --check tests/production-sqlite-runtime.test.js && node --check tests/terminal-recovery.test.js && node --check public/sse-reader.js && node --check tests/sse-reader.test.js && node --check public/cupid-selection.js && node --check tests/cupid-selection.test.js && node --check deploy/test-shard.mjs && node --check deploy/test-shards.mjs && node --check tests/systemd-hardening.test.js && node --check tests/production-runtime-smoke.test.js && node --check tests/frontend-accessibility.test.js && node --check public/api-client.js && node --check tests/api-client.test.js && node --check public/lobby-form.js && node --check tests/lobby-form.test.js && node --check deploy/production-acceptance.mjs && node --check deploy/smoke.mjs && node --check public/chat-panel.js && node --check tests/chat-panel.test.js && node --check tests/production-acceptance.test.js && node --check deploy/multi-match-soak.mjs && node --check deploy/create-evidence-index.mjs && node --check tests/release-evidence-index.test.js && node --check deploy/create-evidence-index.mjs && node --check tests/release-evidence-index.test.js && node --check deploy/staging-acceptance.mjs && node --check tests/staging-acceptance.test.js && node --check tests/free-staging-deployment.test.js",
+    "smoke": "node deploy/smoke.mjs",
+    "migrate:sqlite": "node deploy/migrate-state.mjs",
+    "backup:sqlite": "node deploy/export-state.mjs",
+    "preflight": "node deploy/preflight.mjs",
+    "preflight:production": "node deploy/production-preflight.mjs",
+    "profile:sse": "node deploy/profile-sse.mjs",
+    "load:active": "node deploy/active-gameplay-load.mjs",
+    "load:multiroom": "node deploy/multiroom-active-load.mjs",
+    "soak": "node deploy/soak-active-load.mjs",
+    "backup:state": "node deploy/backup-state.mjs",
+    "restore:state": "node deploy/restore-state.mjs",
+    "test:load-smoke": "node --test tests/active-soak-smoke.check.mjs",
+    "production:acceptance": "node deploy/production-acceptance.mjs",
+    "production:gameplay": "node deploy/production-gameplay-acceptance.mjs",
+    "build:types": "tsc -p tsconfig.json",
+    "production:https-local": "python3 deploy/local-https-acceptance.py",
+    "test:shard": "node deploy/test-shard.mjs",
+    "staging:acceptance": "node deploy/staging-acceptance.mjs",
+    "soak:matches": "node deploy/multi-match-soak.mjs",
+    "build:react": "node deploy/build-react.mjs",
+    "lock:verify": "node deploy/verify-lock.mjs",
+    "lock:import": "node deploy/import-lock.mjs",
+    "build": "npm run lock:verify && npm run build:types && npm run build:react",
+    "build:verify-frozen": "node deploy/verify-frozen-build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2",
+    "typescript": "5.8.3"
+  }
+}

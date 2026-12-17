@@ -1,0 +1,65 @@
+{
+  "release": "1.0.0-rc.47.10",
+  "status": "passed",
+  "passed": 443,
+  "failed": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "todo": 0,
+  "shards": [
+    {
+      "shard": 1,
+      "passed": 92,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-1.log"
+    },
+    {
+      "shard": 2,
+      "passed": 76,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-2.log"
+    },
+    {
+      "shard": 3,
+      "passed": 61,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-3.log"
+    },
+    {
+      "shard": 4,
+      "passed": 78,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-4.log"
+    },
+    {
+      "shard": 5,
+      "passed": 37,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-5.log"
+    },
+    {
+      "shard": 6,
+      "passed": 99,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "log": "shard-6.log"
+    }
+  ]
+}

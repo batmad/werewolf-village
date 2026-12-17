@@ -1,0 +1,156 @@
+:root{color-scheme:dark;--gold:#ebc47d;--ink:#161b26;--muted:#b6b2b1;font:16px system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:#101621;color:#f4e8d4}button,input{font:inherit}button{background:linear-gradient(#e9bf75,#ac7037);color:#20180f;border:1px solid #eac789;border-radius:8px;padding:10px 16px;font-weight:800;cursor:pointer;touch-action:manipulation}button.secondary{background:#293342;color:#f2e3c9;border-color:#657282}button:disabled{opacity:.4}input{min-width:0;width:100%;border:1px solid #706552;background:#151a25;color:#fff;border-radius:7px;padding:10px}label{display:grid;gap:5px;font-size:.85rem;color:#dfd1b8} [hidden]{display:none!important}#home{min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 15%,#594454 0,transparent 45%),linear-gradient(150deg,#101a29,#272337 55%,#151e25)}.hero{width:min(420px,100%);text-align:center}.moon{color:var(--gold);font-size:75px;line-height:1;text-shadow:0 0 40px #eec476}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold)}h1,h2{font-family:Georgia,serif;color:var(--gold)}h1{font-size:clamp(50px,10vw,82px);line-height:.85;margin:18px 0;text-shadow:3px 4px #3a221e}h1 em{font-style:normal;color:#f6e1b4}h2{margin:0 0 12px;font-size:22px}h3{font-size:14px}form{display:grid;gap:12px;text-align:left}.split{display:flex;gap:8px}.split>*{flex:1}.muted,small{color:var(--muted);font-size:11px}#game{position:fixed;inset:0;overflow:hidden;background:#16261e}#world{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block}header{position:absolute;top:max(8px,env(safe-area-inset-top));left:10px;right:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:6px;pointer-events:none}.panel{background:#171b26ed;border:1px solid #a58755;border-radius:10px;box-shadow:0 5px 20px #0005;padding:10px 12px}.panel strong,.panel small,.panel b{display:block}.center{text-align:center}#clock{font-size:20px;color:var(--gold);font-variant-numeric:tabular-nums}.overlay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(460px,90vw);max-height:75dvh;overflow:auto;z-index:3}.fields{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}.fields input{padding:5px}.player{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid #ffffff15;font-size:13px}#lobby .split{margin:10px 0}#targets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}#notice{position:absolute;top:80px;left:50%;transform:translateX(-50%);font-size:12px;text-align:center;max-width:80vw;pointer-events:none}#joystick{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:24px;width:104px;height:104px;border:2px solid #d6c5a899;background:#10172199;border-radius:50%;touch-action:none;display:grid;place-items:center}#joystick i{width:42px;height:42px;border-radius:50%;background:#e0cdb3aa;border:1px solid #fff6}.controls{position:absolute;bottom:24px;right:24px;display:flex;gap:8px}#chat{position:absolute;bottom:83px;right:12px;width:min(340px,85vw);z-index:4}#messages{height:130px;overflow:auto;font-size:12px;overflow-wrap:anywhere}#chatForm{display:flex;margin-top:8px;gap:5px}#exit{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:10px;padding:4px 8px}#toast{position:fixed;z-index:10;bottom:12px;left:50%;transform:translateX(-50%);background:#602e31;color:white;padding:10px 16px;border-radius:8px;max-width:90vw} @media(pointer:fine){#joystick{opacity:.45}}@media(max-height:450px){.overlay{max-height:72dvh;top:53%}.panel{padding:6px 8px}#joystick{width:80px;height:80px;bottom:12px}.controls{bottom:12px}.fields{grid-template-columns:repeat(7,1fr)}#chat{bottom:58px}#messages{height:86px}}@media(orientation:portrait) and (max-width:600px){#world{object-fit:contain}.controls{bottom:45px}#joystick{bottom:45px}}
+/* Ravenwood visual pass */
+#home{background:linear-gradient(90deg,#0d131ced,#111a22bb),radial-gradient(ellipse at 60% 20%,#526647,#152331 80%);}.hero{background:linear-gradient(145deg,#1e2633ed,#121923f5);padding:30px;border:1px solid #c5a46b;border-radius:16px;box-shadow:0 24px 100px #0009, inset 0 0 0 5px #121722;}.hero h1{font-size:clamp(48px,9vw,76px)}button:focus-visible,input:focus-visible{outline:2px solid #ffdc94;outline-offset:3px}.panel{backdrop-filter:blur(5px)}#targets button{min-height:44px}#skin{margin-top:8px}.fields{grid-template-columns:repeat(4,minmax(0,1fr))}.fields label{font-size:11px}.fields input{font-size:14px}#chat{max-height:45dvh;overflow:auto}@media(max-height:450px){.fields{grid-template-columns:repeat(6,minmax(0,1fr))}.hero{padding:14px}.hero h1{font-size:42px}.moon{font-size:35px}}@media(max-width:400px){.hero{padding:20px}header .panel{font-size:12px}#joystick{left:12px}.controls{right:12px}} 
+#world{object-fit:fill}#joystick{bottom:max(24px,env(safe-area-inset-bottom));left:max(16px,env(safe-area-inset-left))}.controls{right:max(16px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom))}header{left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right))}.controls button{min-height:48px}#exit{bottom:max(4px,env(safe-area-inset-bottom))}@media(pointer:fine){#joystick{display:none}}@media(max-height:450px){#joystick{bottom:12px}.controls{bottom:12px}}
+#audioToggle{position:absolute;right:0;bottom:calc(100% + 8px);white-space:nowrap;font-size:12px;min-height:38px}.controls{max-width:calc(100vw - 130px)}
+
+/* v0.7 medieval UI refinement */
+#home{background:linear-gradient(90deg,#101721d9,#1017216b),radial-gradient(ellipse at 75% 20%,#6b7357,#243b38 44%,#111b29 80%)}.hero{position:relative;border-radius:8px;outline:1px solid #705737;outline-offset:5px}.hero:before,.hero:after{content:"";position:absolute;width:26px;height:26px;border-color:#d8b77a;border-style:solid;pointer-events:none}.hero:before{top:5px;left:5px;border-width:2px 0 0 2px}.hero:after{bottom:5px;right:5px;border-width:0 2px 2px 0}.moon{margin:auto;width:60px;height:60px;background:radial-gradient(circle at 40% 40%,#fff0c5,#d4ad65 75%);border-radius:50%;position:relative;box-shadow:0 0 38px #d8ad6555}.moon:after{content:"";position:absolute;inset:-5px -9px 9px 15px;background:#1b2330;border-radius:50%}.panel{border-radius:5px;background:linear-gradient(155deg,#242d38f5,#141b25f5);box-shadow:0 6px 24px #0007,inset 0 0 0 2px #151b25}.overlay{padding:18px;border:1px solid #c2a16b}.overlay h2{border-bottom:1px solid #a5875566;padding-bottom:10px}.player{padding:9px 5px}.player:nth-child(2n){background:#ffffff08}#targets button{background:linear-gradient(#354454,#202b38);color:#f4e4c4;border-color:#94774c}#targets button:hover{background:#4a4d47}button{border-radius:5px}#roleHint{max-width:185px;line-height:1.35}#notice{top:92px}#clock{font-size:24px;letter-spacing:1px}@media(max-height:450px){.overlay{padding:9px}.moon{width:32px;height:32px}#roleHint{max-width:115px}#notice{top:65px}}
+/* RC4: original Ravenwood illustration, separate from the gameplay map. */
+#home{background:linear-gradient(90deg,#101721bd,#10172130),url('./assets/ravenwood.svg') center/cover no-repeat;background-color:#142132}.hero{background:linear-gradient(145deg,#1e2633f5,#121923f7);box-shadow:0 24px 100px #000b,inset 0 0 0 5px #121722}@media(min-width:900px){#home{justify-items:start;padding-left:clamp(48px,10vw,170px)}}@media(max-height:450px){#home{padding:12px;place-items:center}.hero{width:min(560px,100%);padding:12px 20px}.hero form{grid-template-columns:1fr 1fr;gap:7px}.hero h1{font-size:34px;line-height:1;margin:5px}.hero h1 br{display:none}.hero .moon{display:none}.hero p{margin:5px}.hero .split{grid-column:2;grid-row:1}}
+
+.quality-label{display:flex;align-items:center;gap:4px;font-size:12px;color:#f6e3bc;background:#20202ddd;padding:4px 8px;border-radius:8px}.quality-label select{background:#242333;color:#fff1d6;border:1px solid #a58b60;border-radius:5px;min-height:32px}.controls{flex-wrap:wrap;justify-content:flex-end}
+
+#inspect{font-size:12px;max-width:160px;white-space:normal;overflow-wrap:anywhere}
+
+/* RC18: compact accessible HUD, separate settings from gameplay actions. */
+.controls{align-items:center;gap:6px;max-width:min(72vw,520px);z-index:2}
+#gameOptions{position:relative;align-self:center}#gameOptions summary{list-style:none;cursor:pointer;touch-action:manipulation;padding:10px 12px;min-height:44px;background:#293342;color:#f2e3c9;border:1px solid #a58755;border-radius:5px;font-weight:700;font-size:13px;display:grid;place-items:center}#gameOptions summary::-webkit-details-marker{display:none}#gameOptions summary:focus-visible{outline:2px solid #ffdc94;outline-offset:3px}.options-panel{position:absolute;bottom:calc(100% + 8px);right:0;width:180px;display:grid;gap:8px;z-index:5}.options-panel #audioToggle{position:static;width:100%;min-height:44px}.options-panel .quality-label{justify-content:space-between}#emoteControl{background:#20202ded;padding:5px 8px;border:1px solid #a58755;border-radius:5px}#emote{background:#242333;color:#fff1d6;border:1px solid #a58b60;border-radius:4px;min-height:28px;max-width:95px}.action-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.action-heading h2{flex:1}#closeAction{min-width:44px;min-height:44px;padding:4px;font-size:22px}#chat{bottom:max(100px,calc(env(safe-area-inset-bottom) + 90px))}#chatForm input{font-size:16px}#targets button{overflow-wrap:anywhere}#exit{z-index:2}#game header .panel{min-width:0;overflow-wrap:anywhere}#game header .panel:first-child{max-width:40%}#game header .panel:last-child{max-width:30%}
+@media(max-width:600px){.controls{max-width:calc(100vw - 125px);right:max(8px,env(safe-area-inset-right));bottom:max(36px,calc(env(safe-area-inset-bottom) + 30px));gap:4px}.controls button,#gameOptions summary{padding:7px 9px;font-size:12px;min-height:44px}#joystick{bottom:max(36px,calc(env(safe-area-inset-bottom) + 30px));width:88px;height:88px}#chat{bottom:150px;max-height:40dvh}#exit{min-height:28px}#roleHint{font-size:10px}}@media(max-height:450px) and (min-width:601px){.controls{bottom:max(20px,env(safe-area-inset-bottom))}#chat{bottom:76px;max-height:55dvh}.overlay{max-height:72dvh}.options-panel{width:170px}}
+
+
+/* RC26: unified parchment-and-iron interface, responsive control dock. */
+:root{--gold:#f0cd8d;--iron:#171e29;--edge:#9b8057;--paper:#f5e7cd}
+#home .hero{width:min(460px,100%);padding:clamp(20px,4vw,38px);background:linear-gradient(145deg,#222d39fa,#101722fa);outline:1px solid #88704c;outline-offset:4px;box-shadow:0 20px 70px #000b,inset 0 0 0 5px #111923}
+.hero-tagline{color:#e1ceb0;line-height:1.5;font-family:Georgia,serif;font-size:17px}.home-features{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:18px}.home-features span{border:1px solid #8c7552;padding:5px 9px;font-size:11px;color:var(--paper);background:#111923;border-radius:3px}.hero input{min-height:44px}.hero .split button{min-height:46px}.hero .muted{margin-bottom:0}
+#game .panel{background:linear-gradient(155deg,#293440f7,#141c27fa);border-color:var(--edge);box-shadow:0 5px 20px #0008,inset 0 0 0 2px #111923}#game header .panel{padding:10px 14px}#game header .center{min-width:112px;border-color:#e0b979}#clock{font-family:Georgia,serif;letter-spacing:2px;font-size:27px}#role{color:var(--gold)}#phase{font-size:13px;letter-spacing:.5px}#game header small{color:#ded2be}.overlay h2{letter-spacing:.3px}.controls{background:#101722ec;border:1px solid #9b8057;padding:7px;border-radius:9px;box-shadow:0 6px 18px #0007;max-width:min(72vw,560px)}.controls button,#gameOptions summary{min-height:44px}#emoteControl{padding:3px 6px}#emote{min-height:30px}#chatForm{grid-template-columns:minmax(0,1fr) auto}#chatForm button{min-height:44px}#targets button{min-height:48px}#exit{background:#141c27e8;border-color:#9b8057;color:#f0dfbf}button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #ffe2a0;outline-offset:3px}
+@media(max-width:600px){#game header .panel{padding:7px 8px}#game header .center{min-width:78px}#clock{font-size:22px;letter-spacing:0}.controls{max-width:calc(100vw - 118px);padding:4px;gap:4px;bottom:max(40px,calc(env(safe-area-inset-bottom) + 34px))}#joystick{bottom:max(40px,calc(env(safe-area-inset-bottom) + 34px));left:10px;width:86px;height:86px}#roleHint{max-width:100px}.overlay{max-height:64dvh}.fields{grid-template-columns:repeat(3,minmax(0,1fr))}#chat{bottom:180px}.hero .eyebrow{letter-spacing:2px}}
+@media(max-height:450px){#home .hero{padding:12px 20px}.hero-tagline{font-size:13px}.home-features{margin-top:7px}.hero .moon{display:none}#game header .panel{padding:5px 8px}#clock{font-size:20px}.controls{padding:4px}.overlay{max-height:66dvh}#chat{bottom:90px}}
+
+/* RC45.4: bounded mobile panels and controls, landscape-safe form. */
+#game header .panel{max-width:40%;overflow-wrap:anywhere}#chatForm input{flex:1;min-width:0;width:auto}#chatForm button{flex:0 0 auto}#gameOptions summary{white-space:nowrap}#game .overlay{overscroll-behavior:contain;scrollbar-width:thin}#game .player>*{min-width:0;overflow-wrap:anywhere}#game .player{gap:8px}#game .fields input{width:100%;min-width:0}#game .fields label{overflow-wrap:anywhere}#exit{min-height:32px}#game .controls{max-height:calc(100dvh - 120px)}
+@media(max-width:600px){#game .controls{width:calc(100vw - 122px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}#game .controls>button,#gameOptions summary{width:100%;min-width:0;overflow-wrap:anywhere;white-space:normal}#emoteControl{display:flex;flex-direction:column;align-items:stretch;min-width:0}#emote{max-width:100%;width:100%}#gameOptions .options-panel{right:auto;left:0;width:min(180px,calc(100vw - 140px))}#chat{width:min(340px,calc(100vw - 24px));bottom:max(204px,calc(env(safe-area-inset-bottom) + 200px));max-height:min(38dvh,calc(100dvh - 290px))}#game header .panel:first-child{max-width:39%}#game header .panel:last-child{max-width:29%}#game header .center{min-width:68px}#game #notice{max-width:90vw}#game .overlay{width:calc(100vw - 24px)}}
+@media(max-height:450px) and (min-width:601px){#home .hero form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#home .hero .split{grid-column:1/-1;grid-row:auto}#home .hero{width:min(560px,100%)}#home{min-height:100dvh;padding:10px 20px}#game .controls{bottom:max(42px,env(safe-area-inset-bottom));max-width:calc(100vw - 145px)}#game #chat{bottom:110px;max-height:calc(100dvh - 180px)}#game #joystick{bottom:42px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+#actionDesc{line-height:1.5;overflow-wrap:anywhere;color:#f2dfb8} #targets button:focus-visible{outline:2px solid #ffe2a0;outline-offset:2px}
+
+.volume-label{display:flex;justify-content:space-between;gap:8px;font-size:12px}.options-panel #volume{width:100%;min-width:0;min-height:32px;accent-color:#d1a66b;padding:0}
+
+/* RC45.43 — restrained phase feedback; never blocks game input. */
+#game #world{transition:filter .7s ease}
+#game[data-phase="night"] #world{filter:brightness(.82) saturate(.84)}
+#game[data-phase="day"] #world{filter:brightness(1) saturate(1.04)}
+#game[data-phase="vote"] #world{filter:contrast(1.06) saturate(.94)}
+#game[data-phase="end"] #world{filter:brightness(.94) saturate(1.08)}
+#game header .center.phase-transition{animation:phase-arrive .72s ease-out}
+@keyframes phase-arrive{0%{transform:translateY(-7px);box-shadow:0 0 0 0 #ebc47d00}45%{transform:translateY(0);box-shadow:0 0 22px 3px #ebc47d66}100%{box-shadow:0 5px 20px #0005}}
+@media(prefers-reduced-motion:reduce){#game #world{transition:none}#game header .center.phase-transition{animation:none}}
+
+/* RC45.64 accessibility and touch-target pass */
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,details:focus-visible{outline:3px solid #ffe3a4;outline-offset:3px}
+.controls button,#inspect,#skill,#chatToggle,#inspect{min-height:48px}
+.controls select,.options-panel select{min-height:40px}
+#notice{max-width:min(88vw,520px);line-height:1.5}
+@media(prefers-contrast:more){
+  .panel{border:2px solid #f3d79f;background:#090d14}
+  button{border:2px solid #ffe1a0}
+  .muted,small,label{color:#fff}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+.role-presets{display:flex;flex-wrap:wrap;gap:.45rem;margin:.25rem 0 .65rem}
+.role-presets button{flex:1 1 8rem;min-width:0;font-size:.78rem;padding:.55rem .65rem}
+
+.lobby-validation{grid-column:1/-1;display:grid;gap:3px;padding:9px 11px;border:1px solid #657282;border-radius:8px;background:#111923;color:#d9e5d2;font-size:.78rem}
+.lobby-validation[data-valid="false"]{border-color:#b86b60;color:#ffd2c9}
+.lobby-validation strong{font-size:.82rem}
+
+.role-presets{grid-column:1/-1}
+
+
+/* Keyboard visibility and motion preferences. */
+:where(button, input, select, textarea, summary, a, [tabindex]):focus-visible {
+  outline: 3px solid #f5c96b;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* RC46.51: bounded mobile chat, accessible lobby controls and safe-area offsets. */
+#game #chat { display:flex; flex-direction:column; min-height:0; overflow:hidden; }
+#messages { min-height:0; flex:1 1 130px; overscroll-behavior:contain; }
+#chatForm { flex:0 0 auto; }
+#lobby button { min-height:44px; }
+#lobby .fields input { min-height:44px; font-size:16px; }
+#game #exit { min-height:44px; }
+@media(max-width:600px) {
+  #game #chat { right:max(12px,env(safe-area-inset-right)); bottom:max(240px,calc(env(safe-area-inset-bottom) + 236px)); max-height:max(100px,min(38dvh,calc(100dvh - 310px))); }
+  #game .controls,#joystick { bottom:max(54px,calc(env(safe-area-inset-bottom) + 50px)); }
+  #game #joystick { left:max(10px,env(safe-area-inset-left)); }
+  #home .hero input { font-size:16px; }
+}
+@media(max-height:450px) and (min-width:601px) {
+  #game .controls,#game #joystick { bottom:max(54px,calc(env(safe-area-inset-bottom) + 50px)); }
+  #game #chat { max-height:max(90px,calc(100dvh - 190px)); bottom:max(140px,calc(env(safe-area-inset-bottom) + 136px)); }
+}
+@media(max-width:360px) {
+  #lobby .fields { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+/* RC46.93: narrow-screen lobby and readable game state. */
+#game header .panel {min-width:0;overflow-wrap:anywhere;}
+#game #clock {font-variant-numeric:tabular-nums;}
+#roster .player {overflow-wrap:anywhere;}
+#lobby .fields label {min-width:0;overflow-wrap:anywhere;}
+#lobby .fields input {max-width:100%;min-width:0;box-sizing:border-box;}
+#chatForm input {min-width:0;flex:1 1 0;}
+@media(max-width:390px){
+ #game header {gap:4px;}
+ #game header .panel {padding:6px;}
+ #game #roleHint {font-size:.68rem;}
+ #lobby .role-presets button {flex-basis:100%;}
+ #chatForm button {flex-shrink:0;}
+}
+/* RC46.94: phase feedback, independent of collision and game rules. */
+#game[data-effect]::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;animation:phase-vignette .9s ease-out both;box-shadow:inset 0 0 100px var(--phase-glow,#c4b481)}
+#game[data-effect="night"]{--phase-glow:#6079bd}
+#game[data-effect="day"]{--phase-glow:#e7c57a}
+#game[data-effect="vote"],#game[data-effect="elimination"]{--phase-glow:#b75c52}
+#game[data-effect="victory"]{--phase-glow:#e8cb75}
+@keyframes phase-vignette{0%{opacity:0}25%{opacity:.8}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#game[data-effect]::after{display:none;animation:none}}
+#gameOptions[data-preferences-host]>details{position:relative;width:100%}
+
+/* RC46.95: safe-area spacing and keyboard focus for small screens. */
+:where(button,input,select,summary):focus-visible{outline:2px solid #e6c77e;outline-offset:3px}
+#chatForm button,#gameOptions summary{min-height:44px}
+@media(max-width:600px){
+ #chatForm input{font-size:16px}
+ #gameOptions .options-panel{max-height:45dvh;overflow:auto;overscroll-behavior:contain}
+ #home{padding-bottom:max(16px,env(safe-area-inset-bottom))}
+}
+
+/* RC46.98: compact landscape and long player names. */
+#roster .player,#targets button,#messages>div{overflow-wrap:anywhere;min-width:0}
+@media(max-height:500px) and (orientation:landscape){#lobby.overlay,#actionPanel.overlay{max-height:75dvh;overflow:auto;overscroll-behavior:contain}#chat{max-height:60dvh}#home .hero{margin-block:12px}}
+
+/* RC46.99: protect interactive HUD and controls on cutout displays. */
+@media (max-width: 900px) {
+ #game header {padding-left: max(8px, env(safe-area-inset-left)); padding-right: max(8px, env(safe-area-inset-right));}
+ #game .controls {margin-bottom: env(safe-area-inset-bottom, 0px); margin-right: env(safe-area-inset-right, 0px);}
+ #game #joystick {margin-bottom: env(safe-area-inset-bottom, 0px); margin-left: env(safe-area-inset-left, 0px);}
+ #game #exit {margin-right: env(safe-area-inset-right, 0px);}
+}
+
+/* RC47.00: keyboard and touch affordances without altering world geometry. */
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #f4ce86; outline-offset: 3px; }
+@media (pointer: coarse) { #closeAction, #exit, #chatToggle { min-height: 44px; min-width: 44px; } }

@@ -1,0 +1,152 @@
+name: Consolidated release candidate
+on:
+  workflow_dispatch:
+    inputs:
+      staging_origin:
+        description: Existing dedicated HTTPS staging origin (optional; defaults to staging environment variable)
+        required: false
+        type: string
+      deploy_free_staging:
+        description: Deploy this exact commit to the prepared Oracle Always Free staging VM
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: release-candidate-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  acceptance:
+    uses: ./.github/workflows/acceptance.yml
+  endurance:
+    uses: ./.github/workflows/endurance.yml
+  evidence:
+    if: always()
+    needs: [acceptance, endurance]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download acceptance and endurance artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts/collected
+      - name: Record upstream job outcomes
+        if: always()
+        run: |
+          mkdir -p artifacts/release-evidence
+          printf '{"acceptance":"%s","endurance":"%s"}\n' '${{ needs.acceptance.result }}' '${{ needs.endurance.result }}' > artifacts/release-evidence/upstream-jobs.json
+      - name: Create commit-bound evidence index and enforce required artifacts
+        run: |
+          node deploy/create-evidence-index.mjs \
+            --root=artifacts/collected \
+            --out=artifacts/release-evidence/index.json \
+            --upstream-status=artifacts/release-evidence/upstream-jobs.json \
+            --require-artifacts=release-preflight-evidence,regression-shard-1,regression-shard-2,regression-shard-3,regression-shard-4,regression-shard-5,regression-shard-6,browser-evidence-5-players,browser-evidence-15-players,docker-acceptance-diagnostics,local-https-evidence,endurance-evidence \
+            --require-github-context
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-candidate-evidence-index
+          path: artifacts/release-evidence/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-candidate-collected-evidence
+          path: artifacts/collected/
+          if-no-files-found: warn
+  deploy-staging:
+    needs: [acceptance, endurance, evidence]
+    if: inputs.deploy_free_staging == true && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: staging
+    env:
+      STAGING_HOST: ${{ vars.STAGING_HOST }}
+      STAGING_USER: ${{ vars.STAGING_USER }}
+      STAGING_ORIGIN: ${{ vars.STAGING_ORIGIN }}
+      STAGING_SSH_PRIVATE_KEY: ${{ secrets.STAGING_SSH_PRIVATE_KEY }}
+      STAGING_KNOWN_HOSTS: ${{ secrets.STAGING_KNOWN_HOSTS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate deployment credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$STAGING_HOST"
+          test -n "$STAGING_USER"
+          test -n "$STAGING_ORIGIN"
+          test -n "$STAGING_SSH_PRIVATE_KEY"
+          test -n "$STAGING_KNOWN_HOSTS"
+      - name: Configure pinned SSH host identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$STAGING_SSH_PRIVATE_KEY" > ~/.ssh/id_ed25519
+          printf '%s\n' "$STAGING_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_ed25519 ~/.ssh/known_hosts
+      - name: Package immutable source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          tar --exclude='./.git' --exclude='./node_modules' --exclude='./data' \
+            --exclude='./artifacts' --exclude='./reports' --exclude='./.github' \
+            --exclude='./.env*' --exclude='*.sqlite*' \
+            -czf "$RUNNER_TEMP/werewolf-$GITHUB_SHA.tar.gz" .
+      - name: Transfer and deploy exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          ARCHIVE="$RUNNER_TEMP/werewolf-$GITHUB_SHA.tar.gz"
+          SSH_OPTS=( -i ~/.ssh/id_ed25519 -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts )
+          ssh "${SSH_OPTS[@]}" "$STAGING_USER@$STAGING_HOST" 'mkdir -p /opt/werewolf-staging/incoming'
+          scp "${SSH_OPTS[@]}" "$ARCHIVE" "$STAGING_USER@$STAGING_HOST:/opt/werewolf-staging/incoming/$GITHUB_SHA.tar.gz"
+          mkdir -p artifacts/free-staging
+          ssh "${SSH_OPTS[@]}" "$STAGING_USER@$STAGING_HOST" "sudo -n /usr/local/sbin/werewolf-staging-deploy $GITHUB_SHA" | tee artifacts/free-staging/deploy.log
+          grep -q "DEPLOYMENT_SUCCESS release=$GITHUB_SHA" artifacts/free-staging/deploy.log
+          printf '{\"commit\":\"%s\",\"origin\":\"%s\",\"status\":\"deployed\"}\n' \
+            "$GITHUB_SHA" "$STAGING_ORIGIN" > artifacts/free-staging/deployment.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: free-staging-deployment-evidence
+          path: artifacts/free-staging/
+          if-no-files-found: error
+  staging:
+    needs: [acceptance, endurance, evidence, deploy-staging]
+    if: ${{ always() && needs.acceptance.result == 'success' && needs.endurance.result == 'success' && needs.evidence.result == 'success' && (inputs.staging_origin != '' || inputs.deploy_free_staging == true) && (inputs.deploy_free_staging != true || needs.deploy-staging.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: staging
+    env:
+      STAGING_ORIGIN: ${{ inputs.staging_origin != '' && inputs.staging_origin || vars.STAGING_ORIGIN }}
+      STAGING_ALLOWED_ORIGIN: ${{ vars.STAGING_ORIGIN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify deployed release identity and HTTPS readiness
+        run: |
+          set -o pipefail
+          mkdir -p artifacts/staging
+          VERSION=$(node -p "require('./package.json').version")
+          test -n "$STAGING_ALLOWED_ORIGIN"
+          node deploy/staging-acceptance.mjs "$STAGING_ORIGIN" "$VERSION" "$STAGING_ALLOWED_ORIGIN" | tee artifacts/staging/readiness.json
+      - name: Verify authenticated gameplay on dedicated staging
+        run: |
+          set -o pipefail
+          npm run production:gameplay -- "$STAGING_ORIGIN" 5 | tee artifacts/staging/gameplay-5.log
+          npm run production:gameplay -- "$STAGING_ORIGIN" 15 | tee artifacts/staging/gameplay-15.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: staging-acceptance-evidence
+          path: artifacts/staging/
+          if-no-files-found: error

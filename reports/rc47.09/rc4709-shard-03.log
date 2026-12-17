@@ -1,0 +1,383 @@
+Running shard 3/6: 18/107 test files
+TAP version 13
+# Subtest: cosmetic sprite animation validates skin and direction and cycles four frames
+ok 1 - cosmetic sprite animation validates skin and direction and cycles four frames
+  ---
+  duration_ms: 6.323195
+  type: 'test'
+  ...
+# Subtest: configuration resets ready and sessions have independent request quotas
+ok 2 - configuration resets ready and sessions have independent request quotas
+  ---
+  duration_ms: 951.974614
+  type: 'test'
+  ...
+# Subtest: a newer tab takes over a session and stale tab actions remain rejected after restart
+ok 3 - a newer tab takes over a session and stale tab actions remain rejected after restart
+  ---
+  duration_ms: 4477.299957
+  type: 'test'
+  ...
+# Subtest: Cupid victory requires reciprocal living-player bonds
+ok 4 - Cupid victory requires reciprocal living-player bonds
+  ---
+  duration_ms: 0.942202
+  type: 'test'
+  ...
+# Subtest: reciprocal Cupid pair wins when exactly the two bonded players remain
+ok 5 - reciprocal Cupid pair wins when exactly the two bonded players remain
+  ---
+  duration_ms: 0.148042
+  type: 'test'
+  ...
+# Subtest: Cupid pair does not win while a third player remains alive
+ok 6 - Cupid pair does not win while a third player remains alive
+  ---
+  duration_ms: 0.154171
+  type: 'test'
+  ...
+# Subtest: one surviving Cupid partner does not trigger couple victory
+ok 7 - one surviving Cupid partner does not trigger couple victory
+  ---
+  duration_ms: 0.130216
+  type: 'test'
+  ...
+# Subtest: complete endurance evidence is accepted
+ok 8 - complete endurance evidence is accepted
+  ---
+  duration_ms: 1.256683
+  type: 'test'
+  ...
+# Subtest: short or incomplete run is rejected
+ok 9 - short or incomplete run is rejected
+  ---
+  duration_ms: 0.510385
+  type: 'test'
+  ...
+# Subtest: manual hosted workflow runs and verifies endurance and retains evidence
+ok 10 - manual hosted workflow runs and verifies endurance and retains evidence
+  ---
+  duration_ms: 0.442312
+  type: 'test'
+  ...
+# Subtest: elapsed duration alone cannot substitute for 60 minutes of memory observations
+ok 11 - elapsed duration alone cannot substitute for 60 minutes of memory observations
+  ---
+  duration_ms: 0.382232
+  type: 'test'
+  ...
+# Subtest: null memory sample is rejected
+ok 12 - null memory sample is rejected
+  ---
+  duration_ms: 1.275131
+  type: 'test'
+  ...
+# Subtest: endurance rejects another release version
+ok 13 - endurance rejects another release version
+  ---
+  duration_ms: 0.282874
+  type: 'test'
+  ...
+# Subtest: endurance requires unique match IDs and per-player packet evidence
+ok 14 - endurance requires unique match IDs and per-player packet evidence
+  ---
+  duration_ms: 0.800379
+  type: 'test'
+  ...
+# Subtest: endurance rejects excessive retained heap or peak RSS
+ok 15 - endurance rejects excessive retained heap or peak RSS
+  ---
+  duration_ms: 0.965737
+  type: 'test'
+  ...
+# Subtest: two authenticated players share the hall zone, move, exit and reject distant entry
+ok 16 - two authenticated players share the hall zone, move, exit and reject distant entry
+  ---
+  duration_ms: 363.459382
+  type: 'test'
+  ...
+# Subtest: public landmark selection uses server coordinates and radius
+ok 17 - public landmark selection uses server coordinates and radius
+  ---
+  duration_ms: 0.731436
+  type: 'test'
+  ...
+# Subtest: landmarks deny ghosts, non-day phases and unknown ids
+ok 18 - landmarks deny ghosts, non-day phases and unknown ids
+  ---
+  duration_ms: 0.229514
+  type: 'test'
+  ...
+# Subtest: accepts the default five-player role setup and valid timers
+ok 19 - accepts the default five-player role setup and valid timers
+  ---
+  duration_ms: 3.419465
+  type: 'test'
+  ...
+# Subtest: accepts all built-in lobby presets and the maximum supported capacity
+ok 20 - accepts all built-in lobby presets and the maximum supported capacity
+  ---
+  duration_ms: 0.344286
+  type: 'test'
+  ...
+# Subtest: rejects fewer than five or more than fifteen players
+ok 21 - rejects fewer than five or more than fifteen players
+  ---
+  duration_ms: 0.31356
+  type: 'test'
+  ...
+# Subtest: rejects zero wolves and wolf parity or majority
+ok 22 - rejects zero wolves and wolf parity or majority
+  ---
+  duration_ms: 0.198738
+  type: 'test'
+  ...
+# Subtest: rejects invalid role counts and duplicate singleton roles
+ok 23 - rejects invalid role counts and duplicate singleton roles
+  ---
+  duration_ms: 0.199909
+  type: 'test'
+  ...
+# Subtest: rejects timers outside server-supported bounds
+ok 24 - rejects timers outside server-supported bounds
+  ---
+  duration_ms: 0.23323
+  type: 'test'
+  ...
+# Subtest: fills omitted settings from defaults and rejects supplied non-integer values
+ok 25 - fills omitted settings from defaults and rejects supplied non-integer values
+  ---
+  duration_ms: 0.191017
+  type: 'test'
+  ...
+# Subtest: does not mutate caller configuration
+ok 26 - does not mutate caller configuration
+  ---
+  duration_ms: 0.246399
+  type: 'test'
+  ...
+# Subtest: shared normalization supplies the same defaults used by room creation
+ok 27 - shared normalization supplies the same defaults used by room creation
+  ---
+  duration_ms: 0.409724
+  type: 'test'
+  ...
+# Subtest: shared normalization accepts the server room configuration shape
+ok 28 - shared normalization accepts the server room configuration shape
+  ---
+  duration_ms: 0.424616
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects null, arrays and non-object configuration
+ok 29 - shared normalization rejects null, arrays and non-object configuration
+  ---
+  duration_ms: 0.235963
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects invalid supplied values rather than replacing them with defaults
+ok 30 - shared normalization rejects invalid supplied values rather than replacing them with defaults
+  ---
+  duration_ms: 0.108252
+  type: 'test'
+  ...
+# Subtest: rejects malformed supplied nested configuration instead of silently using defaults
+ok 31 - rejects malformed supplied nested configuration instead of silently using defaults
+  ---
+  duration_ms: 0.17296
+  type: 'test'
+  ...
+# Subtest: cleared numeric inputs must not silently become zero
+ok 32 - cleared numeric inputs must not silently become zero
+  ---
+  duration_ms: 0.167811
+  type: 'test'
+  ...
+# Subtest: json: all connected players receive the same phase and village chat updates
+ok 33 - json: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 10503.080407
+  type: 'test'
+  ...
+# (node:2868) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: all connected players receive the same phase and village chat updates
+ok 34 - sqlite: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 10316.281823
+  type: 'test'
+  ...
+# Subtest: production HTTP acceptance passes against a live local application
+ok 35 - production HTTP acceptance passes against a live local application
+  ---
+  duration_ms: 310.795664
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+ok 36 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+  ---
+  duration_ms: 88.158962
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+ok 37 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+  ---
+  duration_ms: 67.881793
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+ok 38 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+  ---
+  duration_ms: 61.197806
+  type: 'test'
+  ...
+# Subtest: reconnect delay grows exponentially with bounded jitter
+ok 39 - reconnect delay grows exponentially with bounded jitter
+  ---
+  duration_ms: 0.981581
+  type: 'test'
+  ...
+# Subtest: reconnect delay is capped and tolerates invalid attempt values
+ok 40 - reconnect delay is capped and tolerates invalid attempt values
+  ---
+  duration_ms: 0.278027
+  type: 'test'
+  ...
+# Subtest: short-lived SSE connections do not reset reconnect backoff
+ok 41 - short-lived SSE connections do not reset reconnect backoff
+  ---
+  duration_ms: 0.217446
+  type: 'test'
+  ...
+# Subtest: stable connection reset rejects invalid and backwards timestamps
+ok 42 - stable connection reset rejects invalid and backwards timestamps
+  ---
+  duration_ms: 0.210014
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts delta-seconds and caps excessive server delays
+ok 43 - Retry-After accepts delta-seconds and caps excessive server delays
+  ---
+  duration_ms: 0.350165
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts HTTP dates and clamps past dates to zero
+ok 44 - Retry-After accepts HTTP dates and clamps past dates to zero
+  ---
+  duration_ms: 0.241803
+  type: 'test'
+  ...
+# Subtest: Retry-After rejects malformed headers and invalid clock inputs
+ok 45 - Retry-After rejects malformed headers and invalid clock inputs
+  ---
+  duration_ms: 0.2399
+  type: 'test'
+  ...
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+ok 46 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 34.46047
+  type: 'test'
+  ...
+# Subtest: roster preserves host, readiness and offline labels as plain text
+ok 47 - roster preserves host, readiness and offline labels as plain text
+  ---
+  duration_ms: 2.080989
+  type: 'test'
+  ...
+# Subtest: json: explicit tab takeover replaces old stream and fences old-tab actions
+ok 48 - json: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4378.898635
+  type: 'test'
+  ...
+# (node:2846) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+ok 49 - sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4376.970129
+  type: 'test'
+  ...
+# Subtest: json: simultaneous tab reconnects leave exactly one active session owner
+ok 50 - json: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4109.154141
+  type: 'test'
+  ...
+# (node:2879) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: simultaneous tab reconnects leave exactly one active session owner
+ok 51 - sqlite: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4095.096516
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 52 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.111936
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 53 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.156194
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 54 - empty samples are represented safely
+  ---
+  duration_ms: 0.77375
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 55 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.340751
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 56 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.252709
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 57 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.158748
+  type: 'test'
+  ...
+# Subtest: all role-specific actions reject stale match/phase/round stamps after a phase transition
+ok 58 - all role-specific actions reject stale match/phase/round stamps after a phase transition
+  ---
+  duration_ms: 10237.367289
+  type: 'test'
+  ...
+# Subtest: systemd production service validates production environment before startup
+ok 59 - systemd production service validates production environment before startup
+  ---
+  duration_ms: 0.817465
+  type: 'test'
+  ...
+# Subtest: systemd production service is loopback-only and shuts down gracefully
+ok 60 - systemd production service is loopback-only and shuts down gracefully
+  ---
+  duration_ms: 0.18024
+  type: 'test'
+  ...
+# Subtest: systemd production service applies least-privilege sandboxing
+ok 61 - systemd production service applies least-privilege sandboxing
+  ---
+  duration_ms: 0.331547
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 21213.732532

@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 1 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 20.55027
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 122.519555

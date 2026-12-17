@@ -1,0 +1,182 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 2.636986
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 2.274862
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.743966
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.339881
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 6.441263
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.324959
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 7 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 1.480161
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 8 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 2.22614
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 9 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.237981
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 10 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 9.761095
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 11 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 1.047814
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 12 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.692721
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 13 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 1.109435
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 14 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 1.618545
+  type: 'test'
+  ...
+# Subtest: a newer tab takes over a session and stale tab actions remain rejected after restart
+ok 15 - a newer tab takes over a session and stale tab actions remain rejected after restart
+  ---
+  duration_ms: 4531.816228
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 16 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.895007
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 17 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.850163
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 18 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.340732
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 19 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.294735
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 20 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.521238
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 21 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.504734
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 22 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 3.120309
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 23 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 1.622892
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 24 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.62438
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 25 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.418026
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 26 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 3.476082
+  type: 'test'
+  ...
+# Subtest: json: same browser session reconnects to active match after stream loss and server restart
+ok 27 - json: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8508.081798
+  type: 'test'
+  ...
+# (node:39214) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:39225) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: same browser session reconnects to active match after stream loss and server restart
+ok 28 - sqlite: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8495.257751
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17257.429982

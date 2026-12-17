@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 1 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.010796
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 2 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.364009
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 3 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.262166
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 4 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.177277
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 5 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.312041
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 6 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.225761
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 7 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.24507
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 8 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.163046
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 9 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 0.475078
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.197011

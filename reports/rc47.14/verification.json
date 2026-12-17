@@ -1,0 +1,43 @@
+{
+  "release": "1.0.0-rc.47.14",
+  "dependencyLock": {
+    "status": "passed",
+    "packages": 31
+  },
+  "frozenBuild": {
+    "status": "passed",
+    "files": 61
+  },
+  "releasePreflight": {
+    "status": "passed",
+    "checks": 32
+  },
+  "syntaxCheck": {
+    "status": "passed"
+  },
+  "focusedTests": {
+    "status": "passed",
+    "tests": 41,
+    "failed": 0,
+    "skipped": 0
+  },
+  "fullRegression": {
+    "status": "passed",
+    "tests": 459,
+    "failed": 0,
+    "skipped": 0,
+    "shards": 6
+  },
+  "workflowYaml": {
+    "status": "passed",
+    "files": 5
+  },
+  "external": {
+    "dockerRuntime": "user-reported complete; evidence not independently reviewed",
+    "hostedGitHubActions": "not yet executed against authorized repository",
+    "publicStaging": "not deployed",
+    "visualSignoff": "pending",
+    "independentSecurityReview": "pending"
+  },
+  "productionDecision": "NO-GO"
+}

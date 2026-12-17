@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+ok 1 - living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+  ---
+  duration_ms: 1.029925
+  type: 'test'
+  ...
+# Subtest: role, actions and private messages are scoped independently per viewer
+ok 2 - role, actions and private messages are scoped independently per viewer
+  ---
+  duration_ms: 1.030876
+  type: 'test'
+  ...
+# Subtest: end phase reveals roles while retaining coordinate zone boundaries
+ok 3 - end phase reveals roles while retaining coordinate zone boundaries
+  ---
+  duration_ms: 0.363212
+  type: 'test'
+  ...
+# Subtest: viewer snapshots never expose another player private role state or action payload
+ok 4 - viewer snapshots never expose another player private role state or action payload
+  ---
+  duration_ms: 0.181906
+  type: 'test'
+  ...
+# Subtest: dead non-wolf receives ghost channel but never wolf channel
+ok 5 - dead non-wolf receives ghost channel but never wolf channel
+  ---
+  duration_ms: 0.21077
+  type: 'test'
+  ...
+# Subtest: eliminated wolf loses living wolf roster and private wolf channel
+ok 6 - eliminated wolf loses living wolf roster and private wolf channel
+  ---
+  duration_ms: 0.21103
+  type: 'test'
+  ...
+# Subtest: living Werewolf roster excludes eliminated teammates
+ok 7 - living Werewolf roster excludes eliminated teammates
+  ---
+  duration_ms: 0.21715
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 69.860685

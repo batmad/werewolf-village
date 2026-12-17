@@ -1,0 +1,1 @@
+RC46.35 full regression: 338/338 passed across six shards; zero failed, cancelled or skipped. Shard totals: 63, 44, 55, 63, 43, 70. Focused container hardening test: 5/5. Release preflight: 32/32. Docker image build/runtime not run because no container engine is installed locally.

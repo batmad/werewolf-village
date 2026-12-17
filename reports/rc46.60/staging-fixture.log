@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: staging requires a clean HTTPS origin
+ok 1 - staging requires a clean HTTPS origin
+  ---
+  duration_ms: 0.799835
+  type: 'test'
+  ...
+# Subtest: matching staging release passes all read-only checks
+ok 2 - matching staging release passes all read-only checks
+  ---
+  duration_ms: 39.581796
+  type: 'test'
+  ...
+# Subtest: wrong release version fails closed
+ok 3 - wrong release version fails closed
+  ---
+  duration_ms: 3.868948
+  type: 'test'
+  ...
+# Subtest: network errors fail closed
+ok 4 - network errors fail closed
+  ---
+  duration_ms: 0.351255
+  type: 'test'
+  ...
+# Subtest: version prefix is not sufficient
+ok 5 - version prefix is not sufficient
+  ---
+  duration_ms: 0.822858
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.977807

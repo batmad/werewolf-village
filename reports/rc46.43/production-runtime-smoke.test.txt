@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 1 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 408.251368
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6487.346053

@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: a newer tab takes over a session and stale tab actions remain rejected after restart
+ok 1 - a newer tab takes over a session and stale tab actions remain rejected after restart
+  ---
+  duration_ms: 4782.298118
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4864.388062

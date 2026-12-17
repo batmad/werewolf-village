@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "testedReleaseVersion": "1.0.0-rc.47.07",
+  "importedInto": "1.0.0-rc.47.08",
+  "postGcHeapRangeMiB": 1.21,
+  "postGcHeapDriftMiB": 1.2,
+  "postGcHeapSlopeMiBPerMinute": 0.019
+}

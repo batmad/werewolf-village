@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 1 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 1.047993
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 2 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.158269
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 3 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 0.894421
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 4 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.101663
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 5 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.213683
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 6 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.143236
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 59.491132

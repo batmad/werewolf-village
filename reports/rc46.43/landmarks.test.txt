@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: public landmark selection uses server coordinates and radius
+ok 1 - public landmark selection uses server coordinates and radius
+  ---
+  duration_ms: 0.775419
+  type: 'test'
+  ...
+# Subtest: landmarks deny ghosts, non-day phases and unknown ids
+ok 2 - landmarks deny ghosts, non-day phases and unknown ids
+  ---
+  duration_ms: 0.192623
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 95.849227

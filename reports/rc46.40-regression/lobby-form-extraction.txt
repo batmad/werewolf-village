@@ -1,0 +1,21 @@
+RC46.40 lobby form module
+
+Files:
+- `src/lobby-form.ts`: typed lobby form controller.
+- `public/lobby-form.js`: generated browser module.
+- `public/app.js`: delegates setup and config reads to the controller.
+- `tests/lobby-form.test.js`: focused controller tests.
+
+Responsibilities:
+- Build role and timer fields.
+- Render role presets and apply preset counts.
+- Read numeric form values.
+- Render accessible validation summary.
+- Enable/disable Save based on shared validator result.
+- Remove event listeners and clear generated controls on teardown.
+
+Verification:
+- Lobby form tests: 4/4.
+- Full regression: 355/355.
+- Production smoke includes `/lobby-form.js`.
+- Production acceptance includes lobby form module asset.

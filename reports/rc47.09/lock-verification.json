@@ -1,0 +1,5 @@
+
+> werewolf-village@1.0.0-rc.47.09 lock:verify
+> node deploy/verify-lock.mjs
+
+{"version":"1.0.0-rc.47.09","packages":31,"sha256":"3d8fb517880d4f3b07bc0134175f1a774e6f381b01eccb10e58aec88a668e652"}

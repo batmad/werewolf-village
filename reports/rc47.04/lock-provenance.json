@@ -1,0 +1,9 @@
+{
+  "original_version": "1.0.0-rc.47.03",
+  "original_sha256": "6210cf6ce5230a2c13eb196e39d0e0e1b75806b49012ab390fe3e746daf33846",
+  "source_commit_reported": "0000000000000000000000000000000000000000",
+  "provenance_verified": false,
+  "new_version": "1.0.0-rc.47.04",
+  "new_sha256": "69f43e4f02d9f4bbc7dac9d01e15d90851bf5afb58d50cdcef716213a3a44528",
+  "changes": "root version fields only"
+}

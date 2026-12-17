@@ -1,0 +1,5 @@
+
+> werewolf-village@1.0.0-rc.47.09 build:verify-frozen
+> node deploy/verify-frozen-build.mjs
+
+{"release":"1.0.0-rc.47.09","files":60,"status":"matched","notice":"Byte consistency only; not runtime acceptance or independent build provenance."}

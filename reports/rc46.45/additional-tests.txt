@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 1 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.641592
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 2 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.372112
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 3 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.226633
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 4 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.173392
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 5 - release preflight passes packaged source
+  ---
+  duration_ms: 40.887297
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 6 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 99.120449
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 7 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 44.586878
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 8 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 44.222307
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 9 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 58.68857
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 10 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 42.823493
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 11 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 53.736455
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 12 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 45.005751
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 13 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 49.902071
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 14 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 41.950072
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 583.275174

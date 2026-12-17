@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 3.009154
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.275546
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.623872
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.453134
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 5.704093
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.246643
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 7 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.399613
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 8 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 5.913699
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 9 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 5.174264
+  type: 'test'
+  ...
+# Subtest: session cancellation interrupts request without waiting for deadline
+ok 10 - session cancellation interrupts request without waiting for deadline
+  ---
+  duration_ms: 0.835341
+  type: 'test'
+  ...
+# Subtest: already cancelled session never dispatches fetch
+ok 11 - already cancelled session never dispatches fetch
+  ---
+  duration_ms: 0.221275
+  type: 'test'
+  ...
+# Subtest: API client works without newer AbortSignal static helpers
+ok 12 - API client works without newer AbortSignal static helpers
+  ---
+  duration_ms: 0.177699
+  type: 'test'
+  ...
+# Subtest: cancelled session does not decode a late response body
+ok 13 - cancelled session does not decode a late response body
+  ---
+  duration_ms: 0.378121
+  type: 'test'
+  ...
+# Subtest: uncooperative transport cannot keep API pending past timeout
+ok 14 - uncooperative transport cannot keep API pending past timeout
+  ---
+  duration_ms: 10.139011
+  type: 'test'
+  ...
+# Subtest: uncooperative body decoder cannot keep API pending after session cancellation
+ok 15 - uncooperative body decoder cannot keep API pending after session cancellation
+  ---
+  duration_ms: 0.300755
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.628719

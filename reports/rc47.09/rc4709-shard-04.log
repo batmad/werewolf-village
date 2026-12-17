@@ -1,0 +1,487 @@
+Running shard 4/6: 18/107 test files
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 3.444793
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.350215
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.752087
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.449023
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 5.567743
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.243666
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 7 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.331697
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 8 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 6.055123
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 9 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 5.819912
+  type: 'test'
+  ...
+# Subtest: session cancellation interrupts request without waiting for deadline
+ok 10 - session cancellation interrupts request without waiting for deadline
+  ---
+  duration_ms: 0.6939
+  type: 'test'
+  ...
+# Subtest: already cancelled session never dispatches fetch
+ok 11 - already cancelled session never dispatches fetch
+  ---
+  duration_ms: 0.29376
+  type: 'test'
+  ...
+# Subtest: API client works without newer AbortSignal static helpers
+ok 12 - API client works without newer AbortSignal static helpers
+  ---
+  duration_ms: 0.183636
+  type: 'test'
+  ...
+# Subtest: cancelled session does not decode a late response body
+ok 13 - cancelled session does not decode a late response body
+  ---
+  duration_ms: 0.232017
+  type: 'test'
+  ...
+# Subtest: uncooperative transport cannot keep API pending past timeout
+ok 14 - uncooperative transport cannot keep API pending past timeout
+  ---
+  duration_ms: 11.498681
+  type: 'test'
+  ...
+# Subtest: uncooperative body decoder cannot keep API pending after session cancellation
+ok 15 - uncooperative body decoder cannot keep API pending after session cancellation
+  ---
+  duration_ms: 0.388462
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 16 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 2.780187
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 17 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.125336
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 18 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.258718
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 19 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 4.594685
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 20 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 0.632408
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 21 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.534701
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 22 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 0.638177
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 23 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 0.758828
+  type: 'test'
+  ...
+# Subtest: chat signatures distinguish IDs containing commas
+ok 24 - chat signatures distinguish IDs containing commas
+  ---
+  duration_ms: 0.494571
+  type: 'test'
+  ...
+# Subtest: json: concurrent final-seat joins cannot overfill a room
+ok 25 - json: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 241.01175
+  type: 'test'
+  ...
+# Subtest: json: concurrent host start requests start a match exactly once
+ok 26 - json: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 230.714934
+  type: 'test'
+  ...
+# (node:3126) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent final-seat joins cannot overfill a room
+ok 27 - sqlite: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 128.817171
+  type: 'test'
+  ...
+# (node:3159) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent host start requests start a match exactly once
+ok 28 - sqlite: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 198.875271
+  type: 'test'
+  ...
+# Subtest: Docker stores SQLite state under the persistent application data path
+ok 29 - Docker stores SQLite state under the persistent application data path
+  ---
+  duration_ms: 8.33507
+  type: 'test'
+  ...
+# Subtest: Compose mounts a named persistent volume at the SQLite data path
+ok 30 - Compose mounts a named persistent volume at the SQLite data path
+  ---
+  duration_ms: 1.930543
+  type: 'test'
+  ...
+# Subtest: Compose does not publish the application port on all host interfaces
+ok 31 - Compose does not publish the application port on all host interfaces
+  ---
+  duration_ms: 1.887058
+  type: 'test'
+  ...
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 32 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 0.773199
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 33 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.166139
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 34 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 0.397956
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 35 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.174221
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 36 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.123365
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 37 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 0.175783
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 38 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.225377
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 39 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 0.425748
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 40 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 1.144074
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 41 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 176.456661
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 42 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 151.177785
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 43 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 112.869899
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 44 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 103.891604
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 45 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 79.065943
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 46 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 117.285406
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 47 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 91.793505
+  type: 'test'
+  ...
+# Subtest: night lighting is baked once and reused across frames
+ok 48 - night lighting is baked once and reused across frames
+  ---
+  duration_ms: 52.16404
+  type: 'test'
+  ...
+# Subtest: requires terminal and subsequent reset from every player, per match
+ok 49 - requires terminal and subsequent reset from every player, per match
+  ---
+  duration_ms: 0.793889
+  type: 'test'
+  ...
+# Subtest: rejects missing active frames and invalid player sets
+ok 50 - rejects missing active frames and invalid player sets
+  ---
+  duration_ms: 0.359278
+  type: 'test'
+  ...
+# Subtest: json: same browser session reconnects to active match after stream loss and server restart
+ok 51 - json: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8528.187228
+  type: 'test'
+  ...
+# (node:3368) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:3384) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: same browser session reconnects to active match after stream loss and server restart
+ok 52 - sqlite: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8640.594859
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 53 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 2.001029
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 54 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.343735
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 55 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 0.319008
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 56 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.262944
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 57 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.242343
+  type: 'test'
+  ...
+# Subtest: profiling endpoint is unavailable unless explicitly enabled
+ok 58 - profiling endpoint is unavailable unless explicitly enabled
+  ---
+  duration_ms: 165.33519
+  type: 'test'
+  ...
+# Subtest: private room password, snapshot and restart recovery
+ok 59 - private room password, snapshot and restart recovery
+  ---
+  duration_ms: 518.371727
+  type: 'test'
+  ...
+# Subtest: Hunter shot and Cupid bond cascades resolve before the win condition
+ok 60 - Hunter shot and Cupid bond cascades resolve before the win condition
+  ---
+  duration_ms: 1.186508
+  type: 'test'
+  ...
+# Subtest: a Jester killed by a Hunter shot does not win as a direct-vote elimination
+ok 61 - a Jester killed by a Hunter shot does not win as a direct-vote elimination
+  ---
+  duration_ms: 0.262153
+  type: 'test'
+  ...
+# Subtest: a Jester directly eliminated by plurality wins even when elimination cascades
+ok 62 - a Jester directly eliminated by plurality wins even when elimination cascades
+  ---
+  duration_ms: 0.183525
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+ok 63 - doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+  ---
+  duration_ms: 0.651957
+  type: 'test'
+  ...
+# Subtest: expired phase remains unpublished while storage fails, commits exactly once after recovery
+ok 64 - expired phase remains unpublished while storage fails, commits exactly once after recovery
+  ---
+  duration_ms: 495.419998
+  type: 'test'
+  ...
+# Subtest: server uses the shared lobby validator for create and configure
+ok 65 - server uses the shared lobby validator for create and configure
+  ---
+  duration_ms: 149.591057
+  type: 'test'
+  ...
+# Subtest: non-host cannot use shared configuration to alter a room
+ok 66 - non-host cannot use shared configuration to alter a room
+  ---
+  duration_ms: 85.343129
+  type: 'test'
+  ...
+# Subtest: stalled SSE handshake aborts only the attempt
+ok 67 - stalled SSE handshake aborts only the attempt
+  ---
+  duration_ms: 10.843288
+  type: 'test'
+  ...
+# Subtest: successful handshake disables deadline while retaining session cancellation
+ok 68 - successful handshake disables deadline while retaining session cancellation
+  ---
+  duration_ms: 30.56301
+  type: 'test'
+  ...
+# Subtest: already canceled session cannot open a new attempt
+ok 69 - already canceled session cannot open a new attempt
+  ---
+  duration_ms: 0.475873
+  type: 'test'
+  ...
+# Subtest: static file server refuses symlinks that resolve outside public root
+ok 70 - static file server refuses symlinks that resolve outside public root
+  ---
+  duration_ms: 185.782366
+  type: 'test'
+  ...
+# Subtest: static server still serves files inside public root
+ok 71 - static server still serves files inside public root
+  ---
+  duration_ms: 69.823513
+  type: 'test'
+  ...
+# Subtest: static file server rejects encoded traversal attempts without exposing outside files
+ok 72 - static file server rejects encoded traversal attempts without exposing outside files
+  ---
+  duration_ms: 76.632356
+  type: 'test'
+  ...
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 73 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 1.049352
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 74 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.15994
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 75 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 0.984425
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 76 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.145147
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 77 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.151537
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 78 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.096134
+  type: 'test'
+  ...
+1..78
+# tests 78
+# suites 0
+# pass 78
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17427.179133

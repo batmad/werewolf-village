@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 1 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 230.683726
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 2 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 106.012045
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 3 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 1.90267
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 4 - expired window resets the counter
+  ---
+  duration_ms: 0.667007
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 5 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.127703
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 6 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.101613
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 7 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.405452
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 8 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.186832
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 9 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 3.587442
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 10 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.19878
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 11 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.421275
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 12 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.395687
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 13 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.216166
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 14 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.146501
+  type: 'test'
+  ...
+# Subtest: authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+ok 15 - authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+  ---
+  duration_ms: 889.66304
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 970.382848

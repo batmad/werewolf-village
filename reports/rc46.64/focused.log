@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 1 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 0.659301
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 2 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.156899
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 3 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 1.392194
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 4 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 0.184491
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 5 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.279144
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 6 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.798722
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 7 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.333487
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 8 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.265694
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 9 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.180184
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 10 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.300056
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 11 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.251813
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 12 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.33637
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 65.600154

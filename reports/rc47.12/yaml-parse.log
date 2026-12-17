@@ -1,0 +1,4 @@
+PASS .github/workflows/release-candidate.yml
+PASS .github/workflows/acceptance.yml
+PASS .github/workflows/ci.yml
+3/3 workflow YAML files parsed

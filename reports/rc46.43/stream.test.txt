@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: snapshot deduplication preserves changes and heartbeat
+ok 1 - snapshot deduplication preserves changes and heartbeat
+  ---
+  duration_ms: 1.037147
+  type: 'test'
+  ...
+# Subtest: live SSE suppresses identical snapshots and delivers changed state
+ok 2 - live SSE suppresses identical snapshots and delivers changed state
+  ---
+  duration_ms: 969.858221
+  type: 'test'
+  ...
+# Subtest: heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+ok 3 - heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+  ---
+  duration_ms: 0.358031
+  type: 'test'
+  ...
+# Subtest: snapshot refresh is skipped until revision or timed boundary changes
+ok 4 - snapshot refresh is skipped until revision or timed boundary changes
+  ---
+  duration_ms: 0.197048
+  type: 'test'
+  ...
+# Subtest: heartbeat-only packet uses valid SSE line endings
+ok 5 - heartbeat-only packet uses valid SSE line endings
+  ---
+  duration_ms: 0.21192
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1040.376515

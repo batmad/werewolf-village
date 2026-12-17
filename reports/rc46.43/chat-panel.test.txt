@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 1 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 0.891074
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 2 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 0.786607
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 3 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 20.594265
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 4 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 16.761621
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 5 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 2.221933
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 237.473664

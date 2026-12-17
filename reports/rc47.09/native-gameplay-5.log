@@ -1,0 +1,10 @@
+
+> werewolf-village@1.0.0-rc.47.09 production:gameplay
+> node deploy/production-gameplay-acceptance.mjs http://127.0.0.1:3187 5
+
+PASS 5 authenticated clients create and join one room
+PASS invalid and non-host configuration changes are rejected without mutating room
+PASS host starts match; 5 clients receive consistent phase and private role assignments
+PASS private game state remains behind authentication
+PASS authenticated SSE delivers initial live game snapshot
+5/5 production gameplay acceptance checks passed

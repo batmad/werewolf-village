@@ -1,0 +1,568 @@
+Running shard 1/6: 18/107 test files
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 0.860219
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.154812
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.146871
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.195132
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.297536
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.263435
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 7 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 7.056975
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 8 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.445457
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 9 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 0.337746
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 10 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 0.909743
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 11 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.209955
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 12 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 3.578482
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 13 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 0.202744
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 14 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.38674
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — json
+ok 15 - active match and authenticated sessions survive abrupt process kill — json
+  ---
+  duration_ms: 401.455815
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — sqlite
+ok 16 - active match and authenticated sessions survive abrupt process kill — sqlite
+  ---
+  duration_ms: 243.023865
+  type: 'test'
+  ...
+# Subtest: phase transition is emitted once for the same match
+ok 17 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 2.11556
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 18 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.20707
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 19 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 1.595571
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 20 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 0.181402
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 21 - unknown phases fall back safely
+  ---
+  duration_ms: 0.154552
+  type: 'test'
+  ...
+# Subtest: full match, isolation, vote, winner, rematch, host transfer
+ok 22 - full match, isolation, vote, winner, rematch, host transfer
+  ---
+  duration_ms: 30565.37433
+  type: 'test'
+  ...
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 23 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 258.139015
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 24 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 115.081496
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 25 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.149331
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 26 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.764355
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 27 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.484796
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 28 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.410665
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 29 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 0.633589
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 30 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 104.762098
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 31 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.416344
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 32 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.259218
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 33 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 1.245376
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 34 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.318637
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 35 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 207.488642
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 36 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.425635
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 37 - expired window resets the counter
+  ---
+  duration_ms: 0.659018
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 38 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.117006
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 39 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.311767
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 40 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.532317
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 41 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.185769
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 42 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 4.234104
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 43 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.230386
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 44 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.332738
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 45 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.42097
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 46 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.186529
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 47 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.358196
+  type: 'test'
+  ...
+# Subtest: request byte limit rejects oversized multibyte JSON
+ok 48 - request byte limit rejects oversized multibyte JSON
+  ---
+  duration_ms: 108.856727
+  type: 'test'
+  ...
+# Subtest: split UTF-8 bytes retain player name
+ok 49 - split UTF-8 bytes retain player name
+  ---
+  duration_ms: 130.758226
+  type: 'test'
+  ...
+# Subtest: health reports degraded storage and recovers after a successful retry
+ok 50 - health reports degraded storage and recovers after a successful retry
+  ---
+  duration_ms: 1411.938568
+  type: 'test'
+  ...
+# (node:18118) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: failed durable join and leave roll back sessions and persisted snapshot
+ok 51 - failed durable join and leave roll back sessions and persisted snapshot
+  ---
+  duration_ms: 1433.725635
+  type: 'test'
+  ...
+# Subtest: SQLite write lock rolls back join and leave, recovers durable snapshot
+ok 52 - SQLite write lock rolls back join and leave, recovers durable snapshot
+  ---
+  duration_ms: 1406.629294
+  type: 'test'
+  ...
+# Subtest: wolf tie and abstention have no victim
+ok 53 - wolf tie and abstention have no victim
+  ---
+  duration_ms: 1.789902
+  type: 'test'
+  ...
+# Subtest: seer learns alignment; doctor prevents attack
+ok 54 - seer learns alignment; doctor prevents attack
+  ---
+  duration_ms: 0.314962
+  type: 'test'
+  ...
+# Subtest: bodyguard substitutes for victim
+ok 55 - bodyguard substitutes for victim
+  ---
+  duration_ms: 0.303154
+  type: 'test'
+  ...
+# Subtest: witch spends each potion once
+ok 56 - witch spends each potion once
+  ---
+  duration_ms: 0.922872
+  type: 'test'
+  ...
+# Subtest: hunter last shot triggers once on elimination
+ok 57 - hunter last shot triggers once on elimination
+  ---
+  duration_ms: 0.281181
+  type: 'test'
+  ...
+# Subtest: Cupid bonds players and cascades death
+ok 58 - Cupid bonds players and cascades death
+  ---
+  duration_ms: 0.230526
+  type: 'test'
+  ...
+# Subtest: Jester wins only by direct vote
+ok 59 - Jester wins only by direct vote
+  ---
+  duration_ms: 0.424797
+  type: 'test'
+  ...
+# Subtest: vote tie advances round; wolf parity wins
+ok 60 - vote tie advances round; wolf parity wins
+  ---
+  duration_ms: 0.303354
+  type: 'test'
+  ...
+# Subtest: last surviving lovers win; no survivors handled
+ok 61 - last surviving lovers win; no survivors handled
+  ---
+  duration_ms: 1.267389
+  type: 'test'
+  ...
+# Subtest: hunter shot can end the match after a vote elimination
+ok 62 - hunter shot can end the match after a vote elimination
+  ---
+  duration_ms: 0.504176
+  type: 'test'
+  ...
+# Subtest: mutual hunter targets resolve once without recursive elimination
+ok 63 - mutual hunter targets resolve once without recursive elimination
+  ---
+  duration_ms: 0.254681
+  type: 'test'
+  ...
+# Subtest: elimination cascades are iterative and handle long linked chains
+ok 64 - elimination cascades are iterative and handle long linked chains
+  ---
+  duration_ms: 18.233843
+  type: 'test'
+  ...
+# Subtest: cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+ok 65 - cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+  ---
+  duration_ms: 0.331987
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice on the same target
+ok 66 - doctor protection prevents bodyguard sacrifice on the same target
+  ---
+  duration_ms: 0.173831
+  type: 'test'
+  ...
+# Subtest: witch healing and doctor protection are both consumed when stacked
+ok 67 - witch healing and doctor protection are both consumed when stacked
+  ---
+  duration_ms: 0.155823
+  type: 'test'
+  ...
+# Subtest: witch poison resolves even when the same player is protected from wolf attack
+ok 68 - witch poison resolves even when the same player is protected from wolf attack
+  ---
+  duration_ms: 0.265998
+  type: 'test'
+  ...
+# Subtest: wolf attack and witch poison cascades do not eliminate a player twice
+ok 69 - wolf attack and witch poison cascades do not eliminate a player twice
+  ---
+  duration_ms: 0.184867
+  type: 'test'
+  ...
+# Subtest: terminal victory is idempotent and cannot be overwritten by later finish checks
+ok 70 - terminal victory is idempotent and cannot be overwritten by later finish checks
+  ---
+  duration_ms: 0.167431
+  type: 'test'
+  ...
+# Subtest: repeated win calls do not append duplicate terminal messages
+ok 71 - repeated win calls do not append duplicate terminal messages
+  ---
+  duration_ms: 0.160561
+  type: 'test'
+  ...
+# Subtest: terminal room rejects phase changes, eliminations and further advancement
+ok 72 - terminal room rejects phase changes, eliminations and further advancement
+  ---
+  duration_ms: 0.315933
+  type: 'test'
+  ...
+# Subtest: terminal victory clears obsolete pending actions
+ok 73 - terminal victory clears obsolete pending actions
+  ---
+  duration_ms: 0.113581
+  type: 'test'
+  ...
+# Subtest: authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+ok 74 - authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+  ---
+  duration_ms: 726.275903
+  type: 'test'
+  ...
+# Subtest: living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+ok 75 - living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+  ---
+  duration_ms: 1.002001
+  type: 'test'
+  ...
+# Subtest: role, actions and private messages are scoped independently per viewer
+ok 76 - role, actions and private messages are scoped independently per viewer
+  ---
+  duration_ms: 0.858247
+  type: 'test'
+  ...
+# Subtest: end phase reveals roles while retaining coordinate zone boundaries
+ok 77 - end phase reveals roles while retaining coordinate zone boundaries
+  ---
+  duration_ms: 0.211587
+  type: 'test'
+  ...
+# Subtest: viewer snapshots never expose another player private role state or action payload
+ok 78 - viewer snapshots never expose another player private role state or action payload
+  ---
+  duration_ms: 0.150075
+  type: 'test'
+  ...
+# Subtest: dead non-wolf receives ghost channel but never wolf channel
+ok 79 - dead non-wolf receives ghost channel but never wolf channel
+  ---
+  duration_ms: 0.141742
+  type: 'test'
+  ...
+# Subtest: eliminated wolf loses living wolf roster and private wolf channel
+ok 80 - eliminated wolf loses living wolf roster and private wolf channel
+  ---
+  duration_ms: 0.203665
+  type: 'test'
+  ...
+# Subtest: living Werewolf roster excludes eliminated teammates
+ok 81 - living Werewolf roster excludes eliminated teammates
+  ---
+  duration_ms: 0.176735
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 82 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 5.154664
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 83 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 0.630635
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 84 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.38713
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 85 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.295423
+  type: 'test'
+  ...
+# Subtest: SSE abort releases reader even if upstream cancellation never settles
+ok 86 - SSE abort releases reader even if upstream cancellation never settles
+  ---
+  duration_ms: 0.530175
+  type: 'test'
+  ...
+# Subtest: already aborted SSE releases reader without waiting on upstream cleanup
+ok 87 - already aborted SSE releases reader without waiting on upstream cleanup
+  ---
+  duration_ms: 0.344476
+  type: 'test'
+  ...
+# Subtest: silent SSE stream times out and releases reader even with stalled upstream cleanup
+ok 88 - silent SSE stream times out and releases reader even with stalled upstream cleanup
+  ---
+  duration_ms: 20.671616
+  type: 'test'
+  ...
+# Subtest: heartbeat comments renew idle deadline without dispatching messages
+ok 89 - heartbeat comments renew idle deadline without dispatching messages
+  ---
+  duration_ms: 40.221
+  type: 'test'
+  ...
+# players=5 initialSSE=47ms reconnect=144ms stateP95=3ms
+# Subtest: stress: 5 players connect, synchronize and reconnect concurrently
+ok 90 - stress: 5 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 378.620237
+  type: 'test'
+  ...
+# players=10 initialSSE=103ms reconnect=149ms stateP95=5ms
+# Subtest: stress: 10 players connect, synchronize and reconnect concurrently
+ok 91 - stress: 10 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 378.03625
+  type: 'test'
+  ...
+# players=15 initialSSE=98ms reconnect=149ms stateP95=13ms
+# Subtest: stress: 15 players connect, synchronize and reconnect concurrently
+ok 92 - stress: 15 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 425.196306
+  type: 'test'
+  ...
+1..92
+# tests 92
+# suites 0
+# pass 92
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 30734.957117

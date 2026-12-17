@@ -1,0 +1,34 @@
+{
+  "status": "partial",
+  "backend": "sqlite",
+  "requestedMatches": 2,
+  "completedMatches": 1,
+  "players": 5,
+  "sameServer": true,
+  "sameSessions": true,
+  "elapsedMs": 30639,
+  "ssePackets": [
+    5,
+    5,
+    6,
+    6,
+    6
+  ],
+  "heapSamples": [
+    {
+      "elapsedMs": 166.60726499999998,
+      "heapAfterGcMiB": 6.958282470703125,
+      "rssMiB": 36.796875
+    },
+    {
+      "elapsedMs": 30638.690269,
+      "heapAfterGcMiB": 7.339179992675781,
+      "rssMiB": 40.859375
+    }
+  ],
+  "heapTrend": {
+    "postGcHeapRangeMiB": 0.38,
+    "postGcHeapDriftMiB": 0.38,
+    "postGcHeapSlopeMiBPerMinute": 0.75
+  }
+}

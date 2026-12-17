@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: stalled SSE handshake aborts only the attempt
+ok 1 - stalled SSE handshake aborts only the attempt
+  ---
+  duration_ms: 11.108344
+  type: 'test'
+  ...
+# Subtest: successful handshake disables deadline while retaining session cancellation
+ok 2 - successful handshake disables deadline while retaining session cancellation
+  ---
+  duration_ms: 30.427115
+  type: 'test'
+  ...
+# Subtest: already canceled session cannot open a new attempt
+ok 3 - already canceled session cannot open a new attempt
+  ---
+  duration_ms: 0.421927
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 4 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 6.034833
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 5 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 0.663041
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 6 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.466294
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 7 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.262126
+  type: 'test'
+  ...
+# Subtest: SSE abort releases reader even if upstream cancellation never settles
+ok 8 - SSE abort releases reader even if upstream cancellation never settles
+  ---
+  duration_ms: 0.535148
+  type: 'test'
+  ...
+# Subtest: already aborted SSE releases reader without waiting on upstream cleanup
+ok 9 - already aborted SSE releases reader without waiting on upstream cleanup
+  ---
+  duration_ms: 0.447926
+  type: 'test'
+  ...
+# Subtest: silent SSE stream times out and releases reader even with stalled upstream cleanup
+ok 10 - silent SSE stream times out and releases reader even with stalled upstream cleanup
+  ---
+  duration_ms: 20.478708
+  type: 'test'
+  ...
+# Subtest: heartbeat comments renew idle deadline without dispatching messages
+ok 11 - heartbeat comments renew idle deadline without dispatching messages
+  ---
+  duration_ms: 41.468568
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 140.161191

@@ -1,0 +1,202 @@
+TAP version 13
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 1 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 2.676787
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 2 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.169589
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 3 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.231198
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 4 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 9.316306
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 5 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 0.995888
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 6 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.792873
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 7 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 1.051142
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 8 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 1.12966
+  type: 'test'
+  ...
+# Subtest: chat signatures distinguish IDs containing commas
+ok 9 - chat signatures distinguish IDs containing commas
+  ---
+  duration_ms: 0.589697
+  type: 'test'
+  ...
+# Subtest: late React adapter receives current rows only; reset and destroy release private messages
+ok 10 - late React adapter receives current rows only; reset and destroy release private messages
+  ---
+  duration_ms: 2.369024
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 11 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 4.14761
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 12 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.713944
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 13 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.580564
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 14 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.369175
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 15 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.623208
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 16 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.55168
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 17 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.605782
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 18 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.404048
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 19 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 2.48624
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 20 - release preflight passes packaged source
+  ---
+  duration_ms: 73.570398
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 21 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 72.099966
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 22 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 48.435783
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 23 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 49.725253
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 24 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 61.267789
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 25 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 50.788518
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 26 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 49.873335
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 27 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 41.99676
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 28 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 45.626953
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 29 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 54.972663
+  type: 'test'
+  ...
+# Subtest: Docker ships the built React bundle from a separate frontend stage
+ok 30 - Docker ships the built React bundle from a separate frontend stage
+  ---
+  duration_ms: 1.415249
+  type: 'test'
+  ...
+# Subtest: hosted browser acceptance requires actual React roster and complete player count
+ok 31 - hosted browser acceptance requires actual React roster and complete player count
+  ---
+  duration_ms: 0.609557
+  type: 'test'
+  ...
+# Subtest: roster preserves host, readiness and offline labels as plain text
+ok 32 - roster preserves host, readiness and offline labels as plain text
+  ---
+  duration_ms: 1.723243
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 640.782399

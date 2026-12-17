@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 1 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 375.075203
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 2 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 198.528327
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 738.196507

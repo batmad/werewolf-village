@@ -1,0 +1,3 @@
+.github/workflows/acceptance.yml YAML_PARSE_PASS
+.github/workflows/ci.yml YAML_PARSE_PASS
+.github/workflows/release-candidate.yml YAML_PARSE_PASS

@@ -1,0 +1,50 @@
+
+> werewolf-village@1.0.0-rc.46.41 production:https-local
+> python3 deploy/local-https-acceptance.py
+
+nginx: the configuration file /mnt/data/.local-https-l8uwwwl3/nginx.conf syntax is ok
+nginx: configuration file /mnt/data/.local-https-l8uwwwl3/nginx.conf test is successful
+PASS real Nginx TLS proxy with certificate verification
+PASS /live
+PASS /ready
+PASS /health
+PASS /
+PASS /app.js
+PASS /art.js
+PASS /style.css
+PASS /assets/ravenwood.svg
+PASS /assets/day.png
+PASS /assets/night.png
+PASS /assets/characters.png
+PASS /assets/hall-interior.svg
+PASS /interior.js
+PASS /lobby-validation.js
+PASS /lobby-form.js
+PASS /chat-panel.js
+PASS /api-client.js
+PASS unauthenticated stream rejected
+18/18 checks passed
+PASS liveness: ok
+PASS readiness: ok
+PASS health: ok
+PASS application shell: ok
+PASS client target module: ok
+PASS lobby form module: ok
+PASS chat panel module: ok
+PASS security headers: ok
+PASS missing private API auth: ok
+PASS unauthenticated state POST: 401
+10/10 production acceptance checks passed
+PASS 5 authenticated clients create and join one room
+PASS invalid and non-host configuration changes are rejected without mutating room
+PASS host starts match; 5 clients receive consistent phase and private role assignments
+PASS private game state remains behind authentication
+PASS authenticated SSE delivers initial live game snapshot
+5/5 production gameplay acceptance checks passed
+PASS 15 authenticated clients create and join one room
+PASS invalid and non-host configuration changes are rejected without mutating room
+PASS host starts match; 15 clients receive consistent phase and private role assignments
+PASS private game state remains behind authentication
+PASS authenticated SSE delivers initial live game snapshot
+5/5 production gameplay acceptance checks passed
+PASS local HTTPS acceptance (not public staging)

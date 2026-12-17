@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 1 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.166524
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 2 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.326566
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 3 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.517988
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 4 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 4.974004
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 5 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.287527
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 6 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 2.36729
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 7 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.495133
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 8 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 0.923584
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 9 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.902452
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 10 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 0.736079
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 11 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.240606
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 12 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.163468
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 13 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.145411
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 14 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.246294
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 15 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.244622
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 16 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.274027
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 17 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.314008
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 18 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.253746
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 19 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.438708
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 89.705455

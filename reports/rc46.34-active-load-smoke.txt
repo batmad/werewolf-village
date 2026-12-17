@@ -1,0 +1,18 @@
+RC46.34 Active-load smoke evidence
+
+Test suite: npm run test:load-smoke
+Result: 2/2 passed; total duration 32.44 seconds.
+
+JSON backend:
+- 3 isolated rooms × 10 players = 30 players.
+- 30 SSE streams; 840/840 coordinate-changing movement requests.
+- Movement P95 22.81 ms; 930 SSE packets.
+- All 30 players received snapshots; room isolation and role privacy passed.
+
+SQLite backend:
+- 3 isolated rooms × 10 players = 30 players.
+- 30 SSE streams; 840/840 coordinate-changing movement requests.
+- Movement P95 23.67 ms; 920 SSE packets.
+- All 30 players received snapshots; room isolation and role privacy passed.
+
+This is a 5-second active window per backend, not a sustained external soak.

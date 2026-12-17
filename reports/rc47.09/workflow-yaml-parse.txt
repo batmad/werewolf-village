@@ -1,0 +1,5 @@
+PASS .github/workflows/acceptance.yml
+PASS .github/workflows/ci.yml
+PASS .github/workflows/dependency-lock.yml
+PASS .github/workflows/endurance.yml
+PASS .github/workflows/release-candidate.yml

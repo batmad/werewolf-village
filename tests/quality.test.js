@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {qualityFor,resolution,frameDue,renderQuality} from '../public/quality.js';
+test('quality presets cap pixel workload and retain valid defaults',()=>{assert.deepEqual(resolution(844,390,3,'low'),[633,293]);assert.deepEqual(resolution(844,390,3,'medium'),[844,390]);assert.deepEqual(resolution(844,390,3,'high'),[1266,585]);assert.equal(qualityFor('constructor'),qualityFor('medium'));assert.equal(qualityFor('low').effects,false);});
+test('frame budget targets and first frame',()=>{assert.equal(frameDue(0,-Infinity,'low'),true);assert.equal(frameDue(16.67,0,'low'),false);assert.equal(frameDue(33.33,0,'low'),true);assert.equal(frameDue(16.67,0,'high'),true);});
+
+test('reduced motion disables decorative canvas effects without changing frame rate or resolution',()=>{for(const name of ['low','medium','high','invalid']){const normal=qualityFor(name);assert.equal(renderQuality(name,false),normal);assert.deepEqual(renderQuality(name,true),{...normal,effects:false});assert.equal(qualityFor(name),normal);}});

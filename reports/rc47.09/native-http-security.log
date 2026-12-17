@@ -1,0 +1,15 @@
+
+> werewolf-village@1.0.0-rc.47.09 production:acceptance
+> node deploy/production-acceptance.mjs http://127.0.0.1:3187
+
+PASS liveness: ok
+PASS readiness: ok
+PASS health: ok
+PASS application shell: ok
+PASS client target module: ok
+PASS lobby form module: ok
+PASS chat panel module: ok
+PASS security headers: ok
+PASS missing private API auth: ok
+PASS unauthenticated state POST: 401
+10/10 production acceptance checks passed

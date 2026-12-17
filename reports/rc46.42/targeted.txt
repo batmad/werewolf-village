@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.029405
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.180172
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.233753
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.197919
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.546375
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.149496
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.266612
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.158139
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.403049
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.498282
+  type: 'test'
+  ...
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 11 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 15.607932
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 12 - release preflight passes packaged source
+  ---
+  duration_ms: 37.454351
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 13 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 51.304598
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 14 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 45.358342
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 15 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 40.913079
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 16 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 44.556081
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 17 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 42.990347
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 18 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 40.731033
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 19 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 33.727627
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 20 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 38.264084
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 21 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 36.183065
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 22 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.212231
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 23 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.351391
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 24 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.386754
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 25 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 4.904367
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 26 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.42376
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 27 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 0.380665
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 28 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 1.008704
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 29 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 1.647719
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 30 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 1.296388
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 31 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 1.226993
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 32 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.411812
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 33 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.285271
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 34 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.24484
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 35 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.379713
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 36 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.374445
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 37 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.469089
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 38 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.54904
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 39 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.399102
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 40 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.786658
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 471.777914

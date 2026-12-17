@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 1.403553
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.243264
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.204376
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.274982
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.378868
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.221853
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.478206
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.224667
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.559098
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.715812
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.342894
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.232018
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 13 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.229654
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 14 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.168963
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 15 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 0.999507
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 16 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.269844
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 17 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.216024
+  type: 'test'
+  ...
+# Subtest: reusable release Docker acceptance supplies the required trusted proxy and waits for health
+ok 18 - reusable release Docker acceptance supplies the required trusted proxy and waits for health
+  ---
+  duration_ms: 0.137246
+  type: 'test'
+  ...
+# Subtest: release candidate aggregates hosted artifacts into a commit-bound SHA-256 evidence index
+ok 19 - release candidate aggregates hosted artifacts into a commit-bound SHA-256 evidence index
+  ---
+  duration_ms: 0.132819
+  type: 'test'
+  ...
+# Subtest: release evidence index records commit context and sorted SHA-256 inventory
+ok 20 - release evidence index records commit context and sorted SHA-256 inventory
+  ---
+  duration_ms: 23.590927
+  type: 'test'
+  ...
+# Subtest: release evidence index rejects malformed commit identity
+ok 21 - release evidence index rejects malformed commit identity
+  ---
+  duration_ms: 2.520387
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 98.071396

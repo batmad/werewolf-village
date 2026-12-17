@@ -1,0 +1,16 @@
+[Unit]
+Description=Update Werewolf Village staging DuckDNS record
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/werewolf-staging/duckdns.env
+ExecStart=/usr/bin/python3 /usr/local/lib/werewolf-staging/duckdns-update.py
+User=root
+Group=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictAddressFamilies=AF_INET AF_INET6

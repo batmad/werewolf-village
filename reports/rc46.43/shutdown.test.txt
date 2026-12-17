@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 1 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 170.709322
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 264.744587

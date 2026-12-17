@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 4.358532
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.279532
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.222666
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.233593
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.405262
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.254935
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.460125
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 8 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.239342
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 9 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.61577
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 10 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.82719
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 11 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.756433
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 12 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.45002
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 13 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.301125
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 14 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.199832
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 15 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 0.280714
+  type: 'test'
+  ...
+# Subtest: partial soak evidence is immutable and separate from final report
+ok 16 - partial soak evidence is immutable and separate from final report
+  ---
+  duration_ms: 11.578056
+  type: 'test'
+  ...
+# Subtest: checkpoint rejects invalid counts and passed status
+ok 17 - checkpoint rejects invalid counts and passed status
+  ---
+  duration_ms: 0.295807
+  type: 'test'
+  ...
+# Subtest: final soak report is complete and immutable
+ok 18 - final soak report is complete and immutable
+  ---
+  duration_ms: 4.015464
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 19 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.186432
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 20 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.174243
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 21 - empty samples are represented safely
+  ---
+  duration_ms: 1.265632
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 22 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.481066
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 23 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.225771
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 24 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.164259
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.883585

@@ -1,0 +1,12 @@
+/data/
+/node_modules/
+.env
+*.tmp
+
+/public/react-roster.bundle.js
+/.env.*
+!/.env.example
+/artifacts/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

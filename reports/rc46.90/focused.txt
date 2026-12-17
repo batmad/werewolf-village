@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 1 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 1.804606
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 2 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.289255
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 3 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.27213
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 4 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.165348
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 5 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.273241
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 6 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.298039
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 7 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.302946
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 8 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.157727
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 9 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 0.836219
+  type: 'test'
+  ...
+# Subtest: HUD handoff transfers only current text and skips duplicate updates
+ok 10 - HUD handoff transfers only current text and skips duplicate updates
+  ---
+  duration_ms: 1.62787
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 11 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 0.986414
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 12 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.230928
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 13 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.334263
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 14 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.200642
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 15 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.243577
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports how many players are still needed
+ok 16 - lobby guidance reports how many players are still needed
+  ---
+  duration_ms: 0.959544
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports waiting players after room is full
+ok 17 - lobby guidance reports waiting players after room is full
+  ---
+  duration_ms: 0.195955
+  type: 'test'
+  ...
+# Subtest: lobby guidance allows host to start only when all slots are ready
+ok 18 - lobby guidance allows host to start only when all slots are ready
+  ---
+  duration_ms: 0.21928
+  type: 'test'
+  ...
+# Subtest: lobby guidance fails safely for over-capacity and non-lobby states
+ok 19 - lobby guidance fails safely for over-capacity and non-lobby states
+  ---
+  duration_ms: 1.18917
+  type: 'test'
+  ...
+# Subtest: Docker ships the built React bundle from a separate frontend stage
+ok 20 - Docker ships the built React bundle from a separate frontend stage
+  ---
+  duration_ms: 1.446477
+  type: 'test'
+  ...
+# Subtest: hosted browser acceptance requires actual React roster and complete player count
+ok 21 - hosted browser acceptance requires actual React roster and complete player count
+  ---
+  duration_ms: 0.621836
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 150.71315

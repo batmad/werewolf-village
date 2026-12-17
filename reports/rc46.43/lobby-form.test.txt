@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 1 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.692154
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 2 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.96687
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 3 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.509374
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 4 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.300307
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 146.578691

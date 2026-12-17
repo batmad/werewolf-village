@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: partial soak evidence is immutable and separate from final report
+ok 1 - partial soak evidence is immutable and separate from final report
+  ---
+  duration_ms: 10.036088
+  type: 'test'
+  ...
+# Subtest: checkpoint rejects invalid counts and passed status
+ok 2 - checkpoint rejects invalid counts and passed status
+  ---
+  duration_ms: 0.254935
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 3 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.249287
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 4 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.153982
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 5 - empty samples are represented safely
+  ---
+  duration_ms: 0.809032
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 6 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.3308
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 7 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.214924
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 8 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.169216
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 9 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.710253
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 10 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.262106
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 11 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.336318
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 12 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.188515
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 13 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 0.45695
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 14 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.25814
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 15 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.24484
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 16 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.19846
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 17 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.512835
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 18 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.452113
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 19 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 0.29128
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 77.049713

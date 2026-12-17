@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+ok 1 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 69.259843
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 154.198535

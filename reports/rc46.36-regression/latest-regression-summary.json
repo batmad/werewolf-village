@@ -1,0 +1,73 @@
+{
+  "release": "1.0.0-rc.46.36",
+  "runtime": "Node.js v22.16.0",
+  "shardCount": 6,
+  "passed": 342,
+  "failed": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "shard": 1,
+      "tests": 98,
+      "passed": 98,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 2,
+      "tests": 39,
+      "passed": 39,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 3,
+      "tests": 48,
+      "passed": 48,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 4,
+      "tests": 59,
+      "passed": 59,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 5,
+      "tests": 57,
+      "passed": 57,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 6,
+      "tests": 41,
+      "passed": 41,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    }
+  ],
+  "focusedAccessibilityTests": {
+    "passed": 4,
+    "total": 4
+  },
+  "releasePreflight": {
+    "passed": 32,
+    "total": 32
+  },
+  "productionEnvironmentPreflight": "passed",
+  "javascriptSyntax": "passed",
+  "typescriptStrictBuild": "passed (16 modules)",
+  "systemdUnitVerification": "passed",
+  "ciWorkflowYaml": "parsed successfully; hosted execution not run",
+  "status": "passed"
+}

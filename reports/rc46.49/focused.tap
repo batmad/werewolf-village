@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 1.551652
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 1.588088
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.516974
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.225122
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 5.842378
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.238661
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 7 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 0.91703
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 8 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.82024
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 9 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.193183
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 10 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 5.049056
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 11 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 1.730013
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 12 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.63323
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 13 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.249972
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 14 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.241116
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 15 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.179962
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 16 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.23757
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 17 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.305723
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 18 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.239453
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 19 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.249027
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 20 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.156648
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 21 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.555282
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 22 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.536233
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 23 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.252472
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 24 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.221726
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 25 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.242077
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 26 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.758958
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 27 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.501898
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 28 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.318231
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 29 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.296808
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 30 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.454228
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 31 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.743463
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 32 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.478203
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 33 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.250929
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 34 - stale match identifier rejected
+  ---
+  duration_ms: 147.924251
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 35 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 76.665313
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 362.201398

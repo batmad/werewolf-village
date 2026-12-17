@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 1 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 1.882532
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 2 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.364695
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 3 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 1.379738
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 4 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.270361
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 5 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.201787
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 86.481217

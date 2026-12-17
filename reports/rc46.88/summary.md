@@ -1,0 +1,5 @@
+# RC46.88 local evidence
+- Full direct regression: 434/434 passed, 0 failures, cancellations, skips or TODO, 32.611581869 seconds. Focused 18/18; preflight 32/32; TypeScript and syntax commands produced no errors. New build script syntax and Python compilation passed.
+- Added atomic esbuild production bundle generation, Docker multi-stage builder, mandatory React bundle build in hosted browser CI, and browser assertions for React roster marker and exact player count. Two contract tests pass; these are not execution evidence for React or Docker.
+- npm registry ping failed EAI_AGAIN; esbuild absent, actual React build failed ERR_MODULE_NOT_FOUND. Docker executable absent. No lockfile: npm install with pinned direct versions remains provisional and transitive dependencies are not locked. Browser 15-player attempt blocked at first navigation by ERR_BLOCKED_BY_ADMINISTRATOR; no gameplay verified. No new endurance, art, hosted CI or staging results.
+- Historical estimates F01 99%, F02 local 100%, F03 98%, overall 99% unchanged. Formal gates 0/6, phases 0/3, production NO-GO. No stable sign-off.

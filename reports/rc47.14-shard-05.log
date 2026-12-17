@@ -1,0 +1,287 @@
+Running shard 5/6: 18/108 test files
+TAP version 13
+# Subtest: known API endpoints reject unsupported methods with an Allow header
+ok 1 - known API endpoints reject unsupported methods with an Allow header
+  ---
+  duration_ms: 186.045327
+  type: 'test'
+  ...
+# Subtest: unknown API namespace paths never fall through to static file serving
+ok 2 - unknown API namespace paths never fall through to static file serving
+  ---
+  duration_ms: 135.20934
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+ok 3 - invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+  ---
+  duration_ms: 110.945039
+  type: 'test'
+  ...
+# Subtest: late React adapter receives current rows only; reset and destroy release private messages
+ok 4 - late React adapter receives current rows only; reset and destroy release private messages
+  ---
+  duration_ms: 2.34192
+  type: 'test'
+  ...
+# Subtest: room configuration rejects malformed objects and invalid role counts
+ok 5 - room configuration rejects malformed objects and invalid role counts
+  ---
+  duration_ms: 196.763075
+  type: 'test'
+  ...
+# Subtest: room configuration enforces player and timer boundaries
+ok 6 - room configuration enforces player and timer boundaries
+  ---
+  duration_ms: 130.505231
+  type: 'test'
+  ...
+# Subtest: room configuration rejects coerced role and timer values
+ok 7 - room configuration rejects coerced role and timer values
+  ---
+  duration_ms: 107.856492
+  type: 'test'
+  ...
+# Subtest: SQLite startup refuses unmigrated legacy data
+ok 8 - SQLite startup refuses unmigrated legacy data
+  ---
+  duration_ms: 102.689003
+  type: 'test'
+  ...
+# Subtest: deployment templates select SQLite and include migration utility
+ok 9 - deployment templates select SQLite and include migration utility
+  ---
+  duration_ms: 0.367755
+  type: 'test'
+  ...
+# (node:8686) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite startup refuses an existing empty database beside legacy data
+ok 10 - SQLite startup refuses an existing empty database beside legacy data
+  ---
+  duration_ms: 136.116986
+  type: 'test'
+  ...
+# (node:8740) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite backup round trip preserves entire snapshot and refuses overwrite
+ok 11 - SQLite backup round trip preserves entire snapshot and refuses overwrite
+  ---
+  duration_ms: 24.618896
+  type: 'test'
+  ...
+# Subtest: backup rejects missing database and empty snapshot without creating output
+ok 12 - backup rejects missing database and empty snapshot without creating output
+  ---
+  duration_ms: 8.032924
+  type: 'test'
+  ...
+# Subtest: HUD handoff transfers only current text and skips duplicate updates
+ok 13 - HUD handoff transfers only current text and skips duplicate updates
+  ---
+  duration_ms: 1.537744
+  type: 'test'
+  ...
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 14 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.84045
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 15 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.126461
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 16 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 0.488198
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 17 - invalid dimensions are rejected
+  ---
+  duration_ms: 1.685507
+  type: 'test'
+  ...
+# (node:8816) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: offline migration preserves source and complete snapshot; refuses overwrite
+ok 18 - offline migration preserves source and complete snapshot; refuses overwrite
+  ---
+  duration_ms: 20.997053
+  type: 'test'
+  ...
+# Subtest: invalid snapshot does not create destination
+ok 19 - invalid snapshot does not create destination
+  ---
+  duration_ms: 2.650005
+  type: 'test'
+  ...
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 20 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 16.075209
+  type: 'test'
+  ...
+# Subtest: production gameplay acceptance passes against a live application
+ok 21 - production gameplay acceptance passes against a live application
+  ---
+  duration_ms: 713.518225
+  type: 'test'
+  ...
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 22 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 269.109485
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 23 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 103.236991
+  type: 'test'
+  ...
+# Subtest: complete positive regression evidence accepted
+ok 24 - complete positive regression evidence accepted
+  ---
+  duration_ms: 1.324932
+  type: 'test'
+  ...
+# Subtest: empty or duplicate summaries rejected
+ok 25 - empty or duplicate summaries rejected
+  ---
+  duration_ms: 0.35744
+  type: 'test'
+  ...
+# Subtest: todo and interrupted regression rejected
+ok 26 - todo and interrupted regression rejected
+  ---
+  duration_ms: 1.74036
+  type: 'test'
+  ...
+# Subtest: Hunter shot and Cupid bond cascades resolve before the win condition
+ok 27 - Hunter shot and Cupid bond cascades resolve before the win condition
+  ---
+  duration_ms: 3.79794
+  type: 'test'
+  ...
+# Subtest: a Jester killed by a Hunter shot does not win as a direct-vote elimination
+ok 28 - a Jester killed by a Hunter shot does not win as a direct-vote elimination
+  ---
+  duration_ms: 0.401286
+  type: 'test'
+  ...
+# Subtest: a Jester directly eliminated by plurality wins even when elimination cascades
+ok 29 - a Jester directly eliminated by plurality wins even when elimination cascades
+  ---
+  duration_ms: 0.287094
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+ok 30 - doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+  ---
+  duration_ms: 1.300355
+  type: 'test'
+  ...
+# Subtest: expired phase remains unpublished while storage fails, commits exactly once after recovery
+ok 31 - expired phase remains unpublished while storage fails, commits exactly once after recovery
+  ---
+  duration_ms: 738.649586
+  type: 'test'
+  ...
+# Subtest: server uses the shared lobby validator for create and configure
+ok 32 - server uses the shared lobby validator for create and configure
+  ---
+  duration_ms: 235.157205
+  type: 'test'
+  ...
+# Subtest: non-host cannot use shared configuration to alter a room
+ok 33 - non-host cannot use shared configuration to alter a room
+  ---
+  duration_ms: 143.51003
+  type: 'test'
+  ...
+# Subtest: stalled SSE handshake aborts only the attempt
+ok 34 - stalled SSE handshake aborts only the attempt
+  ---
+  duration_ms: 11.814234
+  type: 'test'
+  ...
+# Subtest: successful handshake disables deadline while retaining session cancellation
+ok 35 - successful handshake disables deadline while retaining session cancellation
+  ---
+  duration_ms: 31.465073
+  type: 'test'
+  ...
+# Subtest: already canceled session cannot open a new attempt
+ok 36 - already canceled session cannot open a new attempt
+  ---
+  duration_ms: 0.577994
+  type: 'test'
+  ...
+# Subtest: static file server refuses symlinks that resolve outside public root
+ok 37 - static file server refuses symlinks that resolve outside public root
+  ---
+  duration_ms: 206.255251
+  type: 'test'
+  ...
+# Subtest: static server still serves files inside public root
+ok 38 - static server still serves files inside public root
+  ---
+  duration_ms: 76.21196
+  type: 'test'
+  ...
+# Subtest: static file server rejects encoded traversal attempts without exposing outside files
+ok 39 - static file server rejects encoded traversal attempts without exposing outside files
+  ---
+  duration_ms: 78.879101
+  type: 'test'
+  ...
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 40 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 2.221317
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 41 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.213082
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 42 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 0.394656
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 43 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.173812
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 44 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.236307
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 45 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.147442
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1461.160444

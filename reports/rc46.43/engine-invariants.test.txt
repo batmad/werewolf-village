@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 1 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 1.06086
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 2 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.193983
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 3 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 0.381996
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 4 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.176486
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 5 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.128023
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 6 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 1.270858
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 7 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.248365
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 8 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 0.451001
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 9 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 0.393324
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 215.860909

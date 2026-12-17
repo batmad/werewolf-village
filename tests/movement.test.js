@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {movePlayer,validDirection,blocked} from '../movement.js';
+test('movement rejects nonnumeric, nonfinite and excessive directions',()=>{for(const dx of [null,'1',true,NaN,Infinity,3,undefined])assert.equal(validDirection(dx,0),false);assert.equal(validDirection(1,-1),true);});
+test('movement speed is capped, diagonal normalized and backward clock does not move player',()=>{const p={x:480,y:450,moveAt:1000};const q=movePlayer(p,1,1,2000);assert.ok(Math.abs(Math.hypot(q.x-p.x,q.y-p.y)-37.5)<1e-8);assert.deepEqual(movePlayer(p,1,0,900),p);});
+test('movement slides along obstacles without entering them and respects world bounds',()=>{let p={x:408,y:350,moveAt:0};for(let i=1;i<=10;i++){p=movePlayer(p,1,0,i*250);assert.equal(blocked(p.x,p.y),false);}assert.ok(p.x<=410);p={x:25,y:300,moveAt:0};assert.equal(movePlayer(p,-1,0,250).x,24);});

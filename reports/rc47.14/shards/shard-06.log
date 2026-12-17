@@ -1,0 +1,532 @@
+Running shard 6/6: 18/108 test files
+TAP version 13
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 1 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 13.254579
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+ok 2 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 67.958318
+  type: 'test'
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 3 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 3.875607
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 4 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 2.041775
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 5 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.384061
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 6 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.299633
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 7 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.395728
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 8 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.496721
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 9 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.37047
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 10 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.796414
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 11 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.335807
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 12 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.963375
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 13 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 0.995465
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 14 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.52271
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 15 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.383149
+  type: 'test'
+  ...
+# Subtest: release workflow preserves preflight evidence even on failure
+ok 16 - release workflow preserves preflight evidence even on failure
+  ---
+  duration_ms: 0.31806
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 17 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.17225
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 18 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 0.32479
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 19 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.355016
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 20 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.077116
+  type: 'test'
+  ...
+# Subtest: reusable release Docker acceptance supplies the required trusted proxy and waits for health
+ok 21 - reusable release Docker acceptance supplies the required trusted proxy and waits for health
+  ---
+  duration_ms: 0.125019
+  type: 'test'
+  ...
+# Subtest: release candidate aggregates hosted artifacts into a commit-bound SHA-256 evidence index
+ok 22 - release candidate aggregates hosted artifacts into a commit-bound SHA-256 evidence index
+  ---
+  duration_ms: 0.208465
+  type: 'test'
+  ...
+# Subtest: release evidence aggregation fails closed on failed upstream jobs and missing artifacts
+ok 23 - release evidence aggregation fails closed on failed upstream jobs and missing artifacts
+  ---
+  duration_ms: 0.144528
+  type: 'test'
+  ...
+# Subtest: staging acceptance pins validated DNS records for HTTPS transport
+ok 24 - staging acceptance pins validated DNS records for HTTPS transport
+  ---
+  duration_ms: 0.246422
+  type: 'test'
+  ...
+# Subtest: release acceptance executes six regression shards in parallel and uploads one artifact per shard
+ok 25 - release acceptance executes six regression shards in parallel and uploads one artifact per shard
+  ---
+  duration_ms: 0.445583
+  type: 'test'
+  ...
+# PASS authenticated lobby survives container replacement
+# Subtest: recovery gate accepts retained authenticated session
+ok 26 - recovery gate accepts retained authenticated session
+  ---
+  duration_ms: 5.927387
+  type: 'test'
+  ...
+# Subtest: recovery gate rejects lost authenticated session
+ok 27 - recovery gate rejects lost authenticated session
+  ---
+  duration_ms: 1.516291
+  type: 'test'
+  ...
+# Subtest: both hosted Docker jobs require replacement recovery with explicit opt-in
+ok 28 - both hosted Docker jobs require replacement recovery with explicit opt-in
+  ---
+  duration_ms: 0.843495
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance uses an isolated disposable Compose project
+ok 29 - local Docker acceptance uses an isolated disposable Compose project
+  ---
+  duration_ms: 2.761693
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+ok 30 - local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+  ---
+  duration_ms: 0.335186
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+ok 31 - local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+  ---
+  duration_ms: 2.902636
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance records preflight diagnostics before requiring Docker
+ok 32 - local Docker acceptance records preflight diagnostics before requiring Docker
+  ---
+  duration_ms: 2.336811
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance records image and container inspection evidence
+ok 33 - local Docker acceptance records image and container inspection evidence
+  ---
+  duration_ms: 0.263859
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 34 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.731738
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 35 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.401637
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 36 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.353274
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 37 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.261585
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 38 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.376359
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 39 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.36394
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 40 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.360345
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 41 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.263729
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 42 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 1.498604
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 43 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 1.041163
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 44 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.159351
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 45 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 1.566127
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 46 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.213192
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 47 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.254275
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 62
+# 90 state requests p95 ms: 62
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 48 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 4587.148984
+  type: 'test'
+  ...
+# (node:21379) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 76
+# 90 state requests p95 ms: 41
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 49 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 559.637961
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 50 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 41.110125
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 51 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 6.761377
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 52 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.936637
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 53 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.534127
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 54 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 1.763405
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 55 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 12.627152
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 56 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.574959
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 57 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 0.437041
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 58 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.615811
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 59 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 1.12493
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 60 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.817966
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 61 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 1.073001
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 62 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.396089
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 63 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.267014
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 64 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.447707
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 65 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.376329
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 66 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.496921
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 67 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.534798
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 68 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 1.022625
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 69 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.483831
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 70 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 1.418454
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 71 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 1.181956
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 72 - frame budget targets and first frame
+  ---
+  duration_ms: 0.147062
+  type: 'test'
+  ...
+# Subtest: reduced motion disables decorative canvas effects without changing frame rate or resolution
+ok 73 - reduced motion disables decorative canvas effects without changing frame rate or resolution
+  ---
+  duration_ms: 0.207083
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 74 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 285.459039
+  type: 'test'
+  ...
+# Subtest: server enforces role-specific night abilities and target restrictions
+ok 75 - server enforces role-specific night abilities and target restrictions
+  ---
+  duration_ms: 20353.845733
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 76 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 243.159261
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 77 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 177.224047
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 78 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4082.677514
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 79 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 173.067972
+  type: 'test'
+  ...
+# Subtest: non-durable daytime movement invalidates SSE snapshot revision
+ok 80 - non-durable daytime movement invalidates SSE snapshot revision
+  ---
+  duration_ms: 14299.968641
+  type: 'test'
+  ...
+# (node:21390) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: json snapshot survives close and reopen
+ok 81 - json snapshot survives close and reopen
+  ---
+  duration_ms: 9.024192
+  type: 'test'
+  ...
+# Subtest: sqlite snapshot survives close and reopen
+ok 82 - sqlite snapshot survives close and reopen
+  ---
+  duration_ms: 9.291771
+  type: 'test'
+  ...
+# Subtest: new SQLite file is private on POSIX even under permissive umask
+ok 83 - new SQLite file is private on POSIX even under permissive umask
+  ---
+  duration_ms: 6.31967
+  type: 'test'
+  ...
+# Subtest: JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+ok 84 - JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+  ---
+  duration_ms: 8.809973
+  type: 'test'
+  ...
+# (node:21401) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 85 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 557.854861
+  type: 'test'
+  ...
+1..85
+# tests 85
+# suites 0
+# pass 85
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20728.858004

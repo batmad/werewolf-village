@@ -1,0 +1,600 @@
+Running shard 6/6: 17/107 test files
+TAP version 13
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 1 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 5.469717
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+ok 2 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 46.767371
+  type: 'test'
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 3 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 3.487767
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 4 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 1.438466
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 5 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.180731
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 6 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.21337
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 7 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.208363
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 8 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.466859
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 9 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.303385
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 10 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.555262
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 11 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.288081
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 12 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.537295
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 13 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 1.18792
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 14 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.456524
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 15 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.238097
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 16 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.214311
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 17 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.258658
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 18 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 3.149069
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 19 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.374662
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 20 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.104287
+  type: 'test'
+  ...
+# PASS authenticated lobby survives container replacement
+# Subtest: recovery gate accepts retained authenticated session
+ok 21 - recovery gate accepts retained authenticated session
+  ---
+  duration_ms: 5.196597
+  type: 'test'
+  ...
+# Subtest: recovery gate rejects lost authenticated session
+ok 22 - recovery gate rejects lost authenticated session
+  ---
+  duration_ms: 1.494139
+  type: 'test'
+  ...
+# Subtest: both hosted Docker jobs require replacement recovery with explicit opt-in
+ok 23 - both hosted Docker jobs require replacement recovery with explicit opt-in
+  ---
+  duration_ms: 0.66749
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance uses an isolated disposable Compose project
+ok 24 - local Docker acceptance uses an isolated disposable Compose project
+  ---
+  duration_ms: 0.706258
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+ok 25 - local Docker acceptance covers HTTP, five/fifteen-player gameplay and recovery
+  ---
+  duration_ms: 0.201712
+  type: 'test'
+  ...
+# Subtest: local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+ok 26 - local Docker acceptance retains failure diagnostics and never deletes an existing project volume
+  ---
+  duration_ms: 0.134421
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 27 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 2.641028
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 28 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.601952
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 29 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.362503
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 30 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.262294
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 31 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.441882
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 32 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.369884
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 33 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.491056
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 34 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.252849
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 35 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 2.09544
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 36 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 0.852828
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 37 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.189554
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 38 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.631076
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 39 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.247221
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 40 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.589212
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 130
+# 90 state requests p95 ms: 53
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 41 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 559.024072
+  type: 'test'
+  ...
+# (node:4160) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 161
+# 90 state requests p95 ms: 24
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 42 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 4503.663011
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 43 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 29.930451
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 44 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 6.327001
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 45 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.565965
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 46 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.483645
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 47 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.889192
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 48 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 13.478167
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 49 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.404837
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 50 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 5.75887
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 51 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.640439
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 52 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 1.167679
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 53 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.922121
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 54 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 1.050154
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 55 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.344286
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 56 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.250676
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 57 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.270515
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 58 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.342243
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 59 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.44054
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 60 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.502724
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 61 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.60062
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 62 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.456905
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 63 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.643234
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 64 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 1.550464
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 65 - frame budget targets and first frame
+  ---
+  duration_ms: 0.247621
+  type: 'test'
+  ...
+# Subtest: reduced motion disables decorative canvas effects without changing frame rate or resolution
+ok 66 - reduced motion disables decorative canvas effects without changing frame rate or resolution
+  ---
+  duration_ms: 0.286159
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 67 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 214.447522
+  type: 'test'
+  ...
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 68 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 9.083903
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 69 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.308242
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 70 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.247831
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 71 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.677315
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 72 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.325828
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 73 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.559058
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 74 - all presets pass the same server validator
+  ---
+  duration_ms: 4.572021
+  type: 'test'
+  ...
+# Subtest: HTTP security, invalid credentials, malformed body and duplicate streams
+ok 75 - HTTP security, invalid credentials, malformed body and duplicate streams
+  ---
+  duration_ms: 219.676802
+  type: 'test'
+  ...
+# Subtest: SSE reconnect churn is rate limited per authenticated session
+ok 76 - SSE reconnect churn is rate limited per authenticated session
+  ---
+  duration_ms: 4158.574613
+  type: 'test'
+  ...
+# Subtest: next view refresh is bounded by the next online expiry
+ok 77 - next view refresh is bounded by the next online expiry
+  ---
+  duration_ms: 0.864425
+  type: 'test'
+  ...
+# Subtest: next view refresh includes daytime emote expiry
+ok 78 - next view refresh includes daytime emote expiry
+  ---
+  duration_ms: 0.216875
+  type: 'test'
+  ...
+# Subtest: expired emotes and already-offline players do not schedule useless refreshes
+ok 79 - expired emotes and already-offline players do not schedule useless refreshes
+  ---
+  duration_ms: 0.279759
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 80 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.972605
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 81 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.209635
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 82 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.200771
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 83 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.138287
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 84 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 0.381522
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 85 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.193089
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 86 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.371377
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 87 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.219289
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 88 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.563454
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 89 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.50671
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 90 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 0.234932
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds empty data fields independently of character limits
+ok 91 - SSE parser bounds empty data fields independently of character limits
+  ---
+  duration_ms: 0.272629
+  type: 'test'
+  ...
+# Subtest: SSE parser resets data field budget after dispatch
+ok 92 - SSE parser resets data field budget after dispatch
+  ---
+  duration_ms: 0.170796
+  type: 'test'
+  ...
+# Subtest: snapshot deduplication preserves changes and heartbeat
+ok 93 - snapshot deduplication preserves changes and heartbeat
+  ---
+  duration_ms: 0.968271
+  type: 'test'
+  ...
+# Subtest: live SSE suppresses identical snapshots and delivers changed state
+ok 94 - live SSE suppresses identical snapshots and delivers changed state
+  ---
+  duration_ms: 995.331683
+  type: 'test'
+  ...
+# Subtest: heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+ok 95 - heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+  ---
+  duration_ms: 0.245668
+  type: 'test'
+  ...
+# Subtest: snapshot refresh is skipped until revision or timed boundary changes
+ok 96 - snapshot refresh is skipped until revision or timed boundary changes
+  ---
+  duration_ms: 0.274882
+  type: 'test'
+  ...
+# Subtest: heartbeat-only packet uses valid SSE line endings
+ok 97 - heartbeat-only packet uses valid SSE line endings
+  ---
+  duration_ms: 0.125107
+  type: 'test'
+  ...
+1..97
+# tests 97
+# suites 0
+# pass 97
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5242.169198

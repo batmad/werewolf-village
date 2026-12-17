@@ -1,0 +1,130 @@
+{
+  "release": "1.0.0-rc.46.37",
+  "runtime": "Node.js v22.16.0",
+  "fullRegression": {
+    "passed": 347,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "shards": [
+      {
+        "shard": 1,
+        "tests": 47,
+        "passed": 47,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 2,
+        "tests": 94,
+        "passed": 94,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 3,
+        "tests": 38,
+        "passed": 38,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 4,
+        "tests": 52,
+        "passed": 52,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 5,
+        "tests": 59,
+        "passed": 59,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      {
+        "shard": 6,
+        "tests": 57,
+        "passed": 57,
+        "failed": 0,
+        "cancelled": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "apiClientFocusedTests": {
+    "passed": 5,
+    "total": 5
+  },
+  "accessibilityFocusedTests": {
+    "passed": 4,
+    "total": 4
+  },
+  "releasePreflight": {
+    "passed": 32,
+    "total": 32
+  },
+  "deploymentSmoke": {
+    "passed": 16,
+    "total": 16
+  },
+  "productionHttpAcceptance": {
+    "passed": 8,
+    "total": 8
+  },
+  "authenticatedGameplay": {
+    "fivePlayers": {
+      "passed": 5,
+      "total": 5
+    },
+    "fifteenPlayers": {
+      "passed": 5,
+      "total": 5
+    }
+  },
+  "productionSqliteRuntime": {
+    "startup": "passed",
+    "readiness": "passed",
+    "sigtermExitCode": 0,
+    "persistentDatabase": "verified"
+  },
+  "activeLoadSmoke": {
+    "passed": 2,
+    "total": 2,
+    "backends": [
+      "json",
+      "sqlite"
+    ],
+    "playersPerBackend": 30,
+    "roomsPerBackend": 3
+  },
+  "javascriptSyntax": "passed",
+  "typescriptStrictBuild": "passed",
+  "productionEnvironmentPreflight": "passed",
+  "systemdUnitVerification": "passed",
+  "ciWorkflowYaml": "parsed successfully; hosted execution not run",
+  "phaseEstimates": {
+    "F01_game_development": 99,
+    "F02_stabilization": 100,
+    "F03_production": 98
+  },
+  "overallEqualWeightPlanningEstimate": 99,
+  "formalPhaseAcceptance": "0/3",
+  "notVerified": [
+    "React migration/final visual acceptance",
+    "hosted browser acceptance",
+    "Docker/Compose image build and runtime on target",
+    "hosted GitHub Actions execution",
+    "public HTTPS staging",
+    "physical Android/iOS acceptance",
+    "60-120 minute external soak",
+    "independent security review",
+    "formal production sign-off"
+  ],
+  "releaseStatus": "private release candidate; not production v1.0.0"
+}

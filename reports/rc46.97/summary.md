@@ -1,0 +1,6 @@
+# RC46.97 — Controlled chat and lobby state (implementation only)
+- Chat composer draft and sending state now use a React external store; chat controller supports an optional composer port with read/write/busy/expanded operations. Existing native fallback, asynchronous generation guard and preservation of edited drafts remain. Chat toggle expanded state is routed through React. TypeScript source and shipped JavaScript updated manually; compilation deferred.
+- Lobby draft now subscribes via useSyncExternalStore with immutable snapshots and cleanup; presets and validation preserved. Save disabled state remains controller-managed. Server, game engine, transport and Canvas unchanged.
+- Fixed stale CURRENT_MANIFEST metadata inherited from RC46.94. Package and HTML version set to RC46.97. No artwork, lockfile, production infrastructure or deployment changes.
+- No testing, compilation, dependency installation or runtime validation performed per development-first instruction. Historical F01 99%, F02 local 100%, F03 98%, overall 99%; no new formal acceptance (0/6), NO-GO. No defensible overall percentage increase. Remaining: broader state ownership, reproducible build, visual finalization and all runtime acceptance.
+

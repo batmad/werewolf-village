@@ -1,0 +1,108 @@
+{
+  "releaseVersion": "1.0.0-rc.47.09",
+  "parent": "1.0.0-rc.47.08",
+  "changeType": "verification checkpoint and release metadata only; no gameplay or frontend source changes",
+  "regression": {
+    "status": "passed",
+    "shards": [
+      92,
+      76,
+      61,
+      78,
+      37,
+      97
+    ],
+    "tests": 441,
+    "passed": 441,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "execution": "six deterministic shards executed separately; each produced a complete TAP summary"
+  },
+  "focusedContracts": {
+    "status": "passed",
+    "tests": 53,
+    "passed": 53,
+    "failed": 0,
+    "suite": [
+      "docker-acceptance-local",
+      "staging-acceptance",
+      "ci-pipeline",
+      "production-compose-hardening",
+      "production-startup",
+      "production-preflight"
+    ]
+  },
+  "syntax": {
+    "status": "passed",
+    "command": "npm run check"
+  },
+  "preflight": {
+    "status": "passed",
+    "checks": "32/32"
+  },
+  "productionPreflight": {
+    "status": "passed",
+    "command": "NODE_ENV=production STATE_BACKEND=sqlite STATE_FILE=/var/lib/werewolf/data/sessions.sqlite HOST=127.0.0.1 TRUSTED_PROXY_IPS=127.0.0.1 PORT=3000 npm run preflight:production"
+  },
+  "typescript": {
+    "status": "passed",
+    "typescript": "5.8.3",
+    "command": "npm run build:types"
+  },
+  "dependencyLock": {
+    "status": "passed",
+    "packages": 31,
+    "sha256": "3d8fb517880d4f3b07bc0134175f1a774e6f381b01eccb10e58aec88a668e652"
+  },
+  "frozenBuild": {
+    "status": "matched",
+    "files": 60,
+    "notice": "Byte consistency only; not independent build provenance or a fresh React bundle build."
+  },
+  "yaml": {
+    "status": "passed",
+    "workflowFiles": 5
+  },
+  "nativeProductionRuntime": {
+    "status": "passed",
+    "smoke": 18,
+    "productionHttpSecurity": 10,
+    "gameplay5Players": 5,
+    "gameplay15Players": 5,
+    "totalChecks": 38,
+    "backend": "SQLite",
+    "mode": "native Node.js production process; not Docker"
+  },
+  "priorWindowsEvidence": {
+    "status": "passed",
+    "browserPlayers": [
+      5,
+      15
+    ],
+    "enduranceMatches": 125,
+    "enduranceElapsedMs": 3817444,
+    "backend": "SQLite",
+    "releaseTested": "1.0.0-rc.47.07 with RC47.07-HF1"
+  },
+  "notRunOrPending": {
+    "dockerRuntime": "Docker CLI/engine unavailable in this execution environment",
+    "freshNpmInstallAndReactRebuild": "npm ci timed out; no fresh React build claimed",
+    "hostedCI": "not triggered; extracted package has no Git remote or authenticated repository action",
+    "publicStaging": "no dedicated HTTPS staging origin supplied",
+    "visualSignoff": "human visual sign-off pending",
+    "independentSecurityReview": "pending"
+  },
+  "releaseStatus": "NO-GO",
+  "priorityReleaseGates": {
+    "passed": 2,
+    "total": 6
+  },
+  "phaseProgress": {
+    "F01": 100,
+    "F02": 75,
+    "F03": 0,
+    "overallPriorityAcceptance": 33.3
+  }
+}

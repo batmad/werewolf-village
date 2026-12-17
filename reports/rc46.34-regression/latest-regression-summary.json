@@ -1,0 +1,60 @@
+{
+  "release": "1.0.0-rc.46.34",
+  "runtime": "Node.js v22.16.0",
+  "shardCount": 6,
+  "passed": 337,
+  "failed": 0,
+  "cancelled": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "shard": 1,
+      "tests": 63,
+      "passed": 63,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 2,
+      "tests": 44,
+      "passed": 44,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 3,
+      "tests": 55,
+      "passed": 55,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 4,
+      "tests": 63,
+      "passed": 63,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 5,
+      "tests": 43,
+      "passed": 43,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    {
+      "shard": 6,
+      "tests": 69,
+      "passed": 69,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0
+    }
+  ],
+  "status": "passed"
+}

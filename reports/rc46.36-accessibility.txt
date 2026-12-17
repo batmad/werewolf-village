@@ -1,0 +1,26 @@
+RC46.36 frontend accessibility changes
+
+Implemented:
+- Visible keyboard focus indicator for buttons, inputs, selects, textareas, summary elements, links and tabindex controls using :focus-visible.
+- `prefers-reduced-motion: reduce` support limits CSS animation duration and iteration count, transition duration and smooth scrolling.
+- Existing canvas accessible name (`Peta desa`) verified.
+- Existing live game phase and connection status announcements verified.
+
+Focused regression:
+- tests/frontend-accessibility.test.js: 4/4 passed.
+
+Full regression:
+- Six shards: 98, 39, 48, 59, 57, 41.
+- Total: 342/342 passed; zero failures, cancellations or skipped tests.
+
+Other checks:
+- Release preflight: 32/32.
+- JavaScript syntax check: passed.
+- TypeScript strict build: 16 modules passed.
+- Production environment preflight: passed.
+- systemd unit verification: passed.
+- GitHub Actions CI workflow YAML parsed successfully; hosted workflow not executed.
+
+Limitations:
+- No hosted browser/device visual test performed in this batch.
+- Full React migration and final visual acceptance remain outstanding.

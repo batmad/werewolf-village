@@ -1,0 +1,71 @@
+{
+  "releaseVersion": "1.0.0-rc.47.14",
+  "testFiles": 108,
+  "shardCount": 6,
+  "shards": {
+    "1": {
+      "tests": 82,
+      "passed": 82,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    },
+    "2": {
+      "tests": 104,
+      "passed": 104,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    },
+    "3": {
+      "tests": 68,
+      "passed": 68,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    },
+    "4": {
+      "tests": 75,
+      "passed": 75,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    },
+    "5": {
+      "tests": 45,
+      "passed": 45,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    },
+    "6": {
+      "tests": 85,
+      "passed": 85,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "status": "PASS"
+    }
+  },
+  "totals": {
+    "tests": 459,
+    "passed": 459,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "executionMode": "Each of the six isolated shards was run separately and completed successfully.",
+  "aggregateCommandNote": "The legacy serial npm test aggregator did not complete within this environment's execution window; release acceptance was changed to run the six shards as parallel GitHub Actions matrix jobs."
+}

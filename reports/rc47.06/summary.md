@@ -1,0 +1,6 @@
+# RC47.06 — Consolidated regression / test contract reconciliation
+
+- RC47.05 frozen integrity 60/60, syntax check exit 0, preflight 32/32. Initial direct regression with 12-second timeout: 427/438 passed, 6 failed assertions and 5 cancelled file timeouts. Corrected outdated assertions in five test files (ornament draw order, atlas selection, React aria state, session cleanup helper, unified hosted build and Docker public directory copy). No application logic or artwork changed. Focused rerun 19/19 passed. Full direct rerun on RC47.05 with corrected tests and 45-second timeout: 438/438 passed, zero failures/cancellations/skips, 32.606 seconds. Logs preserved in reports/rc47.06. Version metadata then updated to RC47.06, bundle unchanged.
+- Browser acceptance attempted with Chromium and required React: navigation blocked by administrator at loopback URL; no browser acceptance. Docker unavailable; no hosted CI, public staging, endurance or visual acceptance executed. Formal six gates 0/6; production NO-GO. Historical percentages F01 99%, F02 local 100%, F03 98%, overall 99% are not acceptance metrics. Dependency provenance remains unverified.
+- Next: run required React browser acceptance and visual review on user PC or authorized hosted runner, then multi-match endurance and Docker acceptance, hosted CI and dedicated public staging. No feature expansion.
+

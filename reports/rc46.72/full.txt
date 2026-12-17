@@ -1,0 +1,2440 @@
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.036215
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.192271
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.111559
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.126201
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 0.289267
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.31131
+  type: 'test'
+  ...
+# Subtest: json: active match restart preserves roles, deadline and selected action
+ok 7 - json: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 812.256431
+  type: 'test'
+  ...
+# (node:94318) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:94355) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: active match restart preserves roles, deadline and selected action
+ok 8 - sqlite: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 663.734399
+  type: 'test'
+  ...
+# Subtest: cosmetic sprite animation validates skin and direction and cycles four frames
+ok 9 - cosmetic sprite animation validates skin and direction and cycles four frames
+  ---
+  duration_ms: 19.512847
+  type: 'test'
+  ...
+# Subtest: action requests carry authentication and stale-action guards
+ok 10 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 4.25787
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 11 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.288546
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 12 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.730754
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 13 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.324019
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 14 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 5.671656
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 15 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.252111
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 16 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.349678
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 17 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 5.876113
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 18 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 30.78491
+  type: 'test'
+  ...
+# Subtest: known API endpoints reject unsupported methods with an Allow header
+ok 19 - known API endpoints reject unsupported methods with an Allow header
+  ---
+  duration_ms: 301.1417
+  type: 'test'
+  ...
+# Subtest: unknown API namespace paths never fall through to static file serving
+ok 20 - unknown API namespace paths never fall through to static file serving
+  ---
+  duration_ms: 306.855559
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+ok 21 - invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+  ---
+  duration_ms: 484.178118
+  type: 'test'
+  ...
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 22 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 4.312993
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+ok 23 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 69.212369
+  type: 'test'
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 24 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 17.490923
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 25 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 16.771396
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 26 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.612656
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 27 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 0.499704
+  type: 'test'
+  ...
+# (node:94017) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: backup/restore preserves json -> json state
+ok 28 - backup/restore preserves json -> json state
+  ---
+  duration_ms: 13.239163
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves json -> sqlite state
+ok 29 - backup/restore preserves json -> sqlite state
+  ---
+  duration_ms: 20.49556
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> json state
+ok 30 - backup/restore preserves sqlite -> json state
+  ---
+  duration_ms: 11.202878
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> sqlite state
+ok 31 - backup/restore preserves sqlite -> sqlite state
+  ---
+  duration_ms: 32.861875
+  type: 'test'
+  ...
+# Subtest: backup refuses to overwrite an existing destination
+ok 32 - backup refuses to overwrite an existing destination
+  ---
+  duration_ms: 5.715642
+  type: 'test'
+  ...
+# Subtest: restore rejects malformed backup and does not create destination
+ok 33 - restore rejects malformed backup and does not create destination
+  ---
+  duration_ms: 6.7147
+  type: 'test'
+  ...
+# Subtest: restore refuses to overwrite an existing destination
+ok 34 - restore refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.142616
+  type: 'test'
+  ...
+# Subtest: backup rejects duplicate room, player, action and session identifiers without creating an artifact
+ok 35 - backup rejects duplicate room, player, action and session identifiers without creating an artifact
+  ---
+  duration_ms: 7.645836
+  type: 'test'
+  ...
+# Subtest: backup rejects a corrupt SQLite database and does not create a backup artifact
+ok 36 - backup rejects a corrupt SQLite database and does not create a backup artifact
+  ---
+  duration_ms: 6.783694
+  type: 'test'
+  ...
+# Subtest: restore rejects duplicate session tokens and preserves destination absence
+ok 37 - restore rejects duplicate session tokens and preserves destination absence
+  ---
+  duration_ms: 1.356989
+  type: 'test'
+  ...
+# Subtest: restore refuses to proceed when SQLite sidecar destination already exists
+ok 38 - restore refuses to proceed when SQLite sidecar destination already exists
+  ---
+  duration_ms: 0.903659
+  type: 'test'
+  ...
+# Subtest: backup rejects actions whose actor or target is missing from the room
+ok 39 - backup rejects actions whose actor or target is missing from the room
+  ---
+  duration_ms: 1.178219
+  type: 'test'
+  ...
+# Subtest: backup rejects a session whose player is absent from its room
+ok 40 - backup rejects a session whose player is absent from its room
+  ---
+  duration_ms: 0.517562
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects empty room, player and session identifiers
+ok 41 - snapshot validator rejects empty room, player and session identifiers
+  ---
+  duration_ms: 1.141063
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects room code, host and player identity mismatches
+ok 42 - snapshot validator rejects room code, host and player identity mismatches
+  ---
+  duration_ms: 1.227154
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects malformed session tokens and active client IDs
+ok 43 - snapshot validator rejects malformed session tokens and active client IDs
+  ---
+  duration_ms: 5.150237
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects invalid phase, round and role state
+ok 44 - snapshot validator rejects invalid phase, round and role state
+  ---
+  duration_ms: 1.871937
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects inconsistent room configuration and invalid timers
+ok 45 - snapshot validator rejects inconsistent room configuration and invalid timers
+  ---
+  duration_ms: 5.655
+  type: 'test'
+  ...
+# Subtest: snapshot validator enforces singleton role limits and room occupancy
+ok 46 - snapshot validator enforces singleton role limits and room occupancy
+  ---
+  duration_ms: 1.710342
+  type: 'test'
+  ...
+# Subtest: snapshot validation indexes room players once for large multi-room session sets
+ok 47 - snapshot validation indexes room players once for large multi-room session sets
+  ---
+  duration_ms: 27.119299
+  type: 'test'
+  ...
+# Subtest: snapshot validator scopes session player references to the referenced room
+ok 48 - snapshot validator scopes session player references to the referenced room
+  ---
+  duration_ms: 0.378461
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects sessions that reference an unknown room
+ok 49 - snapshot validator rejects sessions that reference an unknown room
+  ---
+  duration_ms: 0.254734
+  type: 'test'
+  ...
+# Subtest: configuration resets ready and sessions have independent request quotas
+ok 50 - configuration resets ready and sessions have independent request quotas
+  ---
+  duration_ms: 2116.06448
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 51 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 1.856393
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 52 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 9.679998
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 53 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.524773
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 54 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 16.316319
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 55 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 28.597215
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 56 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.831576
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 57 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 1.039901
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 58 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 1.122495
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 59 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 8.982605
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 60 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.420284
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 61 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.319683
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 62 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.315336
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 63 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 4.520346
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 64 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.406453
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 65 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.441947
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 66 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.334065
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 67 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.88738
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 68 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 2.334275
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 69 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.58948
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 70 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.367184
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 71 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 5.663793
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 72 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.356388
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 73 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 0.483139
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 74 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 1.073461
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 75 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.25845
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 76 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 2.633156
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 77 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 0.248105
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 78 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.375337
+  type: 'test'
+  ...
+# Subtest: walking frames depend on distance, not absolute clock
+ok 79 - walking frames depend on distance, not absolute clock
+  ---
+  duration_ms: 1.380684
+  type: 'test'
+  ...
+# Subtest: zone changes and large jumps snap immediately
+ok 80 - zone changes and large jumps snap immediately
+  ---
+  duration_ms: 0.30472
+  type: 'test'
+  ...
+# Subtest: elimination and settled players stop walking
+ok 81 - elimination and settled players stop walking
+  ---
+  duration_ms: 4.388757
+  type: 'test'
+  ...
+# Subtest: departed players and invalid coordinates are removed from cache
+ok 82 - departed players and invalid coordinates are removed from cache
+  ---
+  duration_ms: 0.167002
+  type: 'test'
+  ...
+# Subtest: a newer tab takes over a session and stale tab actions remain rejected after restart
+ok 83 - a newer tab takes over a session and stale tab actions remain rejected after restart
+  ---
+  duration_ms: 4793.261504
+  type: 'test'
+  ...
+# Subtest: json: concurrent final-seat joins cannot overfill a room
+ok 84 - json: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 543.676411
+  type: 'test'
+  ...
+# Subtest: json: concurrent host start requests start a match exactly once
+ok 85 - json: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 396.834578
+  type: 'test'
+  ...
+# (node:94407) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent final-seat joins cannot overfill a room
+ok 86 - sqlite: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 572.559107
+  type: 'test'
+  ...
+# (node:94530) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent host start requests start a match exactly once
+ok 87 - sqlite: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 419.706348
+  type: 'test'
+  ...
+# Subtest: room configuration rejects malformed objects and invalid role counts
+ok 88 - room configuration rejects malformed objects and invalid role counts
+  ---
+  duration_ms: 674.704325
+  type: 'test'
+  ...
+# Subtest: room configuration enforces player and timer boundaries
+ok 89 - room configuration enforces player and timer boundaries
+  ---
+  duration_ms: 385.80079
+  type: 'test'
+  ...
+# Subtest: room configuration rejects coerced role and timer values
+ok 90 - room configuration rejects coerced role and timer values
+  ---
+  duration_ms: 482.607841
+  type: 'test'
+  ...
+# PASS authenticated lobby survives container replacement
+# Subtest: recovery gate accepts retained authenticated session
+ok 91 - recovery gate accepts retained authenticated session
+  ---
+  duration_ms: 4.545615
+  type: 'test'
+  ...
+# Subtest: recovery gate rejects lost authenticated session
+ok 92 - recovery gate rejects lost authenticated session
+  ---
+  duration_ms: 1.237398
+  type: 'test'
+  ...
+# Subtest: both hosted Docker jobs require replacement recovery with explicit opt-in
+ok 93 - both hosted Docker jobs require replacement recovery with explicit opt-in
+  ---
+  duration_ms: 6.407926
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — json
+ok 94 - active match and authenticated sessions survive abrupt process kill — json
+  ---
+  duration_ms: 839.420806
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — sqlite
+ok 95 - active match and authenticated sessions survive abrupt process kill — sqlite
+  ---
+  duration_ms: 795.197195
+  type: 'test'
+  ...
+# Subtest: Cupid selection survives a rerender and duplicate first click
+ok 96 - Cupid selection survives a rerender and duplicate first click
+  ---
+  duration_ms: 1.786428
+  type: 'test'
+  ...
+# Subtest: Cupid selection resets on match change and ignores stale completion
+ok 97 - Cupid selection resets on match change and ignores stale completion
+  ---
+  duration_ms: 0.222727
+  type: 'test'
+  ...
+# Subtest: Cupid selection clears on invalid target or loss of eligibility
+ok 98 - Cupid selection clears on invalid target or loss of eligibility
+  ---
+  duration_ms: 0.130427
+  type: 'test'
+  ...
+# Subtest: Cupid failed request permits retry without losing first target
+ok 99 - Cupid failed request permits retry without losing first target
+  ---
+  duration_ms: 1.379073
+  type: 'test'
+  ...
+# Subtest: Cupid victory requires reciprocal living-player bonds
+ok 100 - Cupid victory requires reciprocal living-player bonds
+  ---
+  duration_ms: 1.4636
+  type: 'test'
+  ...
+# Subtest: reciprocal Cupid pair wins when exactly the two bonded players remain
+ok 101 - reciprocal Cupid pair wins when exactly the two bonded players remain
+  ---
+  duration_ms: 0.235996
+  type: 'test'
+  ...
+# Subtest: Cupid pair does not win while a third player remains alive
+ok 102 - Cupid pair does not win while a third player remains alive
+  ---
+  duration_ms: 0.202576
+  type: 'test'
+  ...
+# Subtest: one surviving Cupid partner does not trigger couple victory
+ok 103 - one surviving Cupid partner does not trigger couple victory
+  ---
+  duration_ms: 1.553225
+  type: 'test'
+  ...
+# Subtest: Docker stores SQLite state under the persistent application data path
+ok 104 - Docker stores SQLite state under the persistent application data path
+  ---
+  duration_ms: 26.166996
+  type: 'test'
+  ...
+# Subtest: Compose mounts a named persistent volume at the SQLite data path
+ok 105 - Compose mounts a named persistent volume at the SQLite data path
+  ---
+  duration_ms: 11.511814
+  type: 'test'
+  ...
+# Subtest: Compose does not publish the application port on all host interfaces
+ok 106 - Compose does not publish the application port on all host interfaces
+  ---
+  duration_ms: 1.563491
+  type: 'test'
+  ...
+# Subtest: SQLite startup refuses unmigrated legacy data
+ok 107 - SQLite startup refuses unmigrated legacy data
+  ---
+  duration_ms: 172.146833
+  type: 'test'
+  ...
+# Subtest: deployment templates select SQLite and include migration utility
+ok 108 - deployment templates select SQLite and include migration utility
+  ---
+  duration_ms: 0.360755
+  type: 'test'
+  ...
+# (node:94351) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite startup refuses an existing empty database beside legacy data
+ok 109 - SQLite startup refuses an existing empty database beside legacy data
+  ---
+  duration_ms: 496.655266
+  type: 'test'
+  ...
+# Subtest: phase transition is emitted once for the same match
+ok 110 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 1.665636
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 111 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.221123
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 112 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 5.839168
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 113 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 0.21837
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 114 - unknown phases fall back safely
+  ---
+  duration_ms: 0.187363
+  type: 'test'
+  ...
+# Subtest: emote allowlist, phase, alive and cooldown
+ok 115 - emote allowlist, phase, alive and cooldown
+  ---
+  duration_ms: 9.937146
+  type: 'test'
+  ...
+# Subtest: emote expires and is hidden outside daytime
+ok 116 - emote expires and is hidden outside daytime
+  ---
+  duration_ms: 0.327194
+  type: 'test'
+  ...
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 117 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 1.210158
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 118 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.274014
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 119 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 9.715812
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 120 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.29812
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 121 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.251069
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 122 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 0.264961
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 123 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.274955
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 124 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 0.971828
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 125 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 25.323782
+  type: 'test'
+  ...
+# (node:94481) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite backup round trip preserves entire snapshot and refuses overwrite
+ok 126 - SQLite backup round trip preserves entire snapshot and refuses overwrite
+  ---
+  duration_ms: 28.956281
+  type: 'test'
+  ...
+# Subtest: backup rejects missing database and empty snapshot without creating output
+ok 127 - backup rejects missing database and empty snapshot without creating output
+  ---
+  duration_ms: 14.484094
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 128 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 14.966583
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 129 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.385993
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 130 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.266683
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 131 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.1657
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 132 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 0.274053
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 133 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 3.36406
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 134 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.263128
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 135 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.160743
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+ok 136 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 0.905588
+  type: 'test'
+  ...
+# Subtest: full match, isolation, vote, winner, rematch, host transfer
+ok 137 - full match, isolation, vote, winner, rematch, host transfer
+  ---
+  duration_ms: 30921.222765
+  type: 'test'
+  ...
+# Subtest: five clients, authorization, role privacy, timeline and reconnect
+ok 138 - five clients, authorization, role privacy, timeline and reconnect
+  ---
+  duration_ms: 11482.135267
+  type: 'test'
+  ...
+# Subtest: two authenticated players share the hall zone, move, exit and reject distant entry
+ok 139 - two authenticated players share the hall zone, move, exit and reject distant entry
+  ---
+  duration_ms: 600.037424
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 140 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 473.263347
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 141 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 224.418676
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 142 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 86.502068
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 143 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 138.015283
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 144 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 116.96342
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 145 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 79.937062
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 146 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 113.411872
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 147 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 1.172621
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 148 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.248886
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 149 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.350128
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 150 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.267564
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 151 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.260794
+  type: 'test'
+  ...
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 152 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 399.959637
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 153 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 170.60689
+  type: 'test'
+  ...
+# Subtest: hall visit only available for living nearby player during day
+ok 154 - hall visit only available for living nearby player during day
+  ---
+  duration_ms: 1.035984
+  type: 'test'
+  ...
+# Subtest: hall interaction and art are packaged
+ok 155 - hall interaction and art are packaged
+  ---
+  duration_ms: 10.837538
+  type: 'test'
+  ...
+# Subtest: shared hall entry and exit are restricted to nearby living day players
+ok 156 - shared hall entry and exit are restricted to nearby living day players
+  ---
+  duration_ms: 1.096266
+  type: 'test'
+  ...
+# Subtest: hall movement respects furniture and walls; voting returns everyone outside
+ok 157 - hall movement respects furniture and walls; voting returns everyone outside
+  ---
+  duration_ms: 1.865908
+  type: 'test'
+  ...
+# Subtest: public landmark selection uses server coordinates and radius
+ok 158 - public landmark selection uses server coordinates and radius
+  ---
+  duration_ms: 0.99323
+  type: 'test'
+  ...
+# Subtest: landmarks deny ghosts, non-day phases and unknown ids
+ok 159 - landmarks deny ghosts, non-day phases and unknown ids
+  ---
+  duration_ms: 0.207152
+  type: 'test'
+  ...
+# Subtest: night lighting is baked once and reused across frames
+ok 160 - night lighting is baked once and reused across frames
+  ---
+  duration_ms: 72.350565
+  type: 'test'
+  ...
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 161 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.653797
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 162 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.146741
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 163 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 0.325381
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 164 - invalid dimensions are rejected
+  ---
+  duration_ms: 5.388468
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 162
+# 90 state requests p95 ms: 75
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 165 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 4726.636064
+  type: 'test'
+  ...
+# (node:95525) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 137
+# 90 state requests p95 ms: 24
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 166 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 443.16679
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 167 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.202146
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 168 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 3.695952
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 169 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.420755
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 170 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.296137
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 171 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 2.266152
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports how many players are still needed
+ok 172 - lobby guidance reports how many players are still needed
+  ---
+  duration_ms: 0.825777
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports waiting players after room is full
+ok 173 - lobby guidance reports waiting players after room is full
+  ---
+  duration_ms: 0.280954
+  type: 'test'
+  ...
+# Subtest: lobby guidance allows host to start only when all slots are ready
+ok 174 - lobby guidance allows host to start only when all slots are ready
+  ---
+  duration_ms: 0.185971
+  type: 'test'
+  ...
+# Subtest: lobby guidance fails safely for over-capacity and non-lobby states
+ok 175 - lobby guidance fails safely for over-capacity and non-lobby states
+  ---
+  duration_ms: 1.652946
+  type: 'test'
+  ...
+# Subtest: accepts the default five-player role setup and valid timers
+ok 176 - accepts the default five-player role setup and valid timers
+  ---
+  duration_ms: 13.254277
+  type: 'test'
+  ...
+# Subtest: accepts all built-in lobby presets and the maximum supported capacity
+ok 177 - accepts all built-in lobby presets and the maximum supported capacity
+  ---
+  duration_ms: 0.412022
+  type: 'test'
+  ...
+# Subtest: rejects fewer than five or more than fifteen players
+ok 178 - rejects fewer than five or more than fifteen players
+  ---
+  duration_ms: 0.282397
+  type: 'test'
+  ...
+# Subtest: rejects zero wolves and wolf parity or majority
+ok 179 - rejects zero wolves and wolf parity or majority
+  ---
+  duration_ms: 0.171309
+  type: 'test'
+  ...
+# Subtest: rejects invalid role counts and duplicate singleton roles
+ok 180 - rejects invalid role counts and duplicate singleton roles
+  ---
+  duration_ms: 0.232942
+  type: 'test'
+  ...
+# Subtest: rejects timers outside server-supported bounds
+ok 181 - rejects timers outside server-supported bounds
+  ---
+  duration_ms: 0.250869
+  type: 'test'
+  ...
+# Subtest: fills omitted settings from defaults and rejects supplied non-integer values
+ok 182 - fills omitted settings from defaults and rejects supplied non-integer values
+  ---
+  duration_ms: 0.315817
+  type: 'test'
+  ...
+# Subtest: does not mutate caller configuration
+ok 183 - does not mutate caller configuration
+  ---
+  duration_ms: 0.266272
+  type: 'test'
+  ...
+# Subtest: shared normalization supplies the same defaults used by room creation
+ok 184 - shared normalization supplies the same defaults used by room creation
+  ---
+  duration_ms: 0.429028
+  type: 'test'
+  ...
+# Subtest: shared normalization accepts the server room configuration shape
+ok 185 - shared normalization accepts the server room configuration shape
+  ---
+  duration_ms: 0.457641
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects null, arrays and non-object configuration
+ok 186 - shared normalization rejects null, arrays and non-object configuration
+  ---
+  duration_ms: 0.191889
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects invalid supplied values rather than replacing them with defaults
+ok 187 - shared normalization rejects invalid supplied values rather than replacing them with defaults
+  ---
+  duration_ms: 0.180512
+  type: 'test'
+  ...
+# Subtest: rejects malformed supplied nested configuration instead of silently using defaults
+ok 188 - rejects malformed supplied nested configuration instead of silently using defaults
+  ---
+  duration_ms: 0.200613
+  type: 'test'
+  ...
+# Subtest: cleared numeric inputs must not silently become zero
+ok 189 - cleared numeric inputs must not silently become zero
+  ---
+  duration_ms: 0.153331
+  type: 'test'
+  ...
+# (node:94795) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: offline migration preserves source and complete snapshot; refuses overwrite
+ok 190 - offline migration preserves source and complete snapshot; refuses overwrite
+  ---
+  duration_ms: 12.608541
+  type: 'test'
+  ...
+# Subtest: invalid snapshot does not create destination
+ok 191 - invalid snapshot does not create destination
+  ---
+  duration_ms: 0.768811
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 192 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 34.212949
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 193 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 54.395214
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 194 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.56312
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 195 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.968774
+  type: 'test'
+  ...
+# Subtest: movement rejects nonnumeric, nonfinite and excessive directions
+ok 196 - movement rejects nonnumeric, nonfinite and excessive directions
+  ---
+  duration_ms: 0.767549
+  type: 'test'
+  ...
+# Subtest: movement speed is capped, diagonal normalized and backward clock does not move player
+ok 197 - movement speed is capped, diagonal normalized and backward clock does not move player
+  ---
+  duration_ms: 1.675311
+  type: 'test'
+  ...
+# Subtest: movement slides along obstacles without entering them and respects world bounds
+ok 198 - movement slides along obstacles without entering them and respects world bounds
+  ---
+  duration_ms: 0.565935
+  type: 'test'
+  ...
+# Subtest: json: all connected players receive the same phase and village chat updates
+ok 199 - json: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 14523.62151
+  type: 'test'
+  ...
+# (node:96184) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: all connected players receive the same phase and village chat updates
+ok 200 - sqlite: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 14372.137353
+  type: 'test'
+  ...
+# Subtest: json: same browser session reconnects to active match after stream loss and server restart
+ok 201 - json: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8638.979412
+  type: 'test'
+  ...
+# (node:95817) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:96107) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: same browser session reconnects to active match after stream loss and server restart
+ok 202 - sqlite: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8445.773238
+  type: 'test'
+  ...
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 203 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 13.460909
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 204 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 4.925047
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 205 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 1.478693
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 206 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.322968
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 207 - release preflight passes packaged source
+  ---
+  duration_ms: 44.401526
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 208 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 72.82727
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 209 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 44.633706
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 210 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 56.614702
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 211 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 67.189381
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 212 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 52.815603
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 213 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 49.381797
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 214 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 44.607036
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 215 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 44.887269
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 216 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 42.680466
+  type: 'test'
+  ...
+# Subtest: production HTTP acceptance passes against a live local application
+ok 217 - production HTTP acceptance passes against a live local application
+  ---
+  duration_ms: 238.443202
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 218 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 2.547067
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 219 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.626205
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 220 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 0.43053
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 221 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.467406
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 222 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.296067
+  type: 'test'
+  ...
+# Subtest: production gameplay acceptance passes against a live application
+ok 223 - production gameplay acceptance passes against a live application
+  ---
+  duration_ms: 695.777758
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 224 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 1.850925
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 225 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.401476
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 226 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.505112
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 227 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 4.419134
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 228 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.933329
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 229 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 0.329818
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 230 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.451842
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 231 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 0.985969
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 232 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.629941
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 233 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 0.678895
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 234 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.237469
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 235 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.194864
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 236 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.149255
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 237 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 0.209326
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 238 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 0.246823
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 239 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.304019
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 240 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.319532
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 241 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.233563
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 242 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.460064
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 243 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 290.157206
+  type: 'test'
+  ...
+# Subtest: production mode SQLite survives restart and passes live multiplayer gate
+ok 244 - production mode SQLite survives restart and passes live multiplayer gate
+  ---
+  duration_ms: 545.366163
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+ok 245 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+  ---
+  duration_ms: 57.712168
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+ok 246 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+  ---
+  duration_ms: 57.114951
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+ok 247 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+  ---
+  duration_ms: 56.333587
+  type: 'test'
+  ...
+# Subtest: profiling endpoint is unavailable unless explicitly enabled
+ok 248 - profiling endpoint is unavailable unless explicitly enabled
+  ---
+  duration_ms: 97.93608
+  type: 'test'
+  ...
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 249 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 205.382708
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 250 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 78.930366
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 251 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 1.414947
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 252 - frame budget targets and first frame
+  ---
+  duration_ms: 0.207583
+  type: 'test'
+  ...
+# Subtest: reduced motion disables decorative canvas effects without changing frame rate or resolution
+ok 253 - reduced motion disables decorative canvas effects without changing frame rate or resolution
+  ---
+  duration_ms: 0.351371
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 254 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.226843
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 255 - expired window resets the counter
+  ---
+  duration_ms: 0.795412
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 256 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.122856
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 257 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.100992
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 258 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.427585
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 259 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.184518
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 260 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 3.830625
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 261 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.187413
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 262 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.326563
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 263 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.449679
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 264 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.179311
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 265 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.137938
+  type: 'test'
+  ...
+# Subtest: reconnect delay grows exponentially with bounded jitter
+ok 266 - reconnect delay grows exponentially with bounded jitter
+  ---
+  duration_ms: 1.056516
+  type: 'test'
+  ...
+# Subtest: reconnect delay is capped and tolerates invalid attempt values
+ok 267 - reconnect delay is capped and tolerates invalid attempt values
+  ---
+  duration_ms: 0.192992
+  type: 'test'
+  ...
+# Subtest: short-lived SSE connections do not reset reconnect backoff
+ok 268 - short-lived SSE connections do not reset reconnect backoff
+  ---
+  duration_ms: 1.202186
+  type: 'test'
+  ...
+# Subtest: stable connection reset rejects invalid and backwards timestamps
+ok 269 - stable connection reset rejects invalid and backwards timestamps
+  ---
+  duration_ms: 0.160822
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts delta-seconds and caps excessive server delays
+ok 270 - Retry-After accepts delta-seconds and caps excessive server delays
+  ---
+  duration_ms: 0.299422
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts HTTP dates and clamps past dates to zero
+ok 271 - Retry-After accepts HTTP dates and clamps past dates to zero
+  ---
+  duration_ms: 0.191309
+  type: 'test'
+  ...
+# Subtest: Retry-After rejects malformed headers and invalid clock inputs
+ok 272 - Retry-After rejects malformed headers and invalid clock inputs
+  ---
+  duration_ms: 0.263679
+  type: 'test'
+  ...
+# Subtest: private room password, snapshot and restart recovery
+ok 273 - private room password, snapshot and restart recovery
+  ---
+  duration_ms: 474.891427
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 274 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 118.117504
+  type: 'test'
+  ...
+# Subtest: request byte limit rejects oversized multibyte JSON
+ok 275 - request byte limit rejects oversized multibyte JSON
+  ---
+  duration_ms: 135.425214
+  type: 'test'
+  ...
+# Subtest: split UTF-8 bytes retain player name
+ok 276 - split UTF-8 bytes retain player name
+  ---
+  duration_ms: 196.708475
+  type: 'test'
+  ...
+# Subtest: health reports degraded storage and recovers after a successful retry
+ok 277 - health reports degraded storage and recovers after a successful retry
+  ---
+  duration_ms: 1416.832171
+  type: 'test'
+  ...
+# (node:95369) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: failed durable join and leave roll back sessions and persisted snapshot
+ok 278 - failed durable join and leave roll back sessions and persisted snapshot
+  ---
+  duration_ms: 1428.382584
+  type: 'test'
+  ...
+# Subtest: SQLite write lock rolls back join and leave, recovers durable snapshot
+ok 279 - SQLite write lock rolls back join and leave, recovers durable snapshot
+  ---
+  duration_ms: 1425.578465
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 280 - stale match identifier rejected
+  ---
+  duration_ms: 224.084517
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 281 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 171.043503
+  type: 'test'
+  ...
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+ok 282 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 40.500682
+  type: 'test'
+  ...
+# Subtest: Hunter shot and Cupid bond cascades resolve before the win condition
+ok 283 - Hunter shot and Cupid bond cascades resolve before the win condition
+  ---
+  duration_ms: 1.306262
+  type: 'test'
+  ...
+# Subtest: a Jester killed by a Hunter shot does not win as a direct-vote elimination
+ok 284 - a Jester killed by a Hunter shot does not win as a direct-vote elimination
+  ---
+  duration_ms: 0.542439
+  type: 'test'
+  ...
+# Subtest: a Jester directly eliminated by plurality wins even when elimination cascades
+ok 285 - a Jester directly eliminated by plurality wins even when elimination cascades
+  ---
+  duration_ms: 0.379093
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+ok 286 - doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+  ---
+  duration_ms: 1.308576
+  type: 'test'
+  ...
+# Subtest: server enforces role-specific night abilities and target restrictions
+ok 287 - server enforces role-specific night abilities and target restrictions
+  ---
+  duration_ms: 20387.980565
+  type: 'test'
+  ...
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 288 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 1.543511
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 289 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.154693
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 290 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.118218
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 291 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.374426
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 292 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.145079
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 293 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.266933
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 294 - all presets pass the same server validator
+  ---
+  duration_ms: 0.299703
+  type: 'test'
+  ...
+# Subtest: wolf tie and abstention have no victim
+ok 295 - wolf tie and abstention have no victim
+  ---
+  duration_ms: 1.289176
+  type: 'test'
+  ...
+# Subtest: seer learns alignment; doctor prevents attack
+ok 296 - seer learns alignment; doctor prevents attack
+  ---
+  duration_ms: 0.248856
+  type: 'test'
+  ...
+# Subtest: bodyguard substitutes for victim
+ok 297 - bodyguard substitutes for victim
+  ---
+  duration_ms: 0.222546
+  type: 'test'
+  ...
+# Subtest: witch spends each potion once
+ok 298 - witch spends each potion once
+  ---
+  duration_ms: 0.680277
+  type: 'test'
+  ...
+# Subtest: hunter last shot triggers once on elimination
+ok 299 - hunter last shot triggers once on elimination
+  ---
+  duration_ms: 0.194494
+  type: 'test'
+  ...
+# Subtest: Cupid bonds players and cascades death
+ok 300 - Cupid bonds players and cascades death
+  ---
+  duration_ms: 0.164999
+  type: 'test'
+  ...
+# Subtest: Jester wins only by direct vote
+ok 301 - Jester wins only by direct vote
+  ---
+  duration_ms: 0.276718
+  type: 'test'
+  ...
+# Subtest: vote tie advances round; wolf parity wins
+ok 302 - vote tie advances round; wolf parity wins
+  ---
+  duration_ms: 0.196507
+  type: 'test'
+  ...
+# Subtest: last surviving lovers win; no survivors handled
+ok 303 - last surviving lovers win; no survivors handled
+  ---
+  duration_ms: 1.155585
+  type: 'test'
+  ...
+# Subtest: hunter shot can end the match after a vote elimination
+ok 304 - hunter shot can end the match after a vote elimination
+  ---
+  duration_ms: 0.363639
+  type: 'test'
+  ...
+# Subtest: mutual hunter targets resolve once without recursive elimination
+ok 305 - mutual hunter targets resolve once without recursive elimination
+  ---
+  duration_ms: 0.156066
+  type: 'test'
+  ...
+# Subtest: elimination cascades are iterative and handle long linked chains
+ok 306 - elimination cascades are iterative and handle long linked chains
+  ---
+  duration_ms: 9.161625
+  type: 'test'
+  ...
+# Subtest: cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+ok 307 - cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+  ---
+  duration_ms: 0.214304
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice on the same target
+ok 308 - doctor protection prevents bodyguard sacrifice on the same target
+  ---
+  duration_ms: 0.112129
+  type: 'test'
+  ...
+# Subtest: witch healing and doctor protection are both consumed when stacked
+ok 309 - witch healing and doctor protection are both consumed when stacked
+  ---
+  duration_ms: 0.133522
+  type: 'test'
+  ...
+# Subtest: witch poison resolves even when the same player is protected from wolf attack
+ok 310 - witch poison resolves even when the same player is protected from wolf attack
+  ---
+  duration_ms: 0.131559
+  type: 'test'
+  ...
+# Subtest: wolf attack and witch poison cascades do not eliminate a player twice
+ok 311 - wolf attack and witch poison cascades do not eliminate a player twice
+  ---
+  duration_ms: 0.104789
+  type: 'test'
+  ...
+# Subtest: terminal victory is idempotent and cannot be overwritten by later finish checks
+ok 312 - terminal victory is idempotent and cannot be overwritten by later finish checks
+  ---
+  duration_ms: 0.080762
+  type: 'test'
+  ...
+# Subtest: repeated win calls do not append duplicate terminal messages
+ok 313 - repeated win calls do not append duplicate terminal messages
+  ---
+  duration_ms: 0.065128
+  type: 'test'
+  ...
+# Subtest: terminal room rejects phase changes, eliminations and further advancement
+ok 314 - terminal room rejects phase changes, eliminations and further advancement
+  ---
+  duration_ms: 0.179381
+  type: 'test'
+  ...
+# Subtest: terminal victory clears obsolete pending actions
+ok 315 - terminal victory clears obsolete pending actions
+  ---
+  duration_ms: 0.068493
+  type: 'test'
+  ...
+# Subtest: repeated room create/leave releases room capacity and server stays ready
+ok 316 - repeated room create/leave releases room capacity and server stays ready
+  ---
+  duration_ms: 307.138646
+  type: 'test'
+  ...
+# Subtest: expired phase remains unpublished while storage fails, commits exactly once after recovery
+ok 317 - expired phase remains unpublished while storage fails, commits exactly once after recovery
+  ---
+  duration_ms: 618.278345
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 318 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 104.79576
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 319 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 90.546006
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 320 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4093.38
+  type: 'test'
+  ...
+# Subtest: HTTP security, invalid credentials, malformed body and duplicate streams
+ok 321 - HTTP security, invalid credentials, malformed body and duplicate streams
+  ---
+  duration_ms: 162.038893
+  type: 'test'
+  ...
+# Subtest: SSE reconnect churn is rate limited per authenticated session
+ok 322 - SSE reconnect churn is rate limited per authenticated session
+  ---
+  duration_ms: 4231.815274
+  type: 'test'
+  ...
+# Subtest: authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+ok 323 - authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+  ---
+  duration_ms: 919.567746
+  type: 'test'
+  ...
+# Subtest: json: explicit tab takeover replaces old stream and fences old-tab actions
+ok 324 - json: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4405.916235
+  type: 'test'
+  ...
+# (node:96096) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+ok 325 - sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4386.596545
+  type: 'test'
+  ...
+# Subtest: json: simultaneous tab reconnects leave exactly one active session owner
+ok 326 - json: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4102.036817
+  type: 'test'
+  ...
+# (node:96272) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: simultaneous tab reconnects leave exactly one active session owner
+ok 327 - sqlite: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4095.869557
+  type: 'test'
+  ...
+# Subtest: server uses the shared lobby validator for create and configure
+ok 328 - server uses the shared lobby validator for create and configure
+  ---
+  duration_ms: 137.91434
+  type: 'test'
+  ...
+# Subtest: non-host cannot use shared configuration to alter a room
+ok 329 - non-host cannot use shared configuration to alter a room
+  ---
+  duration_ms: 79.718913
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 330 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 141.127723
+  type: 'test'
+  ...
+# Subtest: next view refresh is bounded by the next online expiry
+ok 331 - next view refresh is bounded by the next online expiry
+  ---
+  duration_ms: 1.050296
+  type: 'test'
+  ...
+# Subtest: next view refresh includes daytime emote expiry
+ok 332 - next view refresh includes daytime emote expiry
+  ---
+  duration_ms: 0.203057
+  type: 'test'
+  ...
+# Subtest: expired emotes and already-offline players do not schedule useless refreshes
+ok 333 - expired emotes and already-offline players do not schedule useless refreshes
+  ---
+  duration_ms: 0.208394
+  type: 'test'
+  ...
+# Subtest: living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+ok 334 - living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+  ---
+  duration_ms: 1.366895
+  type: 'test'
+  ...
+# Subtest: role, actions and private messages are scoped independently per viewer
+ok 335 - role, actions and private messages are scoped independently per viewer
+  ---
+  duration_ms: 1.273974
+  type: 'test'
+  ...
+# Subtest: end phase reveals roles while retaining coordinate zone boundaries
+ok 336 - end phase reveals roles while retaining coordinate zone boundaries
+  ---
+  duration_ms: 0.355867
+  type: 'test'
+  ...
+# Subtest: viewer snapshots never expose another player private role state or action payload
+ok 337 - viewer snapshots never expose another player private role state or action payload
+  ---
+  duration_ms: 0.234935
+  type: 'test'
+  ...
+# Subtest: dead non-wolf receives ghost channel but never wolf channel
+ok 338 - dead non-wolf receives ghost channel but never wolf channel
+  ---
+  duration_ms: 0.239662
+  type: 'test'
+  ...
+# Subtest: eliminated wolf loses living wolf roster and private wolf channel
+ok 339 - eliminated wolf loses living wolf roster and private wolf channel
+  ---
+  duration_ms: 0.343138
+  type: 'test'
+  ...
+# Subtest: living Werewolf roster excludes eliminated teammates
+ok 340 - living Werewolf roster excludes eliminated teammates
+  ---
+  duration_ms: 0.228595
+  type: 'test'
+  ...
+# Subtest: partial soak evidence is immutable and separate from final report
+ok 341 - partial soak evidence is immutable and separate from final report
+  ---
+  duration_ms: 8.147265
+  type: 'test'
+  ...
+# Subtest: checkpoint rejects invalid counts and passed status
+ok 342 - checkpoint rejects invalid counts and passed status
+  ---
+  duration_ms: 0.253694
+  type: 'test'
+  ...
+# Subtest: final soak report is complete and immutable
+ok 343 - final soak report is complete and immutable
+  ---
+  duration_ms: 2.904756
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 344 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.567647
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 345 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.236346
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 346 - empty samples are represented safely
+  ---
+  duration_ms: 0.91367
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 347 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.340854
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 348 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.249296
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 349 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.162065
+  type: 'test'
+  ...
+# Subtest: non-durable daytime movement invalidates SSE snapshot revision
+ok 350 - non-durable daytime movement invalidates SSE snapshot revision
+  ---
+  duration_ms: 14313.267558
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 351 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.062605
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 352 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.217589
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 353 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.346063
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 354 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.142075
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 355 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 0.355467
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 356 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.160773
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 357 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.166101
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 358 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.167814
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 359 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.309667
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 360 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.534377
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 361 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 0.224049
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 362 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 5.207194
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 363 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 0.879999
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 364 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.346593
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 365 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.264189
+  type: 'test'
+  ...
+# Subtest: staging requires a clean HTTPS origin
+ok 366 - staging requires a clean HTTPS origin
+  ---
+  duration_ms: 0.81427
+  type: 'test'
+  ...
+# Subtest: matching staging release passes all read-only checks
+ok 367 - matching staging release passes all read-only checks
+  ---
+  duration_ms: 19.197052
+  type: 'test'
+  ...
+# Subtest: wrong release version fails closed
+ok 368 - wrong release version fails closed
+  ---
+  duration_ms: 2.640448
+  type: 'test'
+  ...
+# Subtest: network errors fail closed
+ok 369 - network errors fail closed
+  ---
+  duration_ms: 0.452464
+  type: 'test'
+  ...
+# Subtest: version prefix is not sufficient
+ok 370 - version prefix is not sufficient
+  ---
+  duration_ms: 1.073712
+  type: 'test'
+  ...
+# Subtest: staging health rejects misleading text and invalid status
+ok 371 - staging health rejects misleading text and invalid status
+  ---
+  duration_ms: 2.520286
+  type: 'test'
+  ...
+# Subtest: all role-specific actions reject stale match/phase/round stamps after a phase transition
+ok 372 - all role-specific actions reject stale match/phase/round stamps after a phase transition
+  ---
+  duration_ms: 10153.858301
+  type: 'test'
+  ...
+# Subtest: static file server refuses symlinks that resolve outside public root
+ok 373 - static file server refuses symlinks that resolve outside public root
+  ---
+  duration_ms: 126.019116
+  type: 'test'
+  ...
+# Subtest: static server still serves files inside public root
+ok 374 - static server still serves files inside public root
+  ---
+  duration_ms: 64.319997
+  type: 'test'
+  ...
+# Subtest: static file server rejects encoded traversal attempts without exposing outside files
+ok 375 - static file server rejects encoded traversal attempts without exposing outside files
+  ---
+  duration_ms: 83.898368
+  type: 'test'
+  ...
+# (node:96063) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: json snapshot survives close and reopen
+ok 376 - json snapshot survives close and reopen
+  ---
+  duration_ms: 4.630212
+  type: 'test'
+  ...
+# Subtest: sqlite snapshot survives close and reopen
+ok 377 - sqlite snapshot survives close and reopen
+  ---
+  duration_ms: 9.972651
+  type: 'test'
+  ...
+# Subtest: new SQLite file is private on POSIX even under permissive umask
+ok 378 - new SQLite file is private on POSIX even under permissive umask
+  ---
+  duration_ms: 4.224239
+  type: 'test'
+  ...
+# Subtest: JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+ok 379 - JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+  ---
+  duration_ms: 3.060693
+  type: 'test'
+  ...
+# Subtest: snapshot deduplication preserves changes and heartbeat
+ok 380 - snapshot deduplication preserves changes and heartbeat
+  ---
+  duration_ms: 0.81474
+  type: 'test'
+  ...
+# Subtest: live SSE suppresses identical snapshots and delivers changed state
+ok 381 - live SSE suppresses identical snapshots and delivers changed state
+  ---
+  duration_ms: 958.584297
+  type: 'test'
+  ...
+# Subtest: heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+ok 382 - heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+  ---
+  duration_ms: 0.382457
+  type: 'test'
+  ...
+# Subtest: snapshot refresh is skipped until revision or timed boundary changes
+ok 383 - snapshot refresh is skipped until revision or timed boundary changes
+  ---
+  duration_ms: 0.180183
+  type: 'test'
+  ...
+# Subtest: heartbeat-only packet uses valid SSE line endings
+ok 384 - heartbeat-only packet uses valid SSE line endings
+  ---
+  duration_ms: 0.156066
+  type: 'test'
+  ...
+# players=5 initialSSE=85ms reconnect=148ms stateP95=4ms
+# Subtest: stress: 5 players connect, synchronize and reconnect concurrently
+ok 385 - stress: 5 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 378.677961
+  type: 'test'
+  ...
+# players=10 initialSSE=115ms reconnect=145ms stateP95=5ms
+# Subtest: stress: 10 players connect, synchronize and reconnect concurrently
+ok 386 - stress: 10 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 400.133342
+  type: 'test'
+  ...
+# players=15 initialSSE=106ms reconnect=150ms stateP95=11ms
+# Subtest: stress: 15 players connect, synchronize and reconnect concurrently
+ok 387 - stress: 15 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 389.918086
+  type: 'test'
+  ...
+# Subtest: API rejects non-string names, room codes, passwords and chat payloads
+ok 388 - API rejects non-string names, room codes, passwords and chat payloads
+  ---
+  duration_ms: 133.554585
+  type: 'test'
+  ...
+# Subtest: systemd production service validates production environment before startup
+ok 389 - systemd production service validates production environment before startup
+  ---
+  duration_ms: 0.899719
+  type: 'test'
+  ...
+# Subtest: systemd production service is loopback-only and shuts down gracefully
+ok 390 - systemd production service is loopback-only and shuts down gracefully
+  ---
+  duration_ms: 0.180383
+  type: 'test'
+  ...
+# Subtest: systemd production service applies least-privilege sandboxing
+ok 391 - systemd production service applies least-privilege sandboxing
+  ---
+  duration_ms: 0.240133
+  type: 'test'
+  ...
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 392 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 1.181514
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 393 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.168615
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 394 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 0.902844
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 395 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.100311
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 396 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.152711
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 397 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.104838
+  type: 'test'
+  ...
+# (node:96217) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 398 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 488.482015
+  type: 'test'
+  ...
+1..398
+# tests 398
+# suites 0
+# pass 398
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 32983.051068

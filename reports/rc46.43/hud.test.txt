@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 1 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 0.676961
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 2 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.134543
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 3 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 1.00098
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 4 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.565233
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 5 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.161053
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 113.379709

@@ -1,0 +1,18 @@
+TAP version 13
+# (node:4623) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 1 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 833.459623
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 977.348888

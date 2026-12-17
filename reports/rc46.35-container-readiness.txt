@@ -1,0 +1,16 @@
+RC46.35 container readiness healthcheck correction
+
+Changed:
+- Dockerfile HEALTHCHECK now calls GET /ready.
+- Compose service healthcheck now calls GET /ready.
+- GET /live remains separate and returns process liveness independent of storage readiness.
+- Release preflight now requires /ready in both image and Compose healthchecks.
+- Negative preflight regression now rejects a Docker image configured to check only /live.
+- Focused tests/production-compose-hardening.test.js: 5/5 passed.
+- tests/preflight.test.js: 10/10 passed.
+
+Reason:
+A process can remain alive while persistent storage is degraded. A liveness-only container healthcheck can report the service as healthy in that condition. The readiness endpoint reflects storageHealthy and returns 503 on degraded storage, so container health now reflects whether the app is ready to serve stateful requests.
+
+Limitation:
+Docker/Podman/buildah/nerdctl are unavailable in this local environment. Docker image build and runtime acceptance must execute on hosted CI or target infrastructure.

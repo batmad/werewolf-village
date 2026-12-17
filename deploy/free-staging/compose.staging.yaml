@@ -1,0 +1,3 @@
+services:
+  werewolf:
+    image: werewolf-village:${RELEASE_TAG:?RELEASE_TAG must be set to an immutable commit SHA}

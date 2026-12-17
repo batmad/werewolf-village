@@ -1,0 +1,29 @@
+
+> werewolf-village@1.0.0-rc.46.41 production:https-local
+> python3 deploy/local-https-acceptance.py
+
+nginx: the configuration file /tmp/.local-https-0ddw3bmd/nginx.conf syntax is ok
+nginx: configuration file /tmp/.local-https-0ddw3bmd/nginx.conf test is successful
+file:///tmp/wv/server.js:18
+if(process.env.NODE_ENV==='production'){const check=validateProductionEnvironment();if(!check.ok)throw Error('Unsafe production configuration: '+check.errors.join('; '));}
+                                                                                                       ^
+
+Error: Unsafe production configuration: STATE_FILE must not use an ephemeral runtime directory, including through symlinks
+    at file:///tmp/wv/server.js:18:104
+    at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.16.0
+
+
+Traceback (most recent call last):
+  File "/tmp/wv/deploy/local-https-acceptance.py", line 132, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/wv/deploy/local-https-acceptance.py", line 107, in main
+    wait_ready(f'http://127.0.0.1:{app_port}', app)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/wv/deploy/local-https-acceptance.py", line 31, in wait_ready
+    raise RuntimeError(f'Process exited: {process.returncode}')
+RuntimeError: Process exited: 1

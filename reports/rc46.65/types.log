@@ -1,0 +1,4 @@
+
+> werewolf-village@1.0.0-rc.46.65 build:types
+> tsc -p tsconfig.json
+

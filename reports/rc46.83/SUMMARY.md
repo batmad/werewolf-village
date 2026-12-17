@@ -1,0 +1,2 @@
+RC46.83 verification: direct full regression 424/424 passed in 33.024 s, zero failures/cancellations/skips/TODO; focused SSE/reconnect 15/15, preflight 32/32, strict TypeScript passed. New idle watchdog uses 35 s default against server 10 s heartbeat. No new external or two-match acceptance; React migration and artwork remain open. Historical estimate 99%, formal acceptance 0/3; production NO-GO.
+

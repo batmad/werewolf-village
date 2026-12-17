@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 1 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 1.746147
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 2 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.161794
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 3 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.11946
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 4 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.38402
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 5 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.153211
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 6 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.272731
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 7 - all presets pass the same server validator
+  ---
+  duration_ms: 0.321816
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 78.169116

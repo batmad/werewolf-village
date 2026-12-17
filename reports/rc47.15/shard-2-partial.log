@@ -1,0 +1,296 @@
+Running shard 2/6: 18/109 test files
+TAP version 13
+# Subtest: json: active match restart preserves roles, deadline and selected action
+ok 1 - json: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 267.6245
+  type: 'test'
+  ...
+# (node:27661) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:27672) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: active match restart preserves roles, deadline and selected action
+ok 2 - sqlite: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 200.137955
+  type: 'test'
+  ...
+# (node:27683) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: backup/restore preserves json -> json state
+ok 3 - backup/restore preserves json -> json state
+  ---
+  duration_ms: 7.328535
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves json -> sqlite state
+ok 4 - backup/restore preserves json -> sqlite state
+  ---
+  duration_ms: 8.570042
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> json state
+ok 5 - backup/restore preserves sqlite -> json state
+  ---
+  duration_ms: 9.059114
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> sqlite state
+ok 6 - backup/restore preserves sqlite -> sqlite state
+  ---
+  duration_ms: 11.326607
+  type: 'test'
+  ...
+# Subtest: backup refuses to overwrite an existing destination
+ok 7 - backup refuses to overwrite an existing destination
+  ---
+  duration_ms: 0.865398
+  type: 'test'
+  ...
+# Subtest: restore rejects malformed backup and does not create destination
+ok 8 - restore rejects malformed backup and does not create destination
+  ---
+  duration_ms: 0.799448
+  type: 'test'
+  ...
+# Subtest: restore refuses to overwrite an existing destination
+ok 9 - restore refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.064699
+  type: 'test'
+  ...
+# Subtest: backup rejects duplicate room, player, action and session identifiers without creating an artifact
+ok 10 - backup rejects duplicate room, player, action and session identifiers without creating an artifact
+  ---
+  duration_ms: 3.46773
+  type: 'test'
+  ...
+# Subtest: backup rejects a corrupt SQLite database and does not create a backup artifact
+ok 11 - backup rejects a corrupt SQLite database and does not create a backup artifact
+  ---
+  duration_ms: 1.130489
+  type: 'test'
+  ...
+# Subtest: restore rejects duplicate session tokens and preserves destination absence
+ok 12 - restore rejects duplicate session tokens and preserves destination absence
+  ---
+  duration_ms: 1.309399
+  type: 'test'
+  ...
+# Subtest: restore refuses to proceed when SQLite sidecar destination already exists
+ok 13 - restore refuses to proceed when SQLite sidecar destination already exists
+  ---
+  duration_ms: 0.728591
+  type: 'test'
+  ...
+# Subtest: backup rejects actions whose actor or target is missing from the room
+ok 14 - backup rejects actions whose actor or target is missing from the room
+  ---
+  duration_ms: 1.09188
+  type: 'test'
+  ...
+# Subtest: backup rejects a session whose player is absent from its room
+ok 15 - backup rejects a session whose player is absent from its room
+  ---
+  duration_ms: 0.559706
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects empty room, player and session identifiers
+ok 16 - snapshot validator rejects empty room, player and session identifiers
+  ---
+  duration_ms: 1.111199
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects room code, host and player identity mismatches
+ok 17 - snapshot validator rejects room code, host and player identity mismatches
+  ---
+  duration_ms: 1.245723
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects malformed session tokens and active client IDs
+ok 18 - snapshot validator rejects malformed session tokens and active client IDs
+  ---
+  duration_ms: 1.061985
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects invalid phase, round and role state
+ok 19 - snapshot validator rejects invalid phase, round and role state
+  ---
+  duration_ms: 1.34976
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects inconsistent room configuration and invalid timers
+ok 20 - snapshot validator rejects inconsistent room configuration and invalid timers
+  ---
+  duration_ms: 1.397302
+  type: 'test'
+  ...
+# Subtest: snapshot validator enforces singleton role limits and room occupancy
+ok 21 - snapshot validator enforces singleton role limits and room occupancy
+  ---
+  duration_ms: 1.817997
+  type: 'test'
+  ...
+# Subtest: snapshot validation indexes room players once for large multi-room session sets
+ok 22 - snapshot validation indexes room players once for large multi-room session sets
+  ---
+  duration_ms: 17.401266
+  type: 'test'
+  ...
+# Subtest: snapshot validator scopes session player references to the referenced room
+ok 23 - snapshot validator scopes session player references to the referenced room
+  ---
+  duration_ms: 0.241625
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects sessions that reference an unknown room
+ok 24 - snapshot validator rejects sessions that reference an unknown room
+  ---
+  duration_ms: 0.139581
+  type: 'test'
+  ...
+# Subtest: walking frames depend on distance, not absolute clock
+ok 25 - walking frames depend on distance, not absolute clock
+  ---
+  duration_ms: 1.00627
+  type: 'test'
+  ...
+# Subtest: zone changes and large jumps snap immediately
+ok 26 - zone changes and large jumps snap immediately
+  ---
+  duration_ms: 0.200243
+  type: 'test'
+  ...
+# Subtest: elimination and settled players stop walking
+ok 27 - elimination and settled players stop walking
+  ---
+  duration_ms: 0.209036
+  type: 'test'
+  ...
+# Subtest: departed players and invalid coordinates are removed from cache
+ok 28 - departed players and invalid coordinates are removed from cache
+  ---
+  duration_ms: 0.134373
+  type: 'test'
+  ...
+# Subtest: Cupid selection survives a rerender and duplicate first click
+ok 29 - Cupid selection survives a rerender and duplicate first click
+  ---
+  duration_ms: 1.737135
+  type: 'test'
+  ...
+# Subtest: Cupid selection resets on match change and ignores stale completion
+ok 30 - Cupid selection resets on match change and ignores stale completion
+  ---
+  duration_ms: 0.164929
+  type: 'test'
+  ...
+# Subtest: Cupid selection clears on invalid target or loss of eligibility
+ok 31 - Cupid selection clears on invalid target or loss of eligibility
+  ---
+  duration_ms: 0.155185
+  type: 'test'
+  ...
+# Subtest: Cupid failed request permits retry without losing first target
+ok 32 - Cupid failed request permits retry without losing first target
+  ---
+  duration_ms: 1.417623
+  type: 'test'
+  ...
+# Subtest: emote allowlist, phase, alive and cooldown
+ok 33 - emote allowlist, phase, alive and cooldown
+  ---
+  duration_ms: 1.465265
+  type: 'test'
+  ...
+# Subtest: emote expires and is hidden outside daytime
+ok 34 - emote expires and is hidden outside daytime
+  ---
+  duration_ms: 0.340745
+  type: 'test'
+  ...
+# Subtest: full match, isolation, vote, winner, rematch, host transfer
+ok 35 - full match, isolation, vote, winner, rematch, host transfer
+  ---
+  duration_ms: 30428.573655
+  type: 'test'
+  ...
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 36 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 161.794426
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 37 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 112.769326
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 38 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 1.776855
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 39 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 0.506225
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 40 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.385383
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 41 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.272472
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 42 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 0.466365
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 43 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 32.489708
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 44 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.45672
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 45 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.241355
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 46 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 0.882714
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 47 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.298582
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 48 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 160.563878
+  type: 'test'
+  ...

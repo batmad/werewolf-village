@@ -1,0 +1,116 @@
+{
+  "release": "1.0.0-rc.46.41",
+  "regression": {
+    "testCases": 360,
+    "passed": 360,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "testFiles": 93,
+    "shards": [
+      {
+        "shard": 1,
+        "testCases": 55,
+        "passed": 55,
+        "failed": 0,
+        "execution": "test-shard runner"
+      },
+      {
+        "shard": 2,
+        "testCases": 78,
+        "passed": 78,
+        "failed": 0,
+        "execution": "test-shard runner"
+      },
+      {
+        "shard": 3,
+        "testCases": 42,
+        "passed": 42,
+        "failed": 0,
+        "execution": "individual test files; aggregate runner stalled in this environment"
+      },
+      {
+        "shard": 4,
+        "testCases": 80,
+        "passed": 80,
+        "failed": 0,
+        "execution": "test-shard runner"
+      },
+      {
+        "shard": 5,
+        "testCases": 43,
+        "passed": 43,
+        "failed": 0,
+        "execution": "test-shard runner"
+      },
+      {
+        "shard": 6,
+        "testCases": 62,
+        "passed": 62,
+        "failed": 0,
+        "execution": "test-shard runner"
+      }
+    ],
+    "executionNote": "Shard 3 aggregate runner stalled after initial tests; all 16 files assigned to that shard were rerun individually and passed."
+  },
+  "chatPanelFocusedTests": {
+    "passed": 5,
+    "total": 5
+  },
+  "releasePreflight": {
+    "passed": 32,
+    "total": 32
+  },
+  "productionEnvironmentPreflight": "passed",
+  "javascriptSyntax": "passed",
+  "typescriptStrictBuild": "passed",
+  "activeLoadSmoke": {
+    "passed": 2,
+    "total": 2,
+    "backends": [
+      "json",
+      "sqlite"
+    ],
+    "roomsPerBackend": 3,
+    "playersPerRoom": 10
+  },
+  "deploymentSmoke": {
+    "passed": 18,
+    "total": 18
+  },
+  "productionHttpAcceptance": {
+    "passed": 10,
+    "total": 10
+  },
+  "authenticatedGameplay": {
+    "passed": 5,
+    "total": 5,
+    "players": 15
+  },
+  "productionSqliteRuntime": {
+    "startup": "passed",
+    "readiness": "passed",
+    "sigtermExitCode": 0,
+    "persistentDatabase": "verified"
+  },
+  "systemdUnitVerification": "passed",
+  "phaseEstimates": {
+    "F01_game_development": 99,
+    "F02_stabilization": 100,
+    "F03_production": 98
+  },
+  "overallEqualWeightPlanningEstimate": 99,
+  "formalPhaseAcceptance": "0/3",
+  "releaseStatus": "private release candidate; not production v1.0.0",
+  "notVerified": [
+    "full React migration/final visual acceptance",
+    "hosted browser acceptance",
+    "Docker/Compose image build and runtime on target",
+    "hosted CI execution",
+    "public HTTPS staging",
+    "physical Android/iOS acceptance",
+    "60\u2013120 minute external soak",
+    "independent security review",
+    "formal production sign-off"
+  ]
+}

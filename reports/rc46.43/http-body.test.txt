@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 1 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 190.992985
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 2 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 120.211615
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 3 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 114.137653
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 4 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 226.782523
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 5 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 138.340354
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 6 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 130.34155
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 7 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 133.767445
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1224.855897

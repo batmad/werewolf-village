@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 1 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 0.902559
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 2 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 3.287379
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 3 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.329616
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 4 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.190654
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 5 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.190644
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 6 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 1.747825
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 7 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.205037
+  type: 'test'
+  ...
+# Subtest: production mode SQLite survives restart and passes live multiplayer gate
+ok 8 - production mode SQLite survives restart and passes live multiplayer gate
+  ---
+  duration_ms: 811.265269
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 9 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.615098
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 10 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.4757
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 11 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.315766
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 12 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.902919
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 13 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 0.440235
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 14 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.237334
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 15 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.995674
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 16 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 0.276708
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 17 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.673014
+  type: 'test'
+  ...
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 18 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 4.57987
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 19 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.228629
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 20 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 5.900554
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 21 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.142464
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 22 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.280229
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 23 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.10999
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 943.418738

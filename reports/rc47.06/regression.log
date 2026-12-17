@@ -1,0 +1,3309 @@
+TAP version 13
+# Subtest: important dynamic game notices are announced accessibly
+ok 1 - important dynamic game notices are announced accessibly
+  ---
+  duration_ms: 1.568089
+  type: 'test'
+  ...
+# Subtest: touch joystick has a meaningful accessible description
+ok 2 - touch joystick has a meaningful accessible description
+  ---
+  duration_ms: 0.363497
+  type: 'test'
+  ...
+# Subtest: keyboard focus is visible for buttons, inputs, selects and summaries
+ok 3 - keyboard focus is visible for buttons, inputs, selects and summaries
+  ---
+  duration_ms: 0.257658
+  type: 'test'
+  ...
+# Subtest: mobile controls retain touch-friendly minimum target size
+ok 4 - mobile controls retain touch-friendly minimum target size
+  ---
+  duration_ms: 0.325199
+  type: 'test'
+  ...
+# Subtest: high contrast and reduced motion preferences are respected
+ok 5 - high contrast and reduced motion preferences are respected
+  ---
+  duration_ms: 30.201944
+  type: 'test'
+  ...
+# Subtest: lobby start readiness guidance is announced to assistive technology
+ok 6 - lobby start readiness guidance is announced to assistive technology
+  ---
+  duration_ms: 0.895768
+  type: 'test'
+  ...
+# Subtest: json: active match restart preserves roles, deadline and selected action
+ok 7 - json: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 1534.655118
+  type: 'test'
+  ...
+# (node:24428) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:24542) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: active match restart preserves roles, deadline and selected action
+ok 8 - sqlite: active match restart preserves roles, deadline and selected action
+  ---
+  duration_ms: 961.499694
+  type: 'test'
+  ...
+# Subtest: cosmetic sprite animation validates skin and direction and cycles four frames
+ok 9 - cosmetic sprite animation validates skin and direction and cycles four frames
+  ---
+  duration_ms: 41.538762
+  type: 'test'
+  ...
+# Subtest: action requests carry authentication and stale-action guards
+ok 10 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 23.814413
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 11 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 32.848456
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 12 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 1.462291
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 13 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.847635
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 14 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 40.395081
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 15 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.542847
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 16 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.594374
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 17 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 6.854604
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 18 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 11.318621
+  type: 'test'
+  ...
+# Subtest: session cancellation interrupts request without waiting for deadline
+ok 19 - session cancellation interrupts request without waiting for deadline
+  ---
+  duration_ms: 1.310221
+  type: 'test'
+  ...
+# Subtest: already cancelled session never dispatches fetch
+ok 20 - already cancelled session never dispatches fetch
+  ---
+  duration_ms: 0.391249
+  type: 'test'
+  ...
+# Subtest: API client works without newer AbortSignal static helpers
+ok 21 - API client works without newer AbortSignal static helpers
+  ---
+  duration_ms: 0.377438
+  type: 'test'
+  ...
+# Subtest: cancelled session does not decode a late response body
+ok 22 - cancelled session does not decode a late response body
+  ---
+  duration_ms: 0.489506
+  type: 'test'
+  ...
+# Subtest: uncooperative transport cannot keep API pending past timeout
+ok 23 - uncooperative transport cannot keep API pending past timeout
+  ---
+  duration_ms: 37.789731
+  type: 'test'
+  ...
+# Subtest: uncooperative body decoder cannot keep API pending after session cancellation
+ok 24 - uncooperative body decoder cannot keep API pending after session cancellation
+  ---
+  duration_ms: 0.550098
+  type: 'test'
+  ...
+# Subtest: known API endpoints reject unsupported methods with an Allow header
+ok 25 - known API endpoints reject unsupported methods with an Allow header
+  ---
+  duration_ms: 761.939167
+  type: 'test'
+  ...
+# Subtest: unknown API namespace paths never fall through to static file serving
+ok 26 - unknown API namespace paths never fall through to static file serving
+  ---
+  duration_ms: 848.416738
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+ok 27 - invalid UTF-8 JSON is rejected without creating a room; valid Unicode remains supported
+  ---
+  duration_ms: 479.039625
+  type: 'test'
+  ...
+# Subtest: packaged PNG layers and atlas have correct dimensions
+ok 28 - packaged PNG layers and atlas have correct dimensions
+  ---
+  duration_ms: 33.591034
+  type: 'test'
+  ...
+# Subtest: renderer selects loaded PNG layers and validates atlas size
+not ok 29 - renderer selects loaded PNG layers and validates atlas size
+  ---
+  duration_ms: 265.140317
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/assets.test.js:6:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + undefined
+    - '/assets/characters.png'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '/assets/characters.png'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/assets.test.js:6:888)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: day and night environment layers are distinct, complete PNG assets
+ok 30 - day and night environment layers are distinct, complete PNG assets
+  ---
+  duration_ms: 17.531059
+  type: 'test'
+  ...
+# Subtest: audio is opt-in, phase cues play once, mute suppresses cues
+ok 31 - audio is opt-in, phase cues play once, mute suppresses cues
+  ---
+  duration_ms: 6.839601
+  type: 'test'
+  ...
+# Subtest: snapshot cues suppress initial sync and duplicate events
+ok 32 - snapshot cues suppress initial sync and duplicate events
+  ---
+  duration_ms: 0.49191
+  type: 'test'
+  ...
+# Subtest: volume is clamped and invalid values ignored
+ok 33 - volume is clamped and invalid values ignored
+  ---
+  duration_ms: 1.153826
+  type: 'test'
+  ...
+# (node:23876) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: backup/restore preserves json -> json state
+ok 34 - backup/restore preserves json -> json state
+  ---
+  duration_ms: 20.024089
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves json -> sqlite state
+ok 35 - backup/restore preserves json -> sqlite state
+  ---
+  duration_ms: 26.4114
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> json state
+ok 36 - backup/restore preserves sqlite -> json state
+  ---
+  duration_ms: 57.020636
+  type: 'test'
+  ...
+# Subtest: backup/restore preserves sqlite -> sqlite state
+ok 37 - backup/restore preserves sqlite -> sqlite state
+  ---
+  duration_ms: 88.140322
+  type: 'test'
+  ...
+# Subtest: backup refuses to overwrite an existing destination
+ok 38 - backup refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.06327
+  type: 'test'
+  ...
+# Subtest: restore rejects malformed backup and does not create destination
+ok 39 - restore rejects malformed backup and does not create destination
+  ---
+  duration_ms: 9.3773
+  type: 'test'
+  ...
+# Subtest: restore refuses to overwrite an existing destination
+ok 40 - restore refuses to overwrite an existing destination
+  ---
+  duration_ms: 1.400237
+  type: 'test'
+  ...
+# Subtest: backup rejects duplicate room, player, action and session identifiers without creating an artifact
+ok 41 - backup rejects duplicate room, player, action and session identifiers without creating an artifact
+  ---
+  duration_ms: 27.890476
+  type: 'test'
+  ...
+# Subtest: backup rejects a corrupt SQLite database and does not create a backup artifact
+ok 42 - backup rejects a corrupt SQLite database and does not create a backup artifact
+  ---
+  duration_ms: 1.12271
+  type: 'test'
+  ...
+# Subtest: restore rejects duplicate session tokens and preserves destination absence
+ok 43 - restore rejects duplicate session tokens and preserves destination absence
+  ---
+  duration_ms: 9.643941
+  type: 'test'
+  ...
+# Subtest: restore refuses to proceed when SQLite sidecar destination already exists
+ok 44 - restore refuses to proceed when SQLite sidecar destination already exists
+  ---
+  duration_ms: 0.939353
+  type: 'test'
+  ...
+# Subtest: backup rejects actions whose actor or target is missing from the room
+ok 45 - backup rejects actions whose actor or target is missing from the room
+  ---
+  duration_ms: 0.983951
+  type: 'test'
+  ...
+# Subtest: backup rejects a session whose player is absent from its room
+ok 46 - backup rejects a session whose player is absent from its room
+  ---
+  duration_ms: 29.659207
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects empty room, player and session identifiers
+ok 47 - snapshot validator rejects empty room, player and session identifiers
+  ---
+  duration_ms: 16.606507
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects room code, host and player identity mismatches
+ok 48 - snapshot validator rejects room code, host and player identity mismatches
+  ---
+  duration_ms: 1.592696
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects malformed session tokens and active client IDs
+ok 49 - snapshot validator rejects malformed session tokens and active client IDs
+  ---
+  duration_ms: 9.738834
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects invalid phase, round and role state
+ok 50 - snapshot validator rejects invalid phase, round and role state
+  ---
+  duration_ms: 1.930384
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects inconsistent room configuration and invalid timers
+ok 51 - snapshot validator rejects inconsistent room configuration and invalid timers
+  ---
+  duration_ms: 12.585077
+  type: 'test'
+  ...
+# Subtest: snapshot validator enforces singleton role limits and room occupancy
+ok 52 - snapshot validator enforces singleton role limits and room occupancy
+  ---
+  duration_ms: 2.452761
+  type: 'test'
+  ...
+# Subtest: snapshot validation indexes room players once for large multi-room session sets
+ok 53 - snapshot validation indexes room players once for large multi-room session sets
+  ---
+  duration_ms: 155.480466
+  type: 'test'
+  ...
+# Subtest: snapshot validator scopes session player references to the referenced room
+ok 54 - snapshot validator scopes session player references to the referenced room
+  ---
+  duration_ms: 0.421003
+  type: 'test'
+  ...
+# Subtest: snapshot validator rejects sessions that reference an unknown room
+ok 55 - snapshot validator rejects sessions that reference an unknown room
+  ---
+  duration_ms: 0.248834
+  type: 'test'
+  ...
+# Subtest: configuration resets ready and sessions have independent request quotas
+ok 56 - configuration resets ready and sessions have independent request quotas
+  ---
+  duration_ms: 3337.853333
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 57 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 9.957462
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 58 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.211954
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 59 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.220301
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 60 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 40.023612
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 61 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 1.042429
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 62 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.743699
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 63 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 1.125033
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 64 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 3.20325
+  type: 'test'
+  ...
+# Subtest: chat signatures distinguish IDs containing commas
+ok 65 - chat signatures distinguish IDs containing commas
+  ---
+  duration_ms: 0.611139
+  type: 'test'
+  ...
+# Subtest: late React adapter receives current rows only; reset and destroy release private messages
+ok 66 - late React adapter receives current rows only; reset and destroy release private messages
+  ---
+  duration_ms: 2.348804
+  type: 'test'
+  ...
+# Subtest: CI regression matrix covers supported Node LTS lines
+ok 67 - CI regression matrix covers supported Node LTS lines
+  ---
+  duration_ms: 4.888045
+  type: 'test'
+  ...
+# Subtest: container pipeline validates Compose before building and running it
+ok 68 - container pipeline validates Compose before building and running it
+  ---
+  duration_ms: 0.428735
+  type: 'test'
+  ...
+# Subtest: container pipeline captures diagnostics and cleans ephemeral resources
+ok 69 - container pipeline captures diagnostics and cleans ephemeral resources
+  ---
+  duration_ms: 0.367944
+  type: 'test'
+  ...
+# Subtest: production runtime cannot silently omit trusted proxy configuration
+ok 70 - production runtime cannot silently omit trusted proxy configuration
+  ---
+  duration_ms: 0.347683
+  type: 'test'
+  ...
+# Subtest: container pipeline runs the production HTTP acceptance gate after smoke
+ok 71 - container pipeline runs the production HTTP acceptance gate after smoke
+  ---
+  duration_ms: 0.772232
+  type: 'test'
+  ...
+# Subtest: container pipeline runs authenticated multiplayer gameplay acceptance
+ok 72 - container pipeline runs authenticated multiplayer gameplay acceptance
+  ---
+  duration_ms: 0.381724
+  type: 'test'
+  ...
+# Subtest: CI verifies compiled TypeScript and runs browser acceptance
+ok 73 - CI verifies compiled TypeScript and runs browser acceptance
+  ---
+  duration_ms: 0.791881
+  type: 'test'
+  ...
+# Subtest: regression shards are deterministic and run the same suite on both Node versions
+ok 74 - regression shards are deterministic and run the same suite on both Node versions
+  ---
+  duration_ms: 0.292621
+  type: 'test'
+  ...
+# Subtest: browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+ok 75 - browser acceptance covers both five-player lifecycle and fifteen-player all-role lobby
+  ---
+  duration_ms: 0.934386
+  type: 'test'
+  ...
+# Subtest: default npm test command executes all isolated regression shards and records aggregate evidence
+ok 76 - default npm test command executes all isolated regression shards and records aggregate evidence
+  ---
+  duration_ms: 14.148789
+  type: 'test'
+  ...
+# Subtest: both hosted browser gates retain separate logs and fail on runner errors
+ok 77 - both hosted browser gates retain separate logs and fail on runner errors
+  ---
+  duration_ms: 0.617038
+  type: 'test'
+  ...
+# Subtest: release acceptance requires strict compilation and committed browser module parity before regression
+ok 78 - release acceptance requires strict compilation and committed browser module parity before regression
+  ---
+  duration_ms: 0.407323
+  type: 'test'
+  ...
+# Subtest: release workflow preserves aggregate regression evidence even on failure
+ok 79 - release workflow preserves aggregate regression evidence even on failure
+  ---
+  duration_ms: 0.344408
+  type: 'test'
+  ...
+# Subtest: release browser workflow requires responsive layout evidence
+ok 80 - release browser workflow requires responsive layout evidence
+  ---
+  duration_ms: 0.248354
+  type: 'test'
+  ...
+# Subtest: browser acceptance writes structured outcome and server diagnostics even after navigation failure
+ok 81 - browser acceptance writes structured outcome and server diagnostics even after navigation failure
+  ---
+  duration_ms: 8.792821
+  type: 'test'
+  ...
+# Subtest: consolidated release runs reusable acceptance and endurance before optional staging
+ok 82 - consolidated release runs reusable acceptance and endurance before optional staging
+  ---
+  duration_ms: 0.527554
+  type: 'test'
+  ...
+# Subtest: Docker compiles typed browser modules with the locked frontend toolchain
+ok 83 - Docker compiles typed browser modules with the locked frontend toolchain
+  ---
+  duration_ms: 0.103145
+  type: 'test'
+  ...
+# Subtest: ordinary button focus does not trap movement; editable fields do
+ok 84 - ordinary button focus does not trap movement; editable fields do
+  ---
+  duration_ms: 0.746934
+  type: 'test'
+  ...
+# Subtest: movement disallowed while disconnected, hidden, dead or outside day
+ok 85 - movement disallowed while disconnected, hidden, dead or outside day
+  ---
+  duration_ms: 0.172039
+  type: 'test'
+  ...
+# Subtest: diagonal and combined inputs are normalized; aliases never double speed
+ok 86 - diagonal and combined inputs are normalized; aliases never double speed
+  ---
+  duration_ms: 20.956543
+  type: 'test'
+  ...
+# Subtest: opposing inputs cancel, deadzone suppresses drift, analog strength retained
+ok 87 - opposing inputs cancel, deadzone suppresses drift, analog strength retained
+  ---
+  duration_ms: 4.718599
+  type: 'test'
+  ...
+# Subtest: game shortcuts preserve browser commands and IME composition
+ok 88 - game shortcuts preserve browser commands and IME composition
+  ---
+  duration_ms: 0.547614
+  type: 'test'
+  ...
+# Subtest: walking frames depend on distance, not absolute clock
+ok 89 - walking frames depend on distance, not absolute clock
+  ---
+  duration_ms: 5.984324
+  type: 'test'
+  ...
+# Subtest: zone changes and large jumps snap immediately
+ok 90 - zone changes and large jumps snap immediately
+  ---
+  duration_ms: 0.246481
+  type: 'test'
+  ...
+# Subtest: elimination and settled players stop walking
+ok 91 - elimination and settled players stop walking
+  ---
+  duration_ms: 0.242935
+  type: 'test'
+  ...
+# Subtest: departed players and invalid coordinates are removed from cache
+ok 92 - departed players and invalid coordinates are removed from cache
+  ---
+  duration_ms: 0.145228
+  type: 'test'
+  ...
+# Subtest: a newer tab takes over a session and stale tab actions remain rejected after restart
+ok 93 - a newer tab takes over a session and stale tab actions remain rejected after restart
+  ---
+  duration_ms: 4751.388686
+  type: 'test'
+  ...
+# Subtest: json: concurrent final-seat joins cannot overfill a room
+ok 94 - json: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 864.993259
+  type: 'test'
+  ...
+# Subtest: json: concurrent host start requests start a match exactly once
+ok 95 - json: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 691.38631
+  type: 'test'
+  ...
+# (node:24498) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent final-seat joins cannot overfill a room
+ok 96 - sqlite: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 443.785038
+  type: 'test'
+  ...
+# (node:24582) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent host start requests start a match exactly once
+ok 97 - sqlite: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 275.947278
+  type: 'test'
+  ...
+# Subtest: room configuration rejects malformed objects and invalid role counts
+ok 98 - room configuration rejects malformed objects and invalid role counts
+  ---
+  duration_ms: 647.131546
+  type: 'test'
+  ...
+# Subtest: room configuration enforces player and timer boundaries
+ok 99 - room configuration enforces player and timer boundaries
+  ---
+  duration_ms: 316.214731
+  type: 'test'
+  ...
+# Subtest: room configuration rejects coerced role and timer values
+ok 100 - room configuration rejects coerced role and timer values
+  ---
+  duration_ms: 391.580803
+  type: 'test'
+  ...
+# PASS authenticated lobby survives container replacement
+# Subtest: recovery gate accepts retained authenticated session
+ok 101 - recovery gate accepts retained authenticated session
+  ---
+  duration_ms: 11.206111
+  type: 'test'
+  ...
+# Subtest: recovery gate rejects lost authenticated session
+ok 102 - recovery gate rejects lost authenticated session
+  ---
+  duration_ms: 23.692409
+  type: 'test'
+  ...
+# Subtest: both hosted Docker jobs require replacement recovery with explicit opt-in
+ok 103 - both hosted Docker jobs require replacement recovery with explicit opt-in
+  ---
+  duration_ms: 0.749317
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — json
+ok 104 - active match and authenticated sessions survive abrupt process kill — json
+  ---
+  duration_ms: 1064.949933
+  type: 'test'
+  ...
+# Subtest: active match and authenticated sessions survive abrupt process kill — sqlite
+ok 105 - active match and authenticated sessions survive abrupt process kill — sqlite
+  ---
+  duration_ms: 1075.617425
+  type: 'test'
+  ...
+# Subtest: Cupid selection survives a rerender and duplicate first click
+ok 106 - Cupid selection survives a rerender and duplicate first click
+  ---
+  duration_ms: 6.012266
+  type: 'test'
+  ...
+# Subtest: Cupid selection resets on match change and ignores stale completion
+ok 107 - Cupid selection resets on match change and ignores stale completion
+  ---
+  duration_ms: 0.174452
+  type: 'test'
+  ...
+# Subtest: Cupid selection clears on invalid target or loss of eligibility
+ok 108 - Cupid selection clears on invalid target or loss of eligibility
+  ---
+  duration_ms: 0.09994
+  type: 'test'
+  ...
+# Subtest: Cupid failed request permits retry without losing first target
+ok 109 - Cupid failed request permits retry without losing first target
+  ---
+  duration_ms: 9.280644
+  type: 'test'
+  ...
+# Subtest: Cupid victory requires reciprocal living-player bonds
+ok 110 - Cupid victory requires reciprocal living-player bonds
+  ---
+  duration_ms: 1.311734
+  type: 'test'
+  ...
+# Subtest: reciprocal Cupid pair wins when exactly the two bonded players remain
+ok 111 - reciprocal Cupid pair wins when exactly the two bonded players remain
+  ---
+  duration_ms: 0.333983
+  type: 'test'
+  ...
+# Subtest: Cupid pair does not win while a third player remains alive
+ok 112 - Cupid pair does not win while a third player remains alive
+  ---
+  duration_ms: 0.175604
+  type: 'test'
+  ...
+# Subtest: one surviving Cupid partner does not trigger couple victory
+ok 113 - one surviving Cupid partner does not trigger couple victory
+  ---
+  duration_ms: 0.229605
+  type: 'test'
+  ...
+# Subtest: Docker stores SQLite state under the persistent application data path
+ok 114 - Docker stores SQLite state under the persistent application data path
+  ---
+  duration_ms: 17.427954
+  type: 'test'
+  ...
+# Subtest: Compose mounts a named persistent volume at the SQLite data path
+ok 115 - Compose mounts a named persistent volume at the SQLite data path
+  ---
+  duration_ms: 11.479793
+  type: 'test'
+  ...
+# Subtest: Compose does not publish the application port on all host interfaces
+ok 116 - Compose does not publish the application port on all host interfaces
+  ---
+  duration_ms: 5.627287
+  type: 'test'
+  ...
+# Subtest: SQLite startup refuses unmigrated legacy data
+ok 117 - SQLite startup refuses unmigrated legacy data
+  ---
+  duration_ms: 356.762849
+  type: 'test'
+  ...
+# Subtest: deployment templates select SQLite and include migration utility
+ok 118 - deployment templates select SQLite and include migration utility
+  ---
+  duration_ms: 0.539993
+  type: 'test'
+  ...
+# (node:24112) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite startup refuses an existing empty database beside legacy data
+ok 119 - SQLite startup refuses an existing empty database beside legacy data
+  ---
+  duration_ms: 311.088534
+  type: 'test'
+  ...
+# Subtest: phase transition is emitted once for the same match
+ok 120 - phase transition is emitted once for the same match
+  ---
+  duration_ms: 1.987931
+  type: 'test'
+  ...
+# Subtest: newly eliminated players are identified without exposing role data
+ok 121 - newly eliminated players are identified without exposing role data
+  ---
+  duration_ms: 0.356256
+  type: 'test'
+  ...
+# Subtest: match changes suppress stale elimination and phase effects
+ok 122 - match changes suppress stale elimination and phase effects
+  ---
+  duration_ms: 45.716328
+  type: 'test'
+  ...
+# Subtest: winner feedback only fires on first end-phase snapshot
+ok 123 - winner feedback only fires on first end-phase snapshot
+  ---
+  duration_ms: 0.178288
+  type: 'test'
+  ...
+# Subtest: unknown phases fall back safely
+ok 124 - unknown phases fall back safely
+  ---
+  duration_ms: 0.250517
+  type: 'test'
+  ...
+# Subtest: emote allowlist, phase, alive and cooldown
+ok 125 - emote allowlist, phase, alive and cooldown
+  ---
+  duration_ms: 1.982363
+  type: 'test'
+  ...
+# Subtest: emote expires and is hidden outside daytime
+ok 126 - emote expires and is hidden outside daytime
+  ---
+  duration_ms: 0.311309
+  type: 'test'
+  ...
+# Subtest: complete endurance evidence is accepted
+ok 127 - complete endurance evidence is accepted
+  ---
+  duration_ms: 28.668116
+  type: 'test'
+  ...
+# Subtest: short or incomplete run is rejected
+ok 128 - short or incomplete run is rejected
+  ---
+  duration_ms: 1.585616
+  type: 'test'
+  ...
+# Subtest: manual hosted workflow runs and verifies endurance and retains evidence
+ok 129 - manual hosted workflow runs and verifies endurance and retains evidence
+  ---
+  duration_ms: 1.244753
+  type: 'test'
+  ...
+# Subtest: elapsed duration alone cannot substitute for 60 minutes of memory observations
+ok 130 - elapsed duration alone cannot substitute for 60 minutes of memory observations
+  ---
+  duration_ms: 9.099742
+  type: 'test'
+  ...
+# Subtest: null memory sample is rejected
+ok 131 - null memory sample is rejected
+  ---
+  duration_ms: 1.898436
+  type: 'test'
+  ...
+# Subtest: endurance rejects another release version
+ok 132 - endurance rejects another release version
+  ---
+  duration_ms: 0.319491
+  type: 'test'
+  ...
+# Subtest: endurance requires unique match IDs and per-player packet evidence
+ok 133 - endurance requires unique match IDs and per-player packet evidence
+  ---
+  duration_ms: 4.135473
+  type: 'test'
+  ...
+# Subtest: endurance rejects excessive retained heap or peak RSS
+ok 134 - endurance rejects excessive retained heap or peak RSS
+  ---
+  duration_ms: 21.730536
+  type: 'test'
+  ...
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 135 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 1.228509
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 136 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.336937
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 137 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 0.472431
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 138 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.493333
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 139 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.178489
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 140 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 0.245579
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 141 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.30571
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 142 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 16.955632
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 143 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 0.506402
+  type: 'test'
+  ...
+# (node:24231) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite backup round trip preserves entire snapshot and refuses overwrite
+ok 144 - SQLite backup round trip preserves entire snapshot and refuses overwrite
+  ---
+  duration_ms: 64.670858
+  type: 'test'
+  ...
+# Subtest: backup rejects missing database and empty snapshot without creating output
+ok 145 - backup rejects missing database and empty snapshot without creating output
+  ---
+  duration_ms: 46.430788
+  type: 'test'
+  ...
+# Subtest: keyboard users receive a visible focus indicator on interactive controls
+ok 146 - keyboard users receive a visible focus indicator on interactive controls
+  ---
+  duration_ms: 6.51239
+  type: 'test'
+  ...
+# Subtest: reduced-motion preference limits animation and transition durations
+ok 147 - reduced-motion preference limits animation and transition durations
+  ---
+  duration_ms: 0.466492
+  type: 'test'
+  ...
+# Subtest: game canvas retains an accessible name for assistive technology
+ok 148 - game canvas retains an accessible name for assistive technology
+  ---
+  duration_ms: 0.42542
+  type: 'test'
+  ...
+# Subtest: live game phase and connection status remain announced accessibly
+ok 149 - live game phase and connection status remain announced accessibly
+  ---
+  duration_ms: 0.23896
+  type: 'test'
+  ...
+# Subtest: chat composer stays outside the shrinking scrollable message area
+ok 150 - chat composer stays outside the shrinking scrollable message area
+  ---
+  duration_ms: 4.674864
+  type: 'test'
+  ...
+# Subtest: mobile lobby and exit controls retain touch targets
+ok 151 - mobile lobby and exit controls retain touch targets
+  ---
+  duration_ms: 0.380463
+  type: 'test'
+  ...
+# Subtest: canvas render loop reads current reduced-motion preference
+ok 152 - canvas render loop reads current reduced-motion preference
+  ---
+  duration_ms: 0.39908
+  type: 'test'
+  ...
+# Subtest: action panel exposes its accessible name and initial collapsed state
+ok 153 - action panel exposes its accessible name and initial collapsed state
+  ---
+  duration_ms: 0.223656
+  type: 'test'
+  ...
+# Subtest: action panel state changes synchronize aria and manual opening and closure manage focus
+not ok 154 - action panel state changes synchronize aria and manual opening and closure manage focus
+  ---
+  duration_ms: 4.295964
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/frontend-accessibility.test.js:58:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /trigger.setAttribute\('aria-expanded',String\(!hidden\)\)/. Input:
+    
+    "import {gameSession,applySessionScreen,applySessionPanels} from './game-session.js';\n" +
+      "import {renderHudText,resetHudText} from './hud-view.js';\n" +
+      "import {renderRoster,resetRoster} from './roster-view.js';\n" +
+      "import {createSseAttempt} from './sse-connection.js';\n" +
+      "import {SessionScope} from './session-scope.js';\n" +
+      'const sessionScope=new SessionScope();\n' +
+      "import {requestApi,isCurrentActionContext} from './api-client.js';\n" +
+      "import {CupidSelection} from './cupid-selection.js';\n" +
+      'const cupidSelection=new CupidSelection();\n' +
+      "import {reconnectDelay,retryAfterDelay,shouldResetReconnectAttempt} from './reconnect.js';\n" +
+      "import {consumeSse} from './sse-reader.js';\n" +
+      "import {ROLE_PRESETS,presetCounts} from './presets.js';\n" +
+      "import {validateLobbyConfig} from './lobby-validation.js';\n" +
+      "import {mountLobbyView as mountLobbyForm} from './lobby-react-view.js';\n" +
+      "import {renderActions,resetActions} from './action-view.js';\n" +
+      "import {mountChatPanel} from './chat-panel.js';\n" +
+      "import {targetsForAction,actionTargetMode} from './targeting.js';\n" +
+      "import {animatePlayers} from './motion.js';\n" +
+      "import {isEditing as editing,canMove as movementAllowed,movementVector,gameShortcut} from './input.js';\n" +
+      "import {zoneOf} from './interior.js';\n" +
+      "import {actionPanelState,actionGuidance,interactionLabel,lobbyStartGuidance} from './hud.js';\n" +
+      "import {nearestLandmark} from './landmarks.js';\n" +
+      "import {renderQuality,resolution,frameDue} from './quality.js';\n" +
+      "import {toggleAudio,matchCue,sound,getVolume,setVolume} from './audio.js';\n" +
+      "import {draw} from './art.js';\n" +
+      "import {visualTransition} from './effects.js';\n" +
+      "import {mountPreferences} from './preferences-view.js';\n" +
+      "import {showPhaseEffect,clearPhaseEffect} from './phase-effects.js';\n" +
+      '// Resolve the optional React shell before binding native controller listeners.\n' +
+      "let reactPreferences,reactControls,reactComposer,reactEntry,reactLobbyButtons,reactSession;try { const bundle=await import('./react-roster.bundle.js'); bundle.mountShell(document); reactSession=bundle.mountReactSession(document); reactPreferences=bundle.mountReactPreferences;reactControls=bundle.updateReactControls;reactComposer=bundle.reactComposer;reactEntry=bundle.updateReactEntry;reactLobbyButtons=bundle.updateReactLobbyButtons; } catch(error) { if(document.querySelector('meta[name=werewolf-react-required]')||document.querySelector('[data-renderer=react]')){const entry=document.getElementById('entry');entry.replaceChildren();const notice=document.createElement('p');notice.setAttribute('role','alert');notice.textContent='Antarmuka gagal dimuat. Muat ulang halaman atau hubungi administrator.';entry.append(notice);throw error;} console.warn('React shell unavailable; using existing markup',error); }\n" +
+      "function updateControls(patch){if(reactControls)return reactControls(patch);if('inspectLabel' in patch){$('inspect').hidden=!patch.inspectLabel;$('inspect').textContent=patch.inspectLabel||'Interaksi';}if('emoteVisible' in patch)$('emoteControl').hidden=!patch.emoteVisible;if('skillVisible' in patch)$('skill').hidden=!patch.skillVisible;if('skillLabel' in patch)$('skill').textContent=patch.skillLabel;if('skillExpanded' in patch)$('skill').setAttribute('aria-expanded',String(patch.skillExpanded));}\n" +
+      'const $=id=>document.getElementById(id), names={villager:\'Warga\',wolf:\'Werewolf\',seer:\'Peramal\',doctor:\'Dokter\',witch:\'Penyihir\',hunter:\'Pemburu\',bodyguard:\'Pengawal\',cupid:\'Cupid\',jester:\'Jester\'}, phases={lobby:\'Lobby\',night:\'Malam\',day:\'Siang\',vote:\'Voting\',end:\'Game selesai\'};let actionContext=\'\',state,token=sessionStorage.getItem(\'wolfToken\'),clientId=crypto.randomUUID().replaceAll(\'-\',\'\'),stream,signature=\'\',coords=new Map(),keys=new Set(),stick=[0,0],activePointer=null,online=false,moving=false,toastTimer;const fields=[\'villager\',\'wolf\',\'seer\',\'doctor\',\'witch\',\'hunter\',\'bodyguard\',\'cupid\',\'jester\',\'night\',\'day\',\'vote\'];let lobbyForm=null;function toast(t){renderHudText($(\'toast\'),t);updateSessionView({toastHidden:false});clearTimeout(toastTimer);toastTimer=setTimeout(()=>updateSessionView({toastHidden:true}),3500)}async function api(action,data={}){if(!isCurrentActionContext(action,data,state)){toast("Aksi sudah kedaluwarsa. Pilih ulang.");return null;}return sessionScope.run(sessionSignal=>requestApi({action,data,token:token||\'\',clientId,state,sessionSignal}),e=>toast(e instanceof Error?e.message:\'Koneksi ke server gagal.\'));}const chatPanel=mountChatPanel({chat:$(\'chat\'),toggle:$(\'chatToggle\'),form:$(\'chatForm\'),input:$(\'message\'),messages:$(\'messages\'),composer:reactComposer,send:text=>api(\'chat\',{text})});function configForm(){return lobbyForm?.readConfig()??Object.fromEntries(fields.map(k=>[k,Number.NaN]))}function setupFields(config){lobbyForm?.destroy();lobbyForm=mountLobbyForm({document,root:$(\'fields\'),config,roleKeys:fields.slice(0,9),timerKeys:fields.slice(9),roleLabels:names,timerLabels:{night:\'Malam\',day:\'Siang\',vote:\'Voting\'},presets:ROLE_PRESETS,getPresetCounts:presetCounts,validate:validateLobbyConfig,onPresetApplied:()=>toast(\'Preset diterapkan. Tekan Simpan pengaturan untuk mengonfirmasi.\')});}function button(text,fn){return {label:text,run:fn}}function render(s){const visual=visualTransition(state,s);if(state&&(state.phase!==s.phase||state.matchId!==s.matchId||state.alive!==s.alive))resetMovement();if(state&&(state.matchId!==s.matchId||zoneOf(state.players.find(p=>p.id===state.me))!==zoneOf(s.players.find(p=>p.id===s.me))))coords.clear();const cue=matchCue(state,s);if(cue&&!document.hidden)sound(cue);state=s;updateSessionView({snapshot:s});$(\'game\').dataset.phase=visual.phase;showPhaseEffect($(\'game\'),visual);if(visual.phaseChanged||visual.winnerChanged){const center=$(\'game\').querySelector(\'header .center\');center.classList.remove(\'phase-transition\');void center.offsetWidth;center.classList.add(\'phase-transition\');}updateInspect();updateControls({emoteVisible:s.phase===\'day\'&&s.alive});showSessionScreen("game");renderHudText($(\'room\'),s.code);renderHudText($(\'role\'),names[s.role]||\'Belum dibagi\');renderHudText($(\'roleHint\'),({villager:\'Cari serigala melalui diskusi dan voting\',wolf:\'Pilih korban bersama kawanan\',seer:\'Periksa kubu satu pemain\',doctor:\'Lindungi satu pemain\',witch:\'Satu ramuan pelindung dan satu racun\',hunter:\'Tetapkan target tembakan terakhir\',bodyguard:\'Lindungi dengan mengorbankan diri\',cupid:\'Satukan dua pemain pada malam pertama\',jester:\'Menang jika dipilih keluar\'})[s.role]||\'Tunggu permainan dimulai\');renderHudText($(\'phase\'),phases[s.phase]+(s.round?\' \'+s.round:\'\'));renderHudText($(\'population\'),`${s.players.filter(p=>p.alive).length}/${s.config.n} hidup`);updateLobbyButtons({ready:s.ready,host:s.host===s.me,canStart:s.players.length===s.config.n&&s.players.every(p=>p.ready)});renderHudText($(\'startHint\'),lobbyStartGuidance(s));let sig=JSON.stringify([s.matchId,s.phase,s.round,s.host,s.me,s.role,s.used,s.selected,s.potions,s.alive,s.players.map(p=>[p.id,p.ready,p.online,p.alive]),s.config,s.winner]);if(sig!==signature){let prior=signature;signature=sig;renderRoster($(\'roster\'),s.players,s.host);if(s.phase===\'lobby\'&&(!$(\'fields\').children.length||!prior||$(\'fields\').dataset.config!==JSON.stringify(s.config))){setupFields(s.config);$(\'fields\').dataset.config=JSON.stringify(s.config)}let eligible=actionTargetMode(s)!==null;const panel=actionPanelState(s,eligible,actionContext,$(\'actionPanel\').hidden);actionContext=panel.context;cupidSelection.sync(actionContext,eligible&&s.role===\'cupid\'&&s.phase===\'night\',s.players.filter(p=>p.alive).map(p=>p.id));updateControls({skillVisible:panel.available,skillLabel:s.phase===\'end\'?\'Hasil\':s.phase===\'vote\'?\'Voting\':\'Skill\'});setActionPanelHidden(panel.hidden); renderHudText($(\'actionTitle\'),s.phase===\'end\'?`${s.winner} menang!`:s.phase===\'vote\'?\'Voting warga\':`Kemampuan ${names[s.role]}`);renderHudText($(\'actionDesc\'),actionGuidance(s));const actionRows=[];if(s.phase===\'end\'){for(let p of s.players){actionRows.push({label:`${p.name} · ${names[p.role]}`})}if(s.host===s.me)actionRows.push(button(\'Main lagi\',()=>api(\'rematch\')))}else if(eligible&&s.phase!==\'vote\'&&s.role===\'witch\'){for(let p of targetsForAction(s,\'witch-heal\')){if(s.potions?.heal)actionRows.push(button(\'Lindungi \'+p.name,()=>api(\'potion\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:\'heal\',target:p.id}).then(v=>v&&toast(\'Perlindungan dipilih\'))));if(s.potions?.poison)actionRows.push(button(\'Racun \'+p.name,()=>api(\'potion\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:\'poison\',target:p.id}).then(v=>v&&toast(\'Racun dipilih\'))));}}else if(eligible&&s.phase===\'night\'&&s.role===\'cupid\'){const context=actionContext;for(let p of targetsForAction(s,\'cupid\'))actionRows.push(button((cupidSelection.first===p.id?\'✓ \':\'\')+p.name,async()=>{if(context!==actionContext||cupidSelection.pending)return;const pair=cupidSelection.choose(p.id);if(!pair){toast(\'Pilih pasangan kedua\');signature=\'\';render(state);return;}const result=await api(\'pair\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,targets:pair.targets});cupidSelection.complete(pair.generation,Boolean(result));if(result&&context===actionContext)toast(\'Pasangan dipilih\');if(state&&context===actionContext){signature=\'\';render(state);}}));}else if(eligible&&s.phase!==\'vote\'&&s.role===\'hunter\'){for(let p of targetsForAction(s,\'hunter\'))actionRows.push(button(p.name,()=>api(\'hunt\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id}).then(v=>v&&toast(\'Target Hunter dipilih\'))));}else if(eligible){for(let p of targetsForAction(s,s.phase===\'vote\'?\'vote\':s.role))actionRows.push(button((s.selected===p.id?\'✓ \':\'\')+p.name,()=>api(\'act\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id})));}renderActions($(\'targets\'),actionRows);}renderHudText($(\'notice\'),s.alive?s.privateInfo:\'Mode ghost — Anda tidak dapat memilih atau bergerak.\');chatPanel.render(s.messages);}\n' +
+      'function updateSessionView(patch){if(reactSession)return reactSession(patch);gameSession.update(patch);const view=gameSes'... 10411 more characters
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    import {gameSession,applySessionScreen,applySessionPanels} from './game-session.js';
+    import {renderHudText,resetHudText} from './hud-view.js';
+    import {renderRoster,resetRoster} from './roster-view.js';
+    import {createSseAttempt} from './sse-connection.js';
+    import {SessionScope} from './session-scope.js';
+    const sessionScope=new SessionScope();
+    import {requestApi,isCurrentActionContext} from './api-client.js';
+    import {CupidSelection} from './cupid-selection.js';
+    const cupidSelection=new CupidSelection();
+    import {reconnectDelay,retryAfterDelay,shouldResetReconnectAttempt} from './reconnect.js';
+    import {consumeSse} from './sse-reader.js';
+    import {ROLE_PRESETS,presetCounts} from './presets.js';
+    import {validateLobbyConfig} from './lobby-validation.js';
+    import {mountLobbyView as mountLobbyForm} from './lobby-react-view.js';
+    import {renderActions,resetActions} from './action-view.js';
+    import {mountChatPanel} from './chat-panel.js';
+    import {targetsForAction,actionTargetMode} from './targeting.js';
+    import {animatePlayers} from './motion.js';
+    import {isEditing as editing,canMove as movementAllowed,movementVector,gameShortcut} from './input.js';
+    import {zoneOf} from './interior.js';
+    import {actionPanelState,actionGuidance,interactionLabel,lobbyStartGuidance} from './hud.js';
+    import {nearestLandmark} from './landmarks.js';
+    import {renderQuality,resolution,frameDue} from './quality.js';
+    import {toggleAudio,matchCue,sound,getVolume,setVolume} from './audio.js';
+    import {draw} from './art.js';
+    import {visualTransition} from './effects.js';
+    import {mountPreferences} from './preferences-view.js';
+    import {showPhaseEffect,clearPhaseEffect} from './phase-effects.js';
+    // Resolve the optional React shell before binding native controller listeners.
+    let reactPreferences,reactControls,reactComposer,reactEntry,reactLobbyButtons,reactSession;try { const bundle=await import('./react-roster.bundle.js'); bundle.mountShell(document); reactSession=bundle.mountReactSession(document); reactPreferences=bundle.mountReactPreferences;reactControls=bundle.updateReactControls;reactComposer=bundle.reactComposer;reactEntry=bundle.updateReactEntry;reactLobbyButtons=bundle.updateReactLobbyButtons; } catch(error) { if(document.querySelector('meta[name=werewolf-react-required]')||document.querySelector('[data-renderer=react]')){const entry=document.getElementById('entry');entry.replaceChildren();const notice=document.createElement('p');notice.setAttribute('role','alert');notice.textContent='Antarmuka gagal dimuat. Muat ulang halaman atau hubungi administrator.';entry.append(notice);throw error;} console.warn('React shell unavailable; using existing markup',error); }
+    function updateControls(patch){if(reactControls)return reactControls(patch);if('inspectLabel' in patch){$('inspect').hidden=!patch.inspectLabel;$('inspect').textContent=patch.inspectLabel||'Interaksi';}if('emoteVisible' in patch)$('emoteControl').hidden=!patch.emoteVisible;if('skillVisible' in patch)$('skill').hidden=!patch.skillVisible;if('skillLabel' in patch)$('skill').textContent=patch.skillLabel;if('skillExpanded' in patch)$('skill').setAttribute('aria-expanded',String(patch.skillExpanded));}
+    const $=id=>document.getElementById(id), names={villager:'Warga',wolf:'Werewolf',seer:'Peramal',doctor:'Dokter',witch:'Penyihir',hunter:'Pemburu',bodyguard:'Pengawal',cupid:'Cupid',jester:'Jester'}, phases={lobby:'Lobby',night:'Malam',day:'Siang',vote:'Voting',end:'Game selesai'};let actionContext='',state,token=sessionStorage.getItem('wolfToken'),clientId=crypto.randomUUID().replaceAll('-',''),stream,signature='',coords=new Map(),keys=new Set(),stick=[0,0],activePointer=null,online=false,moving=false,toastTimer;const fields=['villager','wolf','seer','doctor','witch','hunter','bodyguard','cupid','jester','night','day','vote'];let lobbyForm=null;function toast(t){renderHudText($('toast'),t);updateSessionView({toastHidden:false});clearTimeout(toastTimer);toastTimer=setTimeout(()=>updateSessionView({toastHidden:true}),3500)}async function api(action,data={}){if(!isCurrentActionContext(action,data,state)){toast("Aksi sudah kedaluwarsa. Pilih ulang.");return null;}return sessionScope.run(sessionSignal=>requestApi({action,data,token:token||'',clientId,state,sessionSignal}),e=>toast(e instanceof Error?e.message:'Koneksi ke server gagal.'));}const chatPanel=mountChatPanel({chat:$('chat'),toggle:$('chatToggle'),form:$('chatForm'),input:$('message'),messages:$('messages'),composer:reactComposer,send:text=>api('chat',{text})});function configForm(){return lobbyForm?.readConfig()??Object.fromEntries(fields.map(k=>[k,Number.NaN]))}function setupFields(config){lobbyForm?.destroy();lobbyForm=mountLobbyForm({document,root:$('fields'),config,roleKeys:fields.slice(0,9),timerKeys:fields.slice(9),roleLabels:names,timerLabels:{night:'Malam',day:'Siang',vote:'Voting'},presets:ROLE_PRESETS,getPresetCounts:presetCounts,validate:validateLobbyConfig,onPresetApplied:()=>toast('Preset diterapkan. Tekan Simpan pengaturan untuk mengonfirmasi.')});}function button(text,fn){return {label:text,run:fn}}function render(s){const visual=visualTransition(state,s);if(state&&(state.phase!==s.phase||state.matchId!==s.matchId||state.alive!==s.alive))resetMovement();if(state&&(state.matchId!==s.matchId||zoneOf(state.players.find(p=>p.id===state.me))!==zoneOf(s.players.find(p=>p.id===s.me))))coords.clear();const cue=matchCue(state,s);if(cue&&!document.hidden)sound(cue);state=s;updateSessionView({snapshot:s});$('game').dataset.phase=visual.phase;showPhaseEffect($('game'),visual);if(visual.phaseChanged||visual.winnerChanged){const center=$('game').querySelector('header .center');center.classList.remove('phase-transition');void center.offsetWidth;center.classList.add('phase-transition');}updateInspect();updateControls({emoteVisible:s.phase==='day'&&s.alive});showSessionScreen("game");renderHudText($('room'),s.code);renderHudText($('role'),names[s.role]||'Belum dibagi');renderHudText($('roleHint'),({villager:'Cari serigala melalui diskusi dan voting',wolf:'Pilih korban bersama kawanan',seer:'Periksa kubu satu pemain',doctor:'Lindungi satu pemain',witch:'Satu ramuan pelindung dan satu racun',hunter:'Tetapkan target tembakan terakhir',bodyguard:'Lindungi dengan mengorbankan diri',cupid:'Satukan dua pemain pada malam pertama',jester:'Menang jika dipilih keluar'})[s.role]||'Tunggu permainan dimulai');renderHudText($('phase'),phases[s.phase]+(s.round?' '+s.round:''));renderHudText($('population'),`${s.players.filter(p=>p.alive).length}/${s.config.n} hidup`);updateLobbyButtons({ready:s.ready,host:s.host===s.me,canStart:s.players.length===s.config.n&&s.players.every(p=>p.ready)});renderHudText($('startHint'),lobbyStartGuidance(s));let sig=JSON.stringify([s.matchId,s.phase,s.round,s.host,s.me,s.role,s.used,s.selected,s.potions,s.alive,s.players.map(p=>[p.id,p.ready,p.online,p.alive]),s.config,s.winner]);if(sig!==signature){let prior=signature;signature=sig;renderRoster($('roster'),s.players,s.host);if(s.phase==='lobby'&&(!$('fields').children.length||!prior||$('fields').dataset.config!==JSON.stringify(s.config))){setupFields(s.config);$('fields').dataset.config=JSON.stringify(s.config)}let eligible=actionTargetMode(s)!==null;const panel=actionPanelState(s,eligible,actionContext,$('actionPanel').hidden);actionContext=panel.context;cupidSelection.sync(actionContext,eligible&&s.role==='cupid'&&s.phase==='night',s.players.filter(p=>p.alive).map(p=>p.id));updateControls({skillVisible:panel.available,skillLabel:s.phase==='end'?'Hasil':s.phase==='vote'?'Voting':'Skill'});setActionPanelHidden(panel.hidden); renderHudText($('actionTitle'),s.phase==='end'?`${s.winner} menang!`:s.phase==='vote'?'Voting warga':`Kemampuan ${names[s.role]}`);renderHudText($('actionDesc'),actionGuidance(s));const actionRows=[];if(s.phase==='end'){for(let p of s.players){actionRows.push({label:`${p.name} · ${names[p.role]}`})}if(s.host===s.me)actionRows.push(button('Main lagi',()=>api('rematch')))}else if(eligible&&s.phase!=='vote'&&s.role==='witch'){for(let p of targetsForAction(s,'witch-heal')){if(s.potions?.heal)actionRows.push(button('Lindungi '+p.name,()=>api('potion',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:'heal',target:p.id}).then(v=>v&&toast('Perlindungan dipilih'))));if(s.potions?.poison)actionRows.push(button('Racun '+p.name,()=>api('potion',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:'poison',target:p.id}).then(v=>v&&toast('Racun dipilih'))));}}else if(eligible&&s.phase==='night'&&s.role==='cupid'){const context=actionContext;for(let p of targetsForAction(s,'cupid'))actionRows.push(button((cupidSelection.first===p.id?'✓ ':'')+p.name,async()=>{if(context!==actionContext||cupidSelection.pending)return;const pair=cupidSelection.choose(p.id);if(!pair){toast('Pilih pasangan kedua');signature='';render(state);return;}const result=await api('pair',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,targets:pair.targets});cupidSelection.complete(pair.generation,Boolean(result));if(result&&context===actionContext)toast('Pasangan dipilih');if(state&&context===actionContext){signature='';render(state);}}));}else if(eligible&&s.phase!=='vote'&&s.role==='hunter'){for(let p of targetsForAction(s,'hunter'))actionRows.push(button(p.name,()=>api('hunt',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id}).then(v=>v&&toast('Target Hunter dipilih'))));}else if(eligible){for(let p of targetsForAction(s,s.phase==='vote'?'vote':s.role))actionRows.push(button((s.selected===p.id?'✓ ':'')+p.name,()=>api('act',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id})));}renderActions($('targets'),actionRows);}renderHudText($('notice'),s.alive?s.privateInfo:'Mode ghost — Anda tidak dapat memilih atau bergerak.');chatPanel.render(s.messages);}
+    function updateSessionView(patch){if(reactSession)return reactSession(patch);gameSession.update(patch);const view=gameSession.getSnapshot();applySessionScreen(document,view.screen);applySessionPanels(document,view);}function showSessionScreen(screen){updateSessionView({screen});}function updateLobbyButtons(view){if(reactLobbyButtons)return reactLobbyButtons(view);$("start").hidden=!view.host;$("start").disabled=!view.canStart;renderHudText($("ready"),view.ready?"Batalkan siap":"Siap");}function clearSessionViews(){updateLobbyButtons({ready:false,host:false,canStart:false});updateControls({inspectLabel:"",emoteVisible:false,skillVisible:false,skillLabel:"Skill / Vote",skillExpanded:false});coords.clear();signature='';actionContext='';cupidSelection.reset();resetActions($('targets'));resetRoster($('roster'));lobbyForm?.destroy();lobbyForm=null;delete $('fields').dataset.config;chatPanel.reset();for(const id of ['room', 'role', 'roleHint', 'phase', 'population', 'startHint', 'actionTitle', 'actionDesc', 'notice'])resetHudText($(id));resetHudText($('clock'));resetHudText($('connection'));clearTimeout(toastTimer);resetHudText($('toast'));updateSessionView({toastHidden:true});setActionPanelHidden(true);clearPhaseEffect($('game'));} function connect(){sessionScope.invalidate();online=false;resetMovement();stream?.close();let controller=new AbortController();stream={close:()=>controller.abort()};let reconnectAttempt=0;(async()=>{while(!controller.signal.aborted){let connectedAt=0,serverRetryAfter=null;const attempt=createSseAttempt(controller.signal);try{let res=await fetch('/api/events',{headers:{Authorization:`Bearer ${token}`,'X-Client-Instance':clientId},signal:attempt.signal});attempt.connected();if(attempt.signal.aborted)throw Error('SSE attempt canceled');if(res.status===401||res.status===404){sessionScope.invalidate();sessionStorage.removeItem('wolfToken');token=null;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});online=false;resetMovement();clearSessionViews();showSessionScreen("home");toast('Session berakhir. Silakan bergabung lagi.');return;}if(!res.ok){serverRetryAfter=retryAfterDelay(res.headers.get('Retry-After'));throw Error('Koneksi gagal')}if(!res.body)throw Error('Stream tidak tersedia');connectedAt=Date.now();await consumeSse(res.body,attempt.signal,({event,data})=>{if(controller.signal.aborted)return;if(event==='replaced'){sessionScope.invalidate();controller.abort();online=false;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});resetMovement();clearSessionViews();showSessionScreen("resume");toast('Session dibuka di tab lain. Klik Lanjutkan untuk mengambil alih kembali.');return;}if(controller.signal.aborted)return;if(event==='message'){if(shouldResetReconnectAttempt(connectedAt,Date.now()))reconnectAttempt=0;render(JSON.parse(data));online=true;renderHudText($('connection'),'Online');}},()=>{if(shouldResetReconnectAttempt(connectedAt,Date.now()))reconnectAttempt=0;});}catch(e){if(controller.signal.aborted)return;}finally{attempt.close();}if(controller.signal.aborted)return;online=false;resetMovement();renderHudText($('connection'),'Reconnect…');const wait=Math.max(reconnectDelay(reconnectAttempt++),serverRetryAfter??0);await new Promise(resolve=>{const finish=()=>{clearTimeout(timer);controller.signal.removeEventListener('abort',finish);resolve();};const timer=setTimeout(finish,wait);controller.signal.addEventListener('abort',finish,{once:true});});}})();}let entering=false;async function enter(action){if(entering)return;if(token)return toast('Lanjutkan atau keluar dari session yang masih aktif.');let n=$('name').value.trim();if(!n)return toast('Masukkan nama');entering=true;reactEntry?.({busy:true});let data;try{data=await api(action,{name:n,code:$('code').value,password:$('password').value});}finally{entering=false;reactEntry?.({busy:false});}if(data){chatPanel.reset();for(const id of ['room', 'role', 'roleHint', 'phase', 'population', 'startHint', 'actionTitle', 'actionDesc', 'notice'])resetHudText($(id));if(reactEntry)reactEntry({password:""});else $("password").value="";token=data.token;sessionStorage.setItem('wolfToken',token);connect()}}$('entry').onsubmit=e=>{e.preventDefault();enter('join')};$('create').onclick=()=>enter('create');const invitationCode=new URLSearchParams(location.search).get('room')||'';if(reactEntry)reactEntry({code:invitationCode});else $('code').value=invitationCode;if(token)connect();$('resume').onclick=()=>connect();$('skin').onclick=()=>api('skin',{skin:((state.players.find(p=>p.id===state.me)?.skin||0)+1)%8});$('ready').onclick=()=>api('ready',{ready:!state.ready});$('start').onclick=()=>api('start');$('save').onclick=()=>{const config=configForm();if(!validateLobbyConfig(config).valid)return;return api('configure',{config});};$('invite').onclick=async()=>{let u=new URL(location.href);u.searchParams.set('room',state.code);try{await navigator.clipboard.writeText(u.href);toast('Link disalin')}catch{prompt('Salin undangan',u.href)}};$('exit').onclick=async()=>{if(state&&['lobby','end'].includes(state.phase)){if(!await api('leave'))return;}else {if(!confirm('Kembali ke halaman awal? Session tetap tersimpan di tab ini.'))return;sessionScope.invalidate();online=false;resetMovement();stream?.close();state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});clearSessionViews();showSessionScreen("resume");return;}sessionScope.invalidate();stream?.close();online=false;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});resetMovement();clearSessionViews();sessionStorage.removeItem('wolfToken');location.href=location.pathname};function setActionPanelHidden(hidden,restoreFocus=false){const panel=$('actionPanel'),trigger=$('skill');const hadFocus=panel.contains(document.activeElement);updateSessionView({actionHidden:hidden});updateControls({skillExpanded:!hidden});if(hidden&&(restoreFocus||hadFocus)&&!trigger.hidden)trigger.focus();} $('skill').onclick=()=>{const opening=$('actionPanel').hidden;setActionPanelHidden(!opening);if(opening)$('closeAction').focus();};$('closeAction').onclick=()=>setActionPanelHidden(true,true);$('actionPanel').addEventListener('keydown',e=>{if(gameShortcut(e)==='escape'){e.preventDefault();setActionPanelHidden(true,true);}});
+    const joy=$('joystick');function resetMovement(){keys.clear();stick=[0,0];const id=activePointer;activePointer=null;$('joystick').firstElementChild.style.transform='';if(id!==null&&$('joystick').hasPointerCapture(id))$('joystick').releasePointerCapture(id);}
+    function canMove(){return movementAllowed(state,online,document.hidden,document.activeElement);}
+    window.addEventListener('keydown',e=>{if(editing(e.target)||!canMove())return;let k=gameShortcut(e);if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright'].includes(k)){e.preventDefault();keys.add(k)}});window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',resetMovement);document.addEventListener('visibilitychange',()=>{if(document.hidden)resetMovement()});document.addEventListener('focusin',e=>{if(editing(e.target))resetMovement()});
+    function updateStick(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,max=r.width*.34,m=Math.max(max,Math.hypot(dx,dy));if(m<=0)return;stick=[dx/m,dy/m];joy.firstElementChild.style.transform=`translate(${stick[0]*max}px,${stick[1]*max}px)`}joy.onpointerdown=e=>{if(!canMove()||activePointer!==null||e.button!==0)return;e.preventDefault();activePointer=e.pointerId;try{joy.setPointerCapture(e.pointerId);updateStick(e)}catch{resetMovement()}};joy.onpointermove=e=>{if(activePointer===e.pointerId&&joy.hasPointerCapture(e.pointerId))updateStick(e)};joy.onpointerup=joy.onpointercancel=joy.onlostpointercapture=e=>{if(activePointer===e.pointerId)resetMovement()};setInterval(async()=>{if(!canMove()||moving)return;const vector=movementVector(keys,stick);if(vector){moving=true;try{await api('move',{dx:vector[0],dy:vector[1]})}finally{moving=false}}},100);const ctx=$('world').getContext('2d');let quality='medium';try{const saved=localStorage.getItem('wolfQuality');if(['low','medium','high'].includes(saved))quality=saved;}catch{}const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');let lastFrame=-Infinity;function resizeWorld(){const w=$('world');[w.width,w.height]=resolution(innerWidth,innerHeight,window.devicePixelRatio,quality);lastFrame=-Infinity;}window.addEventListener('resize',resizeWorld);resizeWorld();function frame(t){if(state&&frameDue(t,lastFrame,quality)){const elapsed=Math.min(100,Number.isFinite(lastFrame)?t-lastFrame:16.67);lastFrame=t;let s={...state,players:animatePlayers(state.players,coords,elapsed)};draw(ctx,s,t,renderQuality(quality,motionPreference.matches));let sec=Math.max(0,Math.ceil((state.deadline-Date.now())/1000));renderHudText($('clock'),state.deadline?`${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`:'—');}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+    
+    mountPreferences({document,quality,volume:getVolume(),reactMount:reactPreferences,onQuality:value=>{quality=value;try{localStorage.setItem('wolfQuality',quality);}catch{}resizeWorld();},onVolume:setVolume,onAudio:toggleAudio});
+    
+    let inspecting=false;
+    function updateInspect(){const me=state?.players.find(p=>p.id===state.me),inside=zoneOf(me)==='hall';const item=state?.phase==='day'&&state.alive?nearestLandmark(me):null;const b=$('inspect');const label=interactionLabel(state,inside,item);updateControls({inspectLabel:label||''});}
+    async function inspectNearby(){if(inspecting||state?.phase!=='day'||!state.alive)return;const me=state.players.find(p=>p.id===state.me);const item=nearestLandmark(me);if(zoneOf(me)!=='hall'&&!item)return;inspecting=true;try{if(zoneOf(me)==='hall'||item.id==='hall'){resetMovement();await api(zoneOf(me)==='hall'?'exitHall':'enterHall');}else{const result=await api('inspect',{landmark:item.id});if(result?.landmark)toast(result.landmark.name+' — '+result.landmark.description);}}finally{inspecting=false;}}
+    $('inspect').onclick=inspectNearby;
+    window.addEventListener('keydown',e=>{if(e.repeat||['INPUT','TEXTAREA','SELECT','BUTTON'].includes(e.target.tagName)||e.target.isContentEditable)return;if(gameShortcut(e)==='e'&&canMove())inspectNearby();});
+    
+    $('emote').onchange=async()=>{const emote=$('emote').value;$('emote').value='';if(emote&&state?.phase==='day'&&state.alive)await api('emote',{emote});};
+    
+    
+    
+    
+    
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/frontend-accessibility.test.js:61:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: tests/full-match.test.js
+not ok 30 - tests/full-match.test.js
+  ---
+  duration_ms: 12001.857902
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/full-match.test.js:1:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 12000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: five clients, authorization, role privacy, timeline and reconnect
+ok 156 - five clients, authorization, role privacy, timeline and reconnect
+  ---
+  duration_ms: 11715.36683
+  type: 'test'
+  ...
+# Subtest: two authenticated players share the hall zone, move, exit and reject distant entry
+ok 157 - two authenticated players share the hall zone, move, exit and reject distant entry
+  ---
+  duration_ms: 812.879886
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 158 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 565.881758
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 159 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 387.657735
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 160 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 440.713941
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 161 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 270.746598
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 162 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 303.013962
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 163 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 274.799551
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 164 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 227.512378
+  type: 'test'
+  ...
+# Subtest: HUD handoff transfers only current text and skips duplicate updates
+ok 165 - HUD handoff transfers only current text and skips duplicate updates
+  ---
+  duration_ms: 3.543131
+  type: 'test'
+  ...
+# Subtest: HUD opens for new action phase, respects dismissal on same phase
+ok 166 - HUD opens for new action phase, respects dismissal on same phase
+  ---
+  duration_ms: 3.004851
+  type: 'test'
+  ...
+# Subtest: HUD hides unavailable actions and allows reopening match results
+ok 167 - HUD hides unavailable actions and allows reopening match results
+  ---
+  duration_ms: 0.146921
+  type: 'test'
+  ...
+# Subtest: HUD shows selected vote and protects eliminated player instructions
+ok 168 - HUD shows selected vote and protects eliminated player instructions
+  ---
+  duration_ms: 0.234593
+  type: 'test'
+  ...
+# Subtest: HUD explains role-specific actions and remaining potions
+ok 169 - HUD explains role-specific actions and remaining potions
+  ---
+  duration_ms: 0.164477
+  type: 'test'
+  ...
+# Subtest: interaction labels distinguish hall entry and exit and block invalid phases
+ok 170 - interaction labels distinguish hall entry and exit and block invalid phases
+  ---
+  duration_ms: 0.67827
+  type: 'test'
+  ...
+# Subtest: ready action accepts booleans only and preserves explicit false
+ok 171 - ready action accepts booleans only and preserves explicit false
+  ---
+  duration_ms: 690.507543
+  type: 'test'
+  ...
+# Subtest: skin action accepts safe integer numbers only
+ok 172 - skin action accepts safe integer numbers only
+  ---
+  duration_ms: 242.790048
+  type: 'test'
+  ...
+# Subtest: hall visit only available for living nearby player during day
+ok 173 - hall visit only available for living nearby player during day
+  ---
+  duration_ms: 1.244753
+  type: 'test'
+  ...
+# Subtest: hall interaction and art are packaged
+ok 174 - hall interaction and art are packaged
+  ---
+  duration_ms: 29.423743
+  type: 'test'
+  ...
+# Subtest: shared hall entry and exit are restricted to nearby living day players
+ok 175 - shared hall entry and exit are restricted to nearby living day players
+  ---
+  duration_ms: 1.055017
+  type: 'test'
+  ...
+# Subtest: hall movement respects furniture and walls; voting returns everyone outside
+ok 176 - hall movement respects furniture and walls; voting returns everyone outside
+  ---
+  duration_ms: 1.294708
+  type: 'test'
+  ...
+# Subtest: public landmark selection uses server coordinates and radius
+ok 177 - public landmark selection uses server coordinates and radius
+  ---
+  duration_ms: 3.908561
+  type: 'test'
+  ...
+# Subtest: landmarks deny ghosts, non-day phases and unknown ids
+ok 178 - landmarks deny ghosts, non-day phases and unknown ids
+  ---
+  duration_ms: 0.250597
+  type: 'test'
+  ...
+# Subtest: night lighting is baked once and reused across frames
+ok 179 - night lighting is baked once and reused across frames
+  ---
+  duration_ms: 171.539188
+  type: 'test'
+  ...
+# Subtest: room admission attempts count one create plus remaining joins per room
+ok 180 - room admission attempts count one create plus remaining joins per room
+  ---
+  duration_ms: 0.685191
+  type: 'test'
+  ...
+# Subtest: the harness permits exactly forty actual room admissions
+ok 181 - the harness permits exactly forty actual room admissions
+  ---
+  duration_ms: 0.127752
+  type: 'test'
+  ...
+# Subtest: the harness rejects loads above the server admission limit
+ok 182 - the harness rejects loads above the server admission limit
+  ---
+  duration_ms: 0.359281
+  type: 'test'
+  ...
+# Subtest: invalid dimensions are rejected
+ok 183 - invalid dimensions are rejected
+  ---
+  duration_ms: 6.190265
+  type: 'test'
+  ...
+# 30 stream first snapshots ms: 145
+# 90 state requests p95 ms: 115
+# Subtest: six rooms and thirty simultaneous SSE clients — memory
+ok 184 - six rooms and thirty simultaneous SSE clients — memory
+  ---
+  duration_ms: 1346.945978
+  type: 'test'
+  ...
+# (node:24995) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# 30 stream first snapshots ms: 91
+# 90 state requests p95 ms: 57
+# Subtest: six rooms and thirty simultaneous SSE clients — sqlite
+ok 185 - six rooms and thirty simultaneous SSE clients — sqlite
+  ---
+  duration_ms: 4901.992824
+  type: 'test'
+  ...
+# Subtest: lobby form renders all fields, accessible validation summary and valid initial state
+ok 186 - lobby form renders all fields, accessible validation summary and valid initial state
+  ---
+  duration_ms: 2.358349
+  type: 'test'
+  ...
+# Subtest: lobby form updates validation and disables save for invalid player count
+ok 187 - lobby form updates validation and disables save for invalid player count
+  ---
+  duration_ms: 8.930307
+  type: 'test'
+  ...
+# Subtest: preset buttons update role counts and invoke confirmation callback
+ok 188 - preset buttons update role counts and invoke confirmation callback
+  ---
+  duration_ms: 0.516908
+  type: 'test'
+  ...
+# Subtest: destroy removes generated controls and registered input listeners
+ok 189 - destroy removes generated controls and registered input listeners
+  ---
+  duration_ms: 0.453553
+  type: 'test'
+  ...
+# Subtest: destroyed controller cannot alter a remounted lobby or fire preset callbacks
+ok 190 - destroyed controller cannot alter a remounted lobby or fire preset callbacks
+  ---
+  duration_ms: 0.595045
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports how many players are still needed
+ok 191 - lobby guidance reports how many players are still needed
+  ---
+  duration_ms: 1.515851
+  type: 'test'
+  ...
+# Subtest: lobby guidance reports waiting players after room is full
+ok 192 - lobby guidance reports waiting players after room is full
+  ---
+  duration_ms: 0.212139
+  type: 'test'
+  ...
+# Subtest: lobby guidance allows host to start only when all slots are ready
+ok 193 - lobby guidance allows host to start only when all slots are ready
+  ---
+  duration_ms: 0.112679
+  type: 'test'
+  ...
+# Subtest: lobby guidance fails safely for over-capacity and non-lobby states
+ok 194 - lobby guidance fails safely for over-capacity and non-lobby states
+  ---
+  duration_ms: 1.221568
+  type: 'test'
+  ...
+# Subtest: accepts the default five-player role setup and valid timers
+ok 195 - accepts the default five-player role setup and valid timers
+  ---
+  duration_ms: 2.783619
+  type: 'test'
+  ...
+# Subtest: accepts all built-in lobby presets and the maximum supported capacity
+ok 196 - accepts all built-in lobby presets and the maximum supported capacity
+  ---
+  duration_ms: 0.311118
+  type: 'test'
+  ...
+# Subtest: rejects fewer than five or more than fifteen players
+ok 197 - rejects fewer than five or more than fifteen players
+  ---
+  duration_ms: 0.421475
+  type: 'test'
+  ...
+# Subtest: rejects zero wolves and wolf parity or majority
+ok 198 - rejects zero wolves and wolf parity or majority
+  ---
+  duration_ms: 0.136425
+  type: 'test'
+  ...
+# Subtest: rejects invalid role counts and duplicate singleton roles
+ok 199 - rejects invalid role counts and duplicate singleton roles
+  ---
+  duration_ms: 0.190236
+  type: 'test'
+  ...
+# Subtest: rejects timers outside server-supported bounds
+ok 200 - rejects timers outside server-supported bounds
+  ---
+  duration_ms: 0.214883
+  type: 'test'
+  ...
+# Subtest: fills omitted settings from defaults and rejects supplied non-integer values
+ok 201 - fills omitted settings from defaults and rejects supplied non-integer values
+  ---
+  duration_ms: 0.136765
+  type: 'test'
+  ...
+# Subtest: does not mutate caller configuration
+ok 202 - does not mutate caller configuration
+  ---
+  duration_ms: 0.172559
+  type: 'test'
+  ...
+# Subtest: shared normalization supplies the same defaults used by room creation
+ok 203 - shared normalization supplies the same defaults used by room creation
+  ---
+  duration_ms: 0.386872
+  type: 'test'
+  ...
+# Subtest: shared normalization accepts the server room configuration shape
+ok 204 - shared normalization accepts the server room configuration shape
+  ---
+  duration_ms: 0.443467
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects null, arrays and non-object configuration
+ok 205 - shared normalization rejects null, arrays and non-object configuration
+  ---
+  duration_ms: 0.31253
+  type: 'test'
+  ...
+# Subtest: shared normalization rejects invalid supplied values rather than replacing them with defaults
+ok 206 - shared normalization rejects invalid supplied values rather than replacing them with defaults
+  ---
+  duration_ms: 0.145378
+  type: 'test'
+  ...
+# Subtest: rejects malformed supplied nested configuration instead of silently using defaults
+ok 207 - rejects malformed supplied nested configuration instead of silently using defaults
+  ---
+  duration_ms: 0.154623
+  type: 'test'
+  ...
+# Subtest: cleared numeric inputs must not silently become zero
+ok 208 - cleared numeric inputs must not silently become zero
+  ---
+  duration_ms: 0.165079
+  type: 'test'
+  ...
+# Subtest: requires terminal and subsequent reset from every player, per match
+ok 209 - requires terminal and subsequent reset from every player, per match
+  ---
+  duration_ms: 1.148297
+  type: 'test'
+  ...
+# Subtest: rejects missing active frames and invalid player sets
+ok 210 - rejects missing active frames and invalid player sets
+  ---
+  duration_ms: 0.322685
+  type: 'test'
+  ...
+# (node:24670) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: offline migration preserves source and complete snapshot; refuses overwrite
+ok 211 - offline migration preserves source and complete snapshot; refuses overwrite
+  ---
+  duration_ms: 39.789389
+  type: 'test'
+  ...
+# Subtest: invalid snapshot does not create destination
+ok 212 - invalid snapshot does not create destination
+  ---
+  duration_ms: 0.677089
+  type: 'test'
+  ...
+# Subtest: minimap static geometry is rasterized once and reused at the same DPR
+ok 213 - minimap static geometry is rasterized once and reused at the same DPR
+  ---
+  duration_ms: 58.920656
+  type: 'test'
+  ...
+# Subtest: minimap displays only local position and hides in lobby or narrow viewport
+ok 214 - minimap displays only local position and hides in lobby or narrow viewport
+  ---
+  duration_ms: 101.290739
+  type: 'test'
+  ...
+# Subtest: high DPI portrait viewport hides minimap even when backing canvas is wide
+ok 215 - high DPI portrait viewport hides minimap even when backing canvas is wide
+  ---
+  duration_ms: 0.449316
+  type: 'test'
+  ...
+# Subtest: visible minimap scales with backing canvas pixel ratio
+ok 216 - visible minimap scales with backing canvas pixel ratio
+  ---
+  duration_ms: 0.420183
+  type: 'test'
+  ...
+# Subtest: movement rejects nonnumeric, nonfinite and excessive directions
+ok 217 - movement rejects nonnumeric, nonfinite and excessive directions
+  ---
+  duration_ms: 0.966294
+  type: 'test'
+  ...
+# Subtest: movement speed is capped, diagonal normalized and backward clock does not move player
+ok 218 - movement speed is capped, diagonal normalized and backward clock does not move player
+  ---
+  duration_ms: 1.124111
+  type: 'test'
+  ...
+# Subtest: movement slides along obstacles without entering them and respects world bounds
+ok 219 - movement slides along obstacles without entering them and respects world bounds
+  ---
+  duration_ms: 0.525421
+  type: 'test'
+  ...
+# Subtest: json: all connected players receive the same phase and village chat updates
+ok 220 - json: all connected players receive the same phase and village chat updates
+  ---
+  duration_ms: 10943.250033
+  type: 'test'
+  ...
+# (node:26078) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/multiplayer-sync.test.js
+not ok 50 - tests/multiplayer-sync.test.js
+  ---
+  duration_ms: 12001.350121
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/multiplayer-sync.test.js:1:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 12000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: json: same browser session reconnects to active match after stream loss and server restart
+ok 222 - json: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8983.554948
+  type: 'test'
+  ...
+# (node:26067) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/network-reconnect.test.js
+not ok 51 - tests/network-reconnect.test.js
+  ---
+  duration_ms: 12001.24267
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/network-reconnect.test.js:1:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 12000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Nginx deployment snippet passes a real nginx -t syntax check
+ok 224 - Nginx deployment snippet passes a real nginx -t syntax check
+  ---
+  duration_ms: 17.120381
+  type: 'test'
+  ...
+# Subtest: Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+ok 225 - Nginx overwrites X-Real-IP instead of forwarding client-supplied value
+  ---
+  duration_ms: 35.422168
+  type: 'test'
+  ...
+# Subtest: player nameplate draws contrast plate, connection marker, and readable label
+ok 226 - player nameplate draws contrast plate, connection marker, and readable label
+  ---
+  duration_ms: 1.326326
+  type: 'test'
+  ...
+# Subtest: player nameplate safely truncates long or missing names
+ok 227 - player nameplate safely truncates long or missing names
+  ---
+  duration_ms: 0.302204
+  type: 'test'
+  ...
+# Subtest: release preflight passes packaged source
+ok 228 - release preflight passes packaged source
+  ---
+  duration_ms: 197.63574
+  type: 'test'
+  ...
+# Subtest: release preflight detects missing imports, wrong version and invalid atlas
+ok 229 - release preflight detects missing imports, wrong version and invalid atlas
+  ---
+  duration_ms: 369.02197
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker healthcheck that only checks process liveness
+ok 230 - release preflight rejects Docker healthcheck that only checks process liveness
+  ---
+  duration_ms: 238.793048
+  type: 'test'
+  ...
+# Subtest: release preflight rejects contradictory deployment health documentation
+ok 231 - release preflight rejects contradictory deployment health documentation
+  ---
+  duration_ms: 257.990958
+  type: 'test'
+  ...
+# Subtest: release preflight detects stale current checkpoint metadata
+ok 232 - release preflight detects stale current checkpoint metadata
+  ---
+  duration_ms: 247.831167
+  type: 'test'
+  ...
+# Subtest: release preflight rejects predictable JSON snapshot temp paths
+ok 233 - release preflight rejects predictable JSON snapshot temp paths
+  ---
+  duration_ms: 109.339987
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker image missing shared load guard
+ok 234 - release preflight rejects Docker image missing shared load guard
+  ---
+  duration_ms: 170.526697
+  type: 'test'
+  ...
+# Subtest: release preflight rejects Docker wildcard bind without explicit container mode
+ok 235 - release preflight rejects Docker wildcard bind without explicit container mode
+  ---
+  duration_ms: 138.744751
+  type: 'test'
+  ...
+# Subtest: release preflight rejects root container identity and missing graceful stop signal
+ok 236 - release preflight rejects root container identity and missing graceful stop signal
+  ---
+  duration_ms: 59.390441
+  type: 'test'
+  ...
+# Subtest: release preflight rejects systemd service without mandatory production environment
+ok 237 - release preflight rejects systemd service without mandatory production environment
+  ---
+  duration_ms: 71.046109
+  type: 'test'
+  ...
+# Subtest: production HTTP acceptance passes against a live local application
+ok 238 - production HTTP acceptance passes against a live local application
+  ---
+  duration_ms: 651.248049
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 239 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 6.77249
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 240 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.427644
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 241 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 5.235578
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 242 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.375795
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 243 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.220882
+  type: 'test'
+  ...
+# Subtest: production gameplay acceptance passes against a live application
+ok 244 - production gameplay acceptance passes against a live application
+  ---
+  duration_ms: 1157.934445
+  type: 'test'
+  ...
+# Subtest: production preflight accepts a private SQLite deployment behind loopback proxy
+ok 245 - production preflight accepts a private SQLite deployment behind loopback proxy
+  ---
+  duration_ms: 2.39269
+  type: 'test'
+  ...
+# Subtest: production preflight rejects unsafe defaults and public state paths
+ok 246 - production preflight rejects unsafe defaults and public state paths
+  ---
+  duration_ms: 0.559672
+  type: 'test'
+  ...
+# Subtest: production preflight rejects invalid ports and relative state paths
+ok 247 - production preflight rejects invalid ports and relative state paths
+  ---
+  duration_ms: 0.700545
+  type: 'test'
+  ...
+# Subtest: production preflight rejects proxy hostnames and CIDR ranges
+ok 248 - production preflight rejects proxy hostnames and CIDR ranges
+  ---
+  duration_ms: 9.757432
+  type: 'test'
+  ...
+# Subtest: production preflight accepts exact IPv4 and IPv6 proxy addresses
+ok 249 - production preflight accepts exact IPv4 and IPv6 proxy addresses
+  ---
+  duration_ms: 0.377438
+  type: 'test'
+  ...
+# Subtest: production preflight rejects duplicate proxy addresses
+ok 250 - production preflight rejects duplicate proxy addresses
+  ---
+  duration_ms: 2.56576
+  type: 'test'
+  ...
+# Subtest: production preflight rejects ephemeral runtime storage paths
+ok 251 - production preflight rejects ephemeral runtime storage paths
+  ---
+  duration_ms: 0.678982
+  type: 'test'
+  ...
+# Subtest: production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+ok 252 - production preflight rejects persistent-looking paths whose parent symlinks into ephemeral storage
+  ---
+  duration_ms: 5.706646
+  type: 'test'
+  ...
+# Subtest: production preflight rejects a database file symlink into ephemeral storage
+ok 253 - production preflight rejects a database file symlink into ephemeral storage
+  ---
+  duration_ms: 0.940465
+  type: 'test'
+  ...
+# Subtest: production preflight rejects dangling database symlinks
+ok 254 - production preflight rejects dangling database symlinks
+  ---
+  duration_ms: 0.895878
+  type: 'test'
+  ...
+# Subtest: production preflight accepts explicit container bind behind loopback-published proxy
+ok 255 - production preflight accepts explicit container bind behind loopback-published proxy
+  ---
+  duration_ms: 0.346892
+  type: 'test'
+  ...
+# Subtest: production preflight rejects wildcard bind without explicit container mode
+ok 256 - production preflight rejects wildcard bind without explicit container mode
+  ---
+  duration_ms: 0.260963
+  type: 'test'
+  ...
+# Subtest: container mode requires the explicit internal wildcard bind
+ok 257 - container mode requires the explicit internal wildcard bind
+  ---
+  duration_ms: 0.264388
+  type: 'test'
+  ...
+# Subtest: production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+ok 258 - production preflight accepts whitespace-separated exact proxy IP entries and boundary ports
+  ---
+  duration_ms: 4.588184
+  type: 'test'
+  ...
+# Subtest: production preflight rejects empty and whitespace-only trusted proxy lists
+ok 259 - production preflight rejects empty and whitespace-only trusted proxy lists
+  ---
+  duration_ms: 1.410993
+  type: 'test'
+  ...
+# Subtest: production preflight rejects malformed IPv4 and IPv6 proxy entries
+ok 260 - production preflight rejects malformed IPv4 and IPv6 proxy entries
+  ---
+  duration_ms: 0.509307
+  type: 'test'
+  ...
+# Subtest: production preflight rejects fractional, nonnumeric and out-of-range ports
+ok 261 - production preflight rejects fractional, nonnumeric and out-of-range ports
+  ---
+  duration_ms: 0.57128
+  type: 'test'
+  ...
+# Subtest: production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+ok 262 - production preflight rejects non-loopback hostnames and wildcard binds outside container mode
+  ---
+  duration_ms: 0.37866
+  type: 'test'
+  ...
+# Subtest: production preflight rejects private-looking parent symlink into public assets
+ok 263 - production preflight rejects private-looking parent symlink into public assets
+  ---
+  duration_ms: 0.773013
+  type: 'test'
+  ...
+# Subtest: production SQLite runtime starts ready and drains cleanly on SIGTERM
+ok 264 - production SQLite runtime starts ready and drains cleanly on SIGTERM
+  ---
+  duration_ms: 380.432072
+  type: 'test'
+  ...
+# Subtest: production mode SQLite survives restart and passes live multiplayer gate
+ok 265 - production mode SQLite survives restart and passes live multiplayer gate
+  ---
+  duration_ms: 961.514603
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+ok 266 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=unset
+  ---
+  duration_ms: 81.077593
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+ok 267 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=false
+  ---
+  duration_ms: 95.298239
+  type: 'test'
+  ...
+# Subtest: production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+ok 268 - production startup enforces safe configuration when ENFORCE_PRODUCTION_PREFLIGHT=true
+  ---
+  duration_ms: 150.808047
+  type: 'test'
+  ...
+# Subtest: profiling endpoint is unavailable unless explicitly enabled
+ok 269 - profiling endpoint is unavailable unless explicitly enabled
+  ---
+  duration_ms: 198.501493
+  type: 'test'
+  ...
+# Subtest: spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+ok 270 - spoofed X-Real-IP, X-Forwarded-For and Forwarded cannot evade room creation rate limit from an untrusted peer
+  ---
+  duration_ms: 305.854811
+  type: 'test'
+  ...
+# Subtest: untrusted forwarding header is not reflected in security response headers
+ok 271 - untrusted forwarding header is not reflected in security response headers
+  ---
+  duration_ms: 140.757124
+  type: 'test'
+  ...
+# Subtest: quality presets cap pixel workload and retain valid defaults
+ok 272 - quality presets cap pixel workload and retain valid defaults
+  ---
+  duration_ms: 1.929343
+  type: 'test'
+  ...
+# Subtest: frame budget targets and first frame
+ok 273 - frame budget targets and first frame
+  ---
+  duration_ms: 0.190647
+  type: 'test'
+  ...
+# Subtest: reduced motion disables decorative canvas effects without changing frame rate or resolution
+ok 274 - reduced motion disables decorative canvas effects without changing frame rate or resolution
+  ---
+  duration_ms: 0.312811
+  type: 'test'
+  ...
+# Subtest: fixed window permits configured requests and then limits
+ok 275 - fixed window permits configured requests and then limits
+  ---
+  duration_ms: 2.549736
+  type: 'test'
+  ...
+# Subtest: expired window resets the counter
+ok 276 - expired window resets the counter
+  ---
+  duration_ms: 1.000635
+  type: 'test'
+  ...
+# Subtest: capacity is bounded and expired keys are pruned before rejecting
+ok 277 - capacity is bounded and expired keys are pruned before rejecting
+  ---
+  duration_ms: 0.177968
+  type: 'test'
+  ...
+# Subtest: full map rejects new identities instead of growing without bound
+ok 278 - full map rejects new identities instead of growing without bound
+  ---
+  duration_ms: 0.177698
+  type: 'test'
+  ...
+# Subtest: forwarded address is ignored for an untrusted peer
+ok 279 - forwarded address is ignored for an untrusted peer
+  ---
+  duration_ms: 0.556157
+  type: 'test'
+  ...
+# Subtest: trusted proxy may supply a valid X-Real-IP address
+ok 280 - trusted proxy may supply a valid X-Real-IP address
+  ---
+  duration_ms: 0.388094
+  type: 'test'
+  ...
+# Subtest: invalid forwarded address falls back to trusted proxy peer
+ok 281 - invalid forwarded address falls back to trusted proxy peer
+  ---
+  duration_ms: 6.564778
+  type: 'test'
+  ...
+# Subtest: IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+ok 282 - IPv4-mapped IPv6 peer matches normalized trusted proxy entry
+  ---
+  duration_ms: 0.451289
+  type: 'test'
+  ...
+# Subtest: periodic pruning removes expired identities and retains active windows
+ok 283 - periodic pruning removes expired identities and retains active windows
+  ---
+  duration_ms: 0.6579
+  type: 'test'
+  ...
+# Subtest: IPv6 aliases share a canonical limiter identity
+ok 284 - IPv6 aliases share a canonical limiter identity
+  ---
+  duration_ms: 0.780915
+  type: 'test'
+  ...
+# Subtest: mapped hexadecimal and dotted IPv4 aliases share identity
+ok 285 - mapped hexadecimal and dotted IPv4 aliases share identity
+  ---
+  duration_ms: 0.401464
+  type: 'test'
+  ...
+# Subtest: malformed and multi-address headers fall back to peer
+ok 286 - malformed and multi-address headers fall back to peer
+  ---
+  duration_ms: 0.258218
+  type: 'test'
+  ...
+# Subtest: Docker ships the built React bundle from a separate frontend stage
+not ok 287 - Docker ships the built React bundle from a separate frontend stage
+  ---
+  duration_ms: 10.445838
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/react-release-contract.test.js:5:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /RUN npm run build:react/. Input:
+    
+    'FROM node:22-bookworm-slim AS frontend\n' +
+      'WORKDIR /build\n' +
+      'COPY package.json package-lock.json ./\n' +
+      'COPY deploy/verify-lock.mjs ./deploy/verify-lock.mjs\n' +
+      'RUN npm run lock:verify && npm ci --include=dev --no-audit --no-fund\n' +
+      'COPY tsconfig.json ./\n' +
+      'COPY src ./src\n' +
+      'COPY react ./react\n' +
+      'COPY deploy/build-react.mjs ./deploy/build-react.mjs\n' +
+      'RUN npm run build:types && npm run build:react\n' +
+      '\n' +
+      'FROM node:22-bookworm-slim\n' +
+      'WORKDIR /app\n' +
+      'COPY --chown=node:node package.json server.js engine.js storage.js movement.js stream.js snapshot.js rate-limit.js ./\n' +
+      'COPY --chown=node:node deploy/migrate-state.mjs deploy/export-state.mjs deploy/preflight.mjs deploy/production-preflight.mjs deploy/smoke.mjs deploy/backup-state.mjs deploy/restore-state.mjs deploy/state-snapshot.js deploy/soak-active-load.mjs deploy/soak-metrics.js deploy/load-guard.js deploy/active-gameplay-load.mjs deploy/multiroom-active-load.mjs deploy/profile-sse.mjs deploy/production-acceptance.mjs deploy/production-gameplay-acceptance.mjs ./deploy/\n' +
+      'COPY --chown=node:node public ./public\n' +
+      'COPY --from=frontend --chown=node:node /build/public/ ./public/\n' +
+      'RUN mkdir -p /app/data && chown node:node /app/data\n' +
+      'USER node\n' +
+      'ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 STATE_BACKEND=sqlite STATE_FILE=/app/data/sessions.sqlite CONTAINERIZED=true WEREWOLF_REQUIRE_REACT=true\n' +
+      'EXPOSE 3000\n' +
+      'STOPSIGNAL SIGTERM\n' +
+      `HEALTHCHECK --interval=30s --timeout=5s CMD node -e "fetch('http://127.0.0.1:3000/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"\n` +
+      'CMD ["node","server.js"]\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    FROM node:22-bookworm-slim AS frontend
+    WORKDIR /build
+    COPY package.json package-lock.json ./
+    COPY deploy/verify-lock.mjs ./deploy/verify-lock.mjs
+    RUN npm run lock:verify && npm ci --include=dev --no-audit --no-fund
+    COPY tsconfig.json ./
+    COPY src ./src
+    COPY react ./react
+    COPY deploy/build-react.mjs ./deploy/build-react.mjs
+    RUN npm run build:types && npm run build:react
+    
+    FROM node:22-bookworm-slim
+    WORKDIR /app
+    COPY --chown=node:node package.json server.js engine.js storage.js movement.js stream.js snapshot.js rate-limit.js ./
+    COPY --chown=node:node deploy/migrate-state.mjs deploy/export-state.mjs deploy/preflight.mjs deploy/production-preflight.mjs deploy/smoke.mjs deploy/backup-state.mjs deploy/restore-state.mjs deploy/state-snapshot.js deploy/soak-active-load.mjs deploy/soak-metrics.js deploy/load-guard.js deploy/active-gameplay-load.mjs deploy/multiroom-active-load.mjs deploy/profile-sse.mjs deploy/production-acceptance.mjs deploy/production-gameplay-acceptance.mjs ./deploy/
+    COPY --chown=node:node public ./public
+    COPY --from=frontend --chown=node:node /build/public/ ./public/
+    RUN mkdir -p /app/data && chown node:node /app/data
+    USER node
+    ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 STATE_BACKEND=sqlite STATE_FILE=/app/data/sessions.sqlite CONTAINERIZED=true WEREWOLF_REQUIRE_REACT=true
+    EXPOSE 3000
+    STOPSIGNAL SIGTERM
+    HEALTHCHECK --interval=30s --timeout=5s CMD node -e "fetch('http://127.0.0.1:3000/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+    CMD ["node","server.js"]
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/react-release-contract.test.js:6:76)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: hosted browser acceptance requires actual React roster and complete player count
+not ok 288 - hosted browser acceptance requires actual React roster and complete player count
+  ---
+  duration_ms: 2.364348
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/react-release-contract.test.js:8:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /npm run build:react/. Input:
+    
+    'name: Werewolf Village CI\n' +
+      '\n' +
+      'on:\n' +
+      '  push:\n' +
+      '    branches: [main, master]\n' +
+      '  pull_request:\n' +
+      '  workflow_dispatch:\n' +
+      '\n' +
+      'permissions:\n' +
+      '  contents: read\n' +
+      '\n' +
+      'concurrency:\n' +
+      '  group: werewolf-ci-${{ github.ref }}\n' +
+      '  cancel-in-progress: true\n' +
+      '\n' +
+      'jobs:\n' +
+      '  verify:\n' +
+      '    timeout-minutes: 15\n' +
+      '    name: Verify Node ${{ matrix.node }} — shard ${{ matrix.shard }}\n' +
+      '    runs-on: ubuntu-latest\n' +
+      '    strategy:\n' +
+      '      fail-fast: false\n' +
+      '      matrix:\n' +
+      '        node: [22, 24]\n' +
+      '        shard: [1, 2, 3, 4, 5, 6]\n' +
+      '    steps:\n' +
+      '      - uses: actions/checkout@v4\n' +
+      '      - uses: actions/setup-node@v4\n' +
+      '        with:\n' +
+      '          node-version: ${{ matrix.node }}\n' +
+      '      - name: Verify compiled TypeScript module\n' +
+      '        if: matrix.node == 22 && matrix.shard == 1\n' +
+      '        run: |\n' +
+      '          npm run lock:verify\n' +
+      '          npm ci --include=dev --no-audit --no-fund\n' +
+      '          npm run build:types\n' +
+      '          git diff --exit-code -- public/\n' +
+      '\n' +
+      '      - name: Syntax checks\n' +
+      '        if: matrix.node == 22 && matrix.shard == 1\n' +
+      '        run: npm run check\n' +
+      '      - name: Sharded regression\n' +
+      '        env:\n' +
+      '          TEST_SHARD_INDEX: ${{ matrix.shard }}\n' +
+      '          TEST_SHARD_COUNT: 6\n' +
+      '        run: npm run test:shard\n' +
+      '      - name: Release preflight\n' +
+      '        if: matrix.node == 22 && matrix.shard == 1\n' +
+      '        run: npm run preflight\n' +
+      '      - name: Production environment preflight\n' +
+      '        if: matrix.node == 22 && matrix.shard == 1\n' +
+      '        env:\n' +
+      '          NODE_ENV: production\n' +
+      '          STATE_BACKEND: sqlite\n' +
+      '          STATE_FILE: /var/lib/werewolf/data/sessions.sqlite\n' +
+      '          HOST: 127.0.0.1\n' +
+      '          TRUSTED_PROXY_IPS: 127.0.0.1\n' +
+      '          PORT: 3000\n' +
+      '        run: npm run preflight:production\n' +
+      '      - name: HTTP smoke\n' +
+      '        if: matrix.node == 22 && matrix.shard == 1\n' +
+      '        run: |\n' +
+      "          PORT=3100 HOST=127.0.0.1 STATE_BACKEND=json STATE_FILE='' node server.js > /tmp/werewolf.log 2>&1 &\n" +
+      '          SERVER_PID=$!\n' +
+      `          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT\n` +
+      '          for i in $(seq 1 30); do\n' +
+      '            if curl --fail --silent http://127.0.0.1:3100/live >/dev/null; then break; fi\n' +
+      '            sleep 1\n' +
+      '          done\n' +
+      '          npm run smoke -- http://127.0.0.1:3100\n' +
+      '  container:\n' +
+      '    timeout-minutes: 15\n' +
+      '    env:\n' +
+      '      TRUSTED_PROXY_IPS: 127.0.0.1\n' +
+      '    name: Container build contract\n' +
+      '    runs-on: ubuntu-latest\n' +
+      '    steps:\n' +
+      '      - uses: actions/checkout@v4\n' +
+      '      - uses: actions/setup-node@v4\n' +
+      '        with:\n' +
+      '          node-version: 22\n' +
+      '      - name: Validate Compose configuration\n' +
+      '        run: TRUSTED_PROXY_IPS=127.0.0.1 docker compose config --quiet\n' +
+      '      - name: Build and start hardened production stack\n' +
+      '        run: TRUSTED_PROXY_IPS=127.0.0.1 docker compose up --build -d\n' +
+      '      - name: Wait for readiness and run production HTTP smoke\n' +
+      '        run: |\n' +
+      '          ready=0\n' +
+      '          for i in $(seq 1 60); do\n' +
+      '            if curl --fail --silent http://127.0.0.1:3000/ready >/dev/null; then ready=1; break; fi\n' +
+      '            sleep 2\n' +
+      '          done\n' +
+      '          if [ "$ready" -ne 1 ]; then\n' +
+      '            docker compose ps\n' +
+      '            docker compose logs --no-color\n' +
+      '            exit 1\n' +
+      '          fi\n' +
+      '          npm run smoke -- http://127.0.0.1:3000\n' +
+      '          npm run production:acceptance -- http://127.0.0.1:3000\n' +
+      '          npm run production:gameplay -- http://127.0.0.1:3000\n' +
+      '          npm run production:gameplay -- http://127.0.0.1:3000 15\n' +
+      '      - name: Verify persistent session after container replacement\n' +
+      '        run: CI_CONTAINER_RECOVERY=true node deploy/container-recovery-acceptance.mjs\n' +
+      '      - name: Show container health and logs on failure\n' +
+      '        if: failure()\n' +
+      '        run: |\n' +
+      '          docker compose ps\n' +
+      '          docker compose logs --no-color\n' +
+      '      - name: Tear down ephemeral CI stack\n' +
+      '        if: always()\n' +
+      '        run: docker compose down --volumes --remove-orphans\n' +
+      '  browser:\n' +
+      '    runs-on: ubuntu-latest\n' +
+      '    timeout-minutes: 15\n' +
+      '    strategy:\n' +
+      '      fail-fast: false\n' +
+      '      matrix:\n' +
+      '        players: [5, 15]\n' +
+      '    steps:\n' +
+      '      - uses: actions/checkout@v4\n' +
+      '      - uses: actions/setup-node@v4\n' +
+      '        with:\n' +
+      '          node-version: 22\n' +
+      '      - name: Build React production bundle\n' +
+      '        run: npm run lock:verify && npm ci --include=dev --no-audit --no-fund && npm run build\n' +
+      '      - uses: actions/setup-python@v5\n' +
+      '        with:\n' +
+      "          python-version: '3.12'\n" +
+      '      - run: pip install playwright==1.51.0\n' +
+      '      - run: python -m playwright install --with-deps chromium\n' +
+      '      - name: Run browser acceptance and capture diagnostics\n' +
+      '        run: |\n' +
+      '          mkdir -p reports/browser/${{ matrix.players }}\n' +
+      '          set -o pipefail\n' +
+      '          python -u deploy/browser-acceptance.py --players ${{ matrix.players }} --output reports/browser/${{ matrix.players }} --require-react 2>&1 | tee reports/browser/${{ matrix.players }}/acceptance.log\n' +
+      '      - uses: actions/upload-artifact@v4\n' +
+      '        if: always()\n' +
+      '        with:\n' +
+      '          name: browser-evidence-${{ matrix.players }}-players\n' +
+      '          path: reports/browser/${{ matrix.players }}\n' +
+      '          if-no-files-found: error\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    name: Werewolf Village CI
+    
+    on:
+      push:
+        branches: [main, master]
+      pull_request:
+      workflow_dispatch:
+    
+    permissions:
+      contents: read
+    
+    concurrency:
+      group: werewolf-ci-${{ github.ref }}
+      cancel-in-progress: true
+    
+    jobs:
+      verify:
+        timeout-minutes: 15
+        name: Verify Node ${{ matrix.node }} — shard ${{ matrix.shard }}
+        runs-on: ubuntu-latest
+        strategy:
+          fail-fast: false
+          matrix:
+            node: [22, 24]
+            shard: [1, 2, 3, 4, 5, 6]
+        steps:
+          - uses: actions/checkout@v4
+          - uses: actions/setup-node@v4
+            with:
+              node-version: ${{ matrix.node }}
+          - name: Verify compiled TypeScript module
+            if: matrix.node == 22 && matrix.shard == 1
+            run: |
+              npm run lock:verify
+              npm ci --include=dev --no-audit --no-fund
+              npm run build:types
+              git diff --exit-code -- public/
+    
+          - name: Syntax checks
+            if: matrix.node == 22 && matrix.shard == 1
+            run: npm run check
+          - name: Sharded regression
+            env:
+              TEST_SHARD_INDEX: ${{ matrix.shard }}
+              TEST_SHARD_COUNT: 6
+            run: npm run test:shard
+          - name: Release preflight
+            if: matrix.node == 22 && matrix.shard == 1
+            run: npm run preflight
+          - name: Production environment preflight
+            if: matrix.node == 22 && matrix.shard == 1
+            env:
+              NODE_ENV: production
+              STATE_BACKEND: sqlite
+              STATE_FILE: /var/lib/werewolf/data/sessions.sqlite
+              HOST: 127.0.0.1
+              TRUSTED_PROXY_IPS: 127.0.0.1
+              PORT: 3000
+            run: npm run preflight:production
+          - name: HTTP smoke
+            if: matrix.node == 22 && matrix.shard == 1
+            run: |
+              PORT=3100 HOST=127.0.0.1 STATE_BACKEND=json STATE_FILE='' node server.js > /tmp/werewolf.log 2>&1 &
+              SERVER_PID=$!
+              trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+              for i in $(seq 1 30); do
+                if curl --fail --silent http://127.0.0.1:3100/live >/dev/null; then break; fi
+                sleep 1
+              done
+              npm run smoke -- http://127.0.0.1:3100
+      container:
+        timeout-minutes: 15
+        env:
+          TRUSTED_PROXY_IPS: 127.0.0.1
+        name: Container build contract
+        runs-on: ubuntu-latest
+        steps:
+          - uses: actions/checkout@v4
+          - uses: actions/setup-node@v4
+            with:
+              node-version: 22
+          - name: Validate Compose configuration
+            run: TRUSTED_PROXY_IPS=127.0.0.1 docker compose config --quiet
+          - name: Build and start hardened production stack
+            run: TRUSTED_PROXY_IPS=127.0.0.1 docker compose up --build -d
+          - name: Wait for readiness and run production HTTP smoke
+            run: |
+              ready=0
+              for i in $(seq 1 60); do
+                if curl --fail --silent http://127.0.0.1:3000/ready >/dev/null; then ready=1; break; fi
+                sleep 2
+              done
+              if [ "$ready" -ne 1 ]; then
+                docker compose ps
+                docker compose logs --no-color
+                exit 1
+              fi
+              npm run smoke -- http://127.0.0.1:3000
+              npm run production:acceptance -- http://127.0.0.1:3000
+              npm run production:gameplay -- http://127.0.0.1:3000
+              npm run production:gameplay -- http://127.0.0.1:3000 15
+          - name: Verify persistent session after container replacement
+            run: CI_CONTAINER_RECOVERY=true node deploy/container-recovery-acceptance.mjs
+          - name: Show container health and logs on failure
+            if: failure()
+            run: |
+              docker compose ps
+              docker compose logs --no-color
+          - name: Tear down ephemeral CI stack
+            if: always()
+            run: docker compose down --volumes --remove-orphans
+      browser:
+        runs-on: ubuntu-latest
+        timeout-minutes: 15
+        strategy:
+          fail-fast: false
+          matrix:
+            players: [5, 15]
+        steps:
+          - uses: actions/checkout@v4
+          - uses: actions/setup-node@v4
+            with:
+              node-version: 22
+          - name: Build React production bundle
+            run: npm run lock:verify && npm ci --include=dev --no-audit --no-fund && npm run build
+          - uses: actions/setup-python@v5
+            with:
+              python-version: '3.12'
+          - run: pip install playwright==1.51.0
+          - run: python -m playwright install --with-deps chromium
+          - name: Run browser acceptance and capture diagnostics
+            run: |
+              mkdir -p reports/browser/${{ matrix.players }}
+              set -o pipefail
+              python -u deploy/browser-acceptance.py --players ${{ matrix.players }} --output reports/browser/${{ matrix.players }} --require-react 2>&1 | tee reports/browser/${{ matrix.players }}/acceptance.log
+          - uses: actions/upload-artifact@v4
+            if: always()
+            with:
+              name: browser-evidence-${{ matrix.players }}-players
+              path: reports/browser/${{ matrix.players }}
+              if-no-files-found: error
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/react-release-contract.test.js:9:98)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: reconnect delay grows exponentially with bounded jitter
+ok 289 - reconnect delay grows exponentially with bounded jitter
+  ---
+  duration_ms: 4.269875
+  type: 'test'
+  ...
+# Subtest: reconnect delay is capped and tolerates invalid attempt values
+ok 290 - reconnect delay is capped and tolerates invalid attempt values
+  ---
+  duration_ms: 0.234713
+  type: 'test'
+  ...
+# Subtest: short-lived SSE connections do not reset reconnect backoff
+ok 291 - short-lived SSE connections do not reset reconnect backoff
+  ---
+  duration_ms: 2.339836
+  type: 'test'
+  ...
+# Subtest: stable connection reset rejects invalid and backwards timestamps
+ok 292 - stable connection reset rejects invalid and backwards timestamps
+  ---
+  duration_ms: 0.235755
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts delta-seconds and caps excessive server delays
+ok 293 - Retry-After accepts delta-seconds and caps excessive server delays
+  ---
+  duration_ms: 0.332
+  type: 'test'
+  ...
+# Subtest: Retry-After accepts HTTP dates and clamps past dates to zero
+ok 294 - Retry-After accepts HTTP dates and clamps past dates to zero
+  ---
+  duration_ms: 0.168073
+  type: 'test'
+  ...
+# Subtest: Retry-After rejects malformed headers and invalid clock inputs
+ok 295 - Retry-After rejects malformed headers and invalid clock inputs
+  ---
+  duration_ms: 0.266521
+  type: 'test'
+  ...
+# Subtest: private room password, snapshot and restart recovery
+ok 296 - private room password, snapshot and restart recovery
+  ---
+  duration_ms: 721.481674
+  type: 'test'
+  ...
+# Subtest: complete positive regression evidence accepted
+ok 297 - complete positive regression evidence accepted
+  ---
+  duration_ms: 1.358994
+  type: 'test'
+  ...
+# Subtest: empty or duplicate summaries rejected
+ok 298 - empty or duplicate summaries rejected
+  ---
+  duration_ms: 1.40201
+  type: 'test'
+  ...
+# Subtest: todo and interrupted regression rejected
+ok 299 - todo and interrupted regression rejected
+  ---
+  duration_ms: 2.186079
+  type: 'test'
+  ...
+# Subtest: aggregate runner records later shards even when first shard fails
+ok 300 - aggregate runner records later shards even when first shard fails
+  ---
+  duration_ms: 294.323952
+  type: 'test'
+  ...
+# Subtest: request byte limit rejects oversized multibyte JSON
+ok 301 - request byte limit rejects oversized multibyte JSON
+  ---
+  duration_ms: 180.398871
+  type: 'test'
+  ...
+# Subtest: split UTF-8 bytes retain player name
+ok 302 - split UTF-8 bytes retain player name
+  ---
+  duration_ms: 250.229545
+  type: 'test'
+  ...
+# Subtest: health reports degraded storage and recovers after a successful retry
+ok 303 - health reports degraded storage and recovers after a successful retry
+  ---
+  duration_ms: 1447.679806
+  type: 'test'
+  ...
+# (node:25226) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: failed durable join and leave roll back sessions and persisted snapshot
+ok 304 - failed durable join and leave roll back sessions and persisted snapshot
+  ---
+  duration_ms: 1424.692267
+  type: 'test'
+  ...
+# Subtest: SQLite write lock rolls back join and leave, recovers durable snapshot
+ok 305 - SQLite write lock rolls back join and leave, recovers durable snapshot
+  ---
+  duration_ms: 1449.044845
+  type: 'test'
+  ...
+# Subtest: stale match identifier rejected
+ok 306 - stale match identifier rejected
+  ---
+  duration_ms: 250.907666
+  type: 'test'
+  ...
+# Subtest: landing illustration is served as SVG and linked by CSS
+ok 307 - landing illustration is served as SVG and linked by CSS
+  ---
+  duration_ms: 166.962943
+  type: 'test'
+  ...
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+not ok 308 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 102.070309
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/render.test.js:3:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    4 !== 3
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 3
+  actual: 4
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/render.test.js:3:825)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Hunter shot and Cupid bond cascades resolve before the win condition
+ok 309 - Hunter shot and Cupid bond cascades resolve before the win condition
+  ---
+  duration_ms: 1.261809
+  type: 'test'
+  ...
+# Subtest: a Jester killed by a Hunter shot does not win as a direct-vote elimination
+ok 310 - a Jester killed by a Hunter shot does not win as a direct-vote elimination
+  ---
+  duration_ms: 0.289255
+  type: 'test'
+  ...
+# Subtest: a Jester directly eliminated by plurality wins even when elimination cascades
+ok 311 - a Jester directly eliminated by plurality wins even when elimination cascades
+  ---
+  duration_ms: 0.188734
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+ok 312 - doctor protection prevents bodyguard sacrifice while Witch poison resolves independently
+  ---
+  duration_ms: 0.699272
+  type: 'test'
+  ...
+# Subtest: tests/role-permissions.test.js
+not ok 76 - tests/role-permissions.test.js
+  ---
+  duration_ms: 12002.794379
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/role-permissions.test.js:1:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 12000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: all built-in presets have complete non-negative integer role counts
+ok 314 - all built-in presets have complete non-negative integer role counts
+  ---
+  duration_ms: 3.450371
+  type: 'test'
+  ...
+# Subtest: classic, standard and expanded presets match supported lobby sizes
+ok 315 - classic, standard and expanded presets match supported lobby sizes
+  ---
+  duration_ms: 0.251899
+  type: 'test'
+  ...
+# Subtest: every preset keeps werewolves below half of the lobby
+ok 316 - every preset keeps werewolves below half of the lobby
+  ---
+  duration_ms: 0.191348
+  type: 'test'
+  ...
+# Subtest: presetCounts returns a defensive copy and rejects unknown presets
+ok 317 - presetCounts returns a defensive copy and rejects unknown presets
+  ---
+  duration_ms: 0.529516
+  type: 'test'
+  ...
+# Subtest: prototype names cannot resolve to a role preset
+ok 318 - prototype names cannot resolve to a role preset
+  ---
+  duration_ms: 0.237918
+  type: 'test'
+  ...
+# Subtest: maximum capacity preset includes all nine roles and passes authoritative validation
+ok 319 - maximum capacity preset includes all nine roles and passes authoritative validation
+  ---
+  duration_ms: 0.354453
+  type: 'test'
+  ...
+# Subtest: all presets pass the same server validator
+ok 320 - all presets pass the same server validator
+  ---
+  duration_ms: 0.468866
+  type: 'test'
+  ...
+# Subtest: wolf tie and abstention have no victim
+ok 321 - wolf tie and abstention have no victim
+  ---
+  duration_ms: 1.412175
+  type: 'test'
+  ...
+# Subtest: seer learns alignment; doctor prevents attack
+ok 322 - seer learns alignment; doctor prevents attack
+  ---
+  duration_ms: 0.255124
+  type: 'test'
+  ...
+# Subtest: bodyguard substitutes for victim
+ok 323 - bodyguard substitutes for victim
+  ---
+  duration_ms: 0.233271
+  type: 'test'
+  ...
+# Subtest: witch spends each potion once
+ok 324 - witch spends each potion once
+  ---
+  duration_ms: 0.654094
+  type: 'test'
+  ...
+# Subtest: hunter last shot triggers once on elimination
+ok 325 - hunter last shot triggers once on elimination
+  ---
+  duration_ms: 0.194072
+  type: 'test'
+  ...
+# Subtest: Cupid bonds players and cascades death
+ok 326 - Cupid bonds players and cascades death
+  ---
+  duration_ms: 0.315885
+  type: 'test'
+  ...
+# Subtest: Jester wins only by direct vote
+ok 327 - Jester wins only by direct vote
+  ---
+  duration_ms: 9.124189
+  type: 'test'
+  ...
+# Subtest: vote tie advances round; wolf parity wins
+ok 328 - vote tie advances round; wolf parity wins
+  ---
+  duration_ms: 0.256046
+  type: 'test'
+  ...
+# Subtest: last surviving lovers win; no survivors handled
+ok 329 - last surviving lovers win; no survivors handled
+  ---
+  duration_ms: 0.633613
+  type: 'test'
+  ...
+# Subtest: hunter shot can end the match after a vote elimination
+ok 330 - hunter shot can end the match after a vote elimination
+  ---
+  duration_ms: 0.346661
+  type: 'test'
+  ...
+# Subtest: mutual hunter targets resolve once without recursive elimination
+ok 331 - mutual hunter targets resolve once without recursive elimination
+  ---
+  duration_ms: 0.15951
+  type: 'test'
+  ...
+# Subtest: elimination cascades are iterative and handle long linked chains
+ok 332 - elimination cascades are iterative and handle long linked chains
+  ---
+  duration_ms: 28.169996
+  type: 'test'
+  ...
+# Subtest: cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+ok 333 - cyclic Cupid and Hunter cascade terminates without duplicate eliminations
+  ---
+  duration_ms: 0.343597
+  type: 'test'
+  ...
+# Subtest: doctor protection prevents bodyguard sacrifice on the same target
+ok 334 - doctor protection prevents bodyguard sacrifice on the same target
+  ---
+  duration_ms: 0.181563
+  type: 'test'
+  ...
+# Subtest: witch healing and doctor protection are both consumed when stacked
+ok 335 - witch healing and doctor protection are both consumed when stacked
+  ---
+  duration_ms: 0.152069
+  type: 'test'
+  ...
+# Subtest: witch poison resolves even when the same player is protected from wolf attack
+ok 336 - witch poison resolves even when the same player is protected from wolf attack
+  ---
+  duration_ms: 0.270287
+  type: 'test'
+  ...
+# Subtest: wolf attack and witch poison cascades do not eliminate a player twice
+ok 337 - wolf attack and witch poison cascades do not eliminate a player twice
+  ---
+  duration_ms: 0.178499
+  type: 'test'
+  ...
+# Subtest: terminal victory is idempotent and cannot be overwritten by later finish checks
+ok 338 - terminal victory is idempotent and cannot be overwritten by later finish checks
+  ---
+  duration_ms: 0.138068
+  type: 'test'
+  ...
+# Subtest: repeated win calls do not append duplicate terminal messages
+ok 339 - repeated win calls do not append duplicate terminal messages
+  ---
+  duration_ms: 0.104737
+  type: 'test'
+  ...
+# Subtest: terminal room rejects phase changes, eliminations and further advancement
+ok 340 - terminal room rejects phase changes, eliminations and further advancement
+  ---
+  duration_ms: 0.296496
+  type: 'test'
+  ...
+# Subtest: terminal victory clears obsolete pending actions
+ok 341 - terminal victory clears obsolete pending actions
+  ---
+  duration_ms: 0.103616
+  type: 'test'
+  ...
+# Subtest: repeated room create/leave releases room capacity and server stays ready
+ok 342 - repeated room create/leave releases room capacity and server stays ready
+  ---
+  duration_ms: 600.407261
+  type: 'test'
+  ...
+# Subtest: roster preserves host, readiness and offline labels as plain text
+ok 343 - roster preserves host, readiness and offline labels as plain text
+  ---
+  duration_ms: 1.691215
+  type: 'test'
+  ...
+# Subtest: expired phase remains unpublished while storage fails, commits exactly once after recovery
+ok 344 - expired phase remains unpublished while storage fails, commits exactly once after recovery
+  ---
+  duration_ms: 757.384775
+  type: 'test'
+  ...
+# Subtest: security headers are present on the application shell and static assets
+ok 345 - security headers are present on the application shell and static assets
+  ---
+  duration_ms: 220.727115
+  type: 'test'
+  ...
+# Subtest: API success and error responses are explicitly non-cacheable
+ok 346 - API success and error responses are explicitly non-cacheable
+  ---
+  duration_ms: 202.121671
+  type: 'test'
+  ...
+# Subtest: SSE stream responses carry private no-store and anti-buffering headers
+ok 347 - SSE stream responses carry private no-store and anti-buffering headers
+  ---
+  duration_ms: 4153.569486
+  type: 'test'
+  ...
+# Subtest: HTTP security, invalid credentials, malformed body and duplicate streams
+ok 348 - HTTP security, invalid credentials, malformed body and duplicate streams
+  ---
+  duration_ms: 284.307661
+  type: 'test'
+  ...
+# Subtest: SSE reconnect churn is rate limited per authenticated session
+ok 349 - SSE reconnect churn is rate limited per authenticated session
+  ---
+  duration_ms: 4238.597052
+  type: 'test'
+  ...
+# Subtest: authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+ok 350 - authenticated API rate limit is isolated per session and cannot be bypassed with spoofed forwarding headers
+  ---
+  duration_ms: 781.316649
+  type: 'test'
+  ...
+# Subtest: obsolete success cannot update a new session
+ok 351 - obsolete success cannot update a new session
+  ---
+  duration_ms: 1.610944
+  type: 'test'
+  ...
+# Subtest: obsolete errors do not notify new session; current errors still notify
+ok 352 - obsolete errors do not notify new session; current errors still notify
+  ---
+  duration_ms: 1.405464
+  type: 'test'
+  ...
+# Subtest: frontend invalidates session on reconnect, takeover, expiry and manual exit
+not ok 353 - frontend invalidates session on reconnect, takeover, expiry and manual exit
+  ---
+  duration_ms: 1.546617
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/session-scope.test.js:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /sessionScope.invalidate\(\);online=false;resetMovement\(\);stream\?\.close\(\);state=null;coords.clear\(\);signature='';actionContext='';cupidSelection.reset\(\);chatPanel.reset\(\)/. Input:
+    
+    "import {gameSession,applySessionScreen,applySessionPanels} from './game-session.js';\n" +
+      "import {renderHudText,resetHudText} from './hud-view.js';\n" +
+      "import {renderRoster,resetRoster} from './roster-view.js';\n" +
+      "import {createSseAttempt} from './sse-connection.js';\n" +
+      "import {SessionScope} from './session-scope.js';\n" +
+      'const sessionScope=new SessionScope();\n' +
+      "import {requestApi,isCurrentActionContext} from './api-client.js';\n" +
+      "import {CupidSelection} from './cupid-selection.js';\n" +
+      'const cupidSelection=new CupidSelection();\n' +
+      "import {reconnectDelay,retryAfterDelay,shouldResetReconnectAttempt} from './reconnect.js';\n" +
+      "import {consumeSse} from './sse-reader.js';\n" +
+      "import {ROLE_PRESETS,presetCounts} from './presets.js';\n" +
+      "import {validateLobbyConfig} from './lobby-validation.js';\n" +
+      "import {mountLobbyView as mountLobbyForm} from './lobby-react-view.js';\n" +
+      "import {renderActions,resetActions} from './action-view.js';\n" +
+      "import {mountChatPanel} from './chat-panel.js';\n" +
+      "import {targetsForAction,actionTargetMode} from './targeting.js';\n" +
+      "import {animatePlayers} from './motion.js';\n" +
+      "import {isEditing as editing,canMove as movementAllowed,movementVector,gameShortcut} from './input.js';\n" +
+      "import {zoneOf} from './interior.js';\n" +
+      "import {actionPanelState,actionGuidance,interactionLabel,lobbyStartGuidance} from './hud.js';\n" +
+      "import {nearestLandmark} from './landmarks.js';\n" +
+      "import {renderQuality,resolution,frameDue} from './quality.js';\n" +
+      "import {toggleAudio,matchCue,sound,getVolume,setVolume} from './audio.js';\n" +
+      "import {draw} from './art.js';\n" +
+      "import {visualTransition} from './effects.js';\n" +
+      "import {mountPreferences} from './preferences-view.js';\n" +
+      "import {showPhaseEffect,clearPhaseEffect} from './phase-effects.js';\n" +
+      '// Resolve the optional React shell before binding native controller listeners.\n' +
+      "let reactPreferences,reactControls,reactComposer,reactEntry,reactLobbyButtons,reactSession;try { const bundle=await import('./react-roster.bundle.js'); bundle.mountShell(document); reactSession=bundle.mountReactSession(document); reactPreferences=bundle.mountReactPreferences;reactControls=bundle.updateReactControls;reactComposer=bundle.reactComposer;reactEntry=bundle.updateReactEntry;reactLobbyButtons=bundle.updateReactLobbyButtons; } catch(error) { if(document.querySelector('meta[name=werewolf-react-required]')||document.querySelector('[data-renderer=react]')){const entry=document.getElementById('entry');entry.replaceChildren();const notice=document.createElement('p');notice.setAttribute('role','alert');notice.textContent='Antarmuka gagal dimuat. Muat ulang halaman atau hubungi administrator.';entry.append(notice);throw error;} console.warn('React shell unavailable; using existing markup',error); }\n" +
+      "function updateControls(patch){if(reactControls)return reactControls(patch);if('inspectLabel' in patch){$('inspect').hidden=!patch.inspectLabel;$('inspect').textContent=patch.inspectLabel||'Interaksi';}if('emoteVisible' in patch)$('emoteControl').hidden=!patch.emoteVisible;if('skillVisible' in patch)$('skill').hidden=!patch.skillVisible;if('skillLabel' in patch)$('skill').textContent=patch.skillLabel;if('skillExpanded' in patch)$('skill').setAttribute('aria-expanded',String(patch.skillExpanded));}\n" +
+      'const $=id=>document.getElementById(id), names={villager:\'Warga\',wolf:\'Werewolf\',seer:\'Peramal\',doctor:\'Dokter\',witch:\'Penyihir\',hunter:\'Pemburu\',bodyguard:\'Pengawal\',cupid:\'Cupid\',jester:\'Jester\'}, phases={lobby:\'Lobby\',night:\'Malam\',day:\'Siang\',vote:\'Voting\',end:\'Game selesai\'};let actionContext=\'\',state,token=sessionStorage.getItem(\'wolfToken\'),clientId=crypto.randomUUID().replaceAll(\'-\',\'\'),stream,signature=\'\',coords=new Map(),keys=new Set(),stick=[0,0],activePointer=null,online=false,moving=false,toastTimer;const fields=[\'villager\',\'wolf\',\'seer\',\'doctor\',\'witch\',\'hunter\',\'bodyguard\',\'cupid\',\'jester\',\'night\',\'day\',\'vote\'];let lobbyForm=null;function toast(t){renderHudText($(\'toast\'),t);updateSessionView({toastHidden:false});clearTimeout(toastTimer);toastTimer=setTimeout(()=>updateSessionView({toastHidden:true}),3500)}async function api(action,data={}){if(!isCurrentActionContext(action,data,state)){toast("Aksi sudah kedaluwarsa. Pilih ulang.");return null;}return sessionScope.run(sessionSignal=>requestApi({action,data,token:token||\'\',clientId,state,sessionSignal}),e=>toast(e instanceof Error?e.message:\'Koneksi ke server gagal.\'));}const chatPanel=mountChatPanel({chat:$(\'chat\'),toggle:$(\'chatToggle\'),form:$(\'chatForm\'),input:$(\'message\'),messages:$(\'messages\'),composer:reactComposer,send:text=>api(\'chat\',{text})});function configForm(){return lobbyForm?.readConfig()??Object.fromEntries(fields.map(k=>[k,Number.NaN]))}function setupFields(config){lobbyForm?.destroy();lobbyForm=mountLobbyForm({document,root:$(\'fields\'),config,roleKeys:fields.slice(0,9),timerKeys:fields.slice(9),roleLabels:names,timerLabels:{night:\'Malam\',day:\'Siang\',vote:\'Voting\'},presets:ROLE_PRESETS,getPresetCounts:presetCounts,validate:validateLobbyConfig,onPresetApplied:()=>toast(\'Preset diterapkan. Tekan Simpan pengaturan untuk mengonfirmasi.\')});}function button(text,fn){return {label:text,run:fn}}function render(s){const visual=visualTransition(state,s);if(state&&(state.phase!==s.phase||state.matchId!==s.matchId||state.alive!==s.alive))resetMovement();if(state&&(state.matchId!==s.matchId||zoneOf(state.players.find(p=>p.id===state.me))!==zoneOf(s.players.find(p=>p.id===s.me))))coords.clear();const cue=matchCue(state,s);if(cue&&!document.hidden)sound(cue);state=s;updateSessionView({snapshot:s});$(\'game\').dataset.phase=visual.phase;showPhaseEffect($(\'game\'),visual);if(visual.phaseChanged||visual.winnerChanged){const center=$(\'game\').querySelector(\'header .center\');center.classList.remove(\'phase-transition\');void center.offsetWidth;center.classList.add(\'phase-transition\');}updateInspect();updateControls({emoteVisible:s.phase===\'day\'&&s.alive});showSessionScreen("game");renderHudText($(\'room\'),s.code);renderHudText($(\'role\'),names[s.role]||\'Belum dibagi\');renderHudText($(\'roleHint\'),({villager:\'Cari serigala melalui diskusi dan voting\',wolf:\'Pilih korban bersama kawanan\',seer:\'Periksa kubu satu pemain\',doctor:\'Lindungi satu pemain\',witch:\'Satu ramuan pelindung dan satu racun\',hunter:\'Tetapkan target tembakan terakhir\',bodyguard:\'Lindungi dengan mengorbankan diri\',cupid:\'Satukan dua pemain pada malam pertama\',jester:\'Menang jika dipilih keluar\'})[s.role]||\'Tunggu permainan dimulai\');renderHudText($(\'phase\'),phases[s.phase]+(s.round?\' \'+s.round:\'\'));renderHudText($(\'population\'),`${s.players.filter(p=>p.alive).length}/${s.config.n} hidup`);updateLobbyButtons({ready:s.ready,host:s.host===s.me,canStart:s.players.length===s.config.n&&s.players.every(p=>p.ready)});renderHudText($(\'startHint\'),lobbyStartGuidance(s));let sig=JSON.stringify([s.matchId,s.phase,s.round,s.host,s.me,s.role,s.used,s.selected,s.potions,s.alive,s.players.map(p=>[p.id,p.ready,p.online,p.alive]),s.config,s.winner]);if(sig!==signature){let prior=signature;signature=sig;renderRoster($(\'roster\'),s.players,s.host);if(s.phase===\'lobby\'&&(!$(\'fields\').children.length||!prior||$(\'fields\').dataset.config!==JSON.stringify(s.config))){setupFields(s.config);$(\'fields\').dataset.config=JSON.stringify(s.config)}let eligible=actionTargetMode(s)!==null;const panel=actionPanelState(s,eligible,actionContext,$(\'actionPanel\').hidden);actionContext=panel.context;cupidSelection.sync(actionContext,eligible&&s.role===\'cupid\'&&s.phase===\'night\',s.players.filter(p=>p.alive).map(p=>p.id));updateControls({skillVisible:panel.available,skillLabel:s.phase===\'end\'?\'Hasil\':s.phase===\'vote\'?\'Voting\':\'Skill\'});setActionPanelHidden(panel.hidden); renderHudText($(\'actionTitle\'),s.phase===\'end\'?`${s.winner} menang!`:s.phase===\'vote\'?\'Voting warga\':`Kemampuan ${names[s.role]}`);renderHudText($(\'actionDesc\'),actionGuidance(s));const actionRows=[];if(s.phase===\'end\'){for(let p of s.players){actionRows.push({label:`${p.name} · ${names[p.role]}`})}if(s.host===s.me)actionRows.push(button(\'Main lagi\',()=>api(\'rematch\')))}else if(eligible&&s.phase!==\'vote\'&&s.role===\'witch\'){for(let p of targetsForAction(s,\'witch-heal\')){if(s.potions?.heal)actionRows.push(button(\'Lindungi \'+p.name,()=>api(\'potion\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:\'heal\',target:p.id}).then(v=>v&&toast(\'Perlindungan dipilih\'))));if(s.potions?.poison)actionRows.push(button(\'Racun \'+p.name,()=>api(\'potion\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:\'poison\',target:p.id}).then(v=>v&&toast(\'Racun dipilih\'))));}}else if(eligible&&s.phase===\'night\'&&s.role===\'cupid\'){const context=actionContext;for(let p of targetsForAction(s,\'cupid\'))actionRows.push(button((cupidSelection.first===p.id?\'✓ \':\'\')+p.name,async()=>{if(context!==actionContext||cupidSelection.pending)return;const pair=cupidSelection.choose(p.id);if(!pair){toast(\'Pilih pasangan kedua\');signature=\'\';render(state);return;}const result=await api(\'pair\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,targets:pair.targets});cupidSelection.complete(pair.generation,Boolean(result));if(result&&context===actionContext)toast(\'Pasangan dipilih\');if(state&&context===actionContext){signature=\'\';render(state);}}));}else if(eligible&&s.phase!==\'vote\'&&s.role===\'hunter\'){for(let p of targetsForAction(s,\'hunter\'))actionRows.push(button(p.name,()=>api(\'hunt\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id}).then(v=>v&&toast(\'Target Hunter dipilih\'))));}else if(eligible){for(let p of targetsForAction(s,s.phase===\'vote\'?\'vote\':s.role))actionRows.push(button((s.selected===p.id?\'✓ \':\'\')+p.name,()=>api(\'act\',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id})));}renderActions($(\'targets\'),actionRows);}renderHudText($(\'notice\'),s.alive?s.privateInfo:\'Mode ghost — Anda tidak dapat memilih atau bergerak.\');chatPanel.render(s.messages);}\n' +
+      'function updateSessionView(patch){if(reactSession)return reactSession(patch);gameSession.update(patch);const view=gameSes'... 10411 more characters
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    import {gameSession,applySessionScreen,applySessionPanels} from './game-session.js';
+    import {renderHudText,resetHudText} from './hud-view.js';
+    import {renderRoster,resetRoster} from './roster-view.js';
+    import {createSseAttempt} from './sse-connection.js';
+    import {SessionScope} from './session-scope.js';
+    const sessionScope=new SessionScope();
+    import {requestApi,isCurrentActionContext} from './api-client.js';
+    import {CupidSelection} from './cupid-selection.js';
+    const cupidSelection=new CupidSelection();
+    import {reconnectDelay,retryAfterDelay,shouldResetReconnectAttempt} from './reconnect.js';
+    import {consumeSse} from './sse-reader.js';
+    import {ROLE_PRESETS,presetCounts} from './presets.js';
+    import {validateLobbyConfig} from './lobby-validation.js';
+    import {mountLobbyView as mountLobbyForm} from './lobby-react-view.js';
+    import {renderActions,resetActions} from './action-view.js';
+    import {mountChatPanel} from './chat-panel.js';
+    import {targetsForAction,actionTargetMode} from './targeting.js';
+    import {animatePlayers} from './motion.js';
+    import {isEditing as editing,canMove as movementAllowed,movementVector,gameShortcut} from './input.js';
+    import {zoneOf} from './interior.js';
+    import {actionPanelState,actionGuidance,interactionLabel,lobbyStartGuidance} from './hud.js';
+    import {nearestLandmark} from './landmarks.js';
+    import {renderQuality,resolution,frameDue} from './quality.js';
+    import {toggleAudio,matchCue,sound,getVolume,setVolume} from './audio.js';
+    import {draw} from './art.js';
+    import {visualTransition} from './effects.js';
+    import {mountPreferences} from './preferences-view.js';
+    import {showPhaseEffect,clearPhaseEffect} from './phase-effects.js';
+    // Resolve the optional React shell before binding native controller listeners.
+    let reactPreferences,reactControls,reactComposer,reactEntry,reactLobbyButtons,reactSession;try { const bundle=await import('./react-roster.bundle.js'); bundle.mountShell(document); reactSession=bundle.mountReactSession(document); reactPreferences=bundle.mountReactPreferences;reactControls=bundle.updateReactControls;reactComposer=bundle.reactComposer;reactEntry=bundle.updateReactEntry;reactLobbyButtons=bundle.updateReactLobbyButtons; } catch(error) { if(document.querySelector('meta[name=werewolf-react-required]')||document.querySelector('[data-renderer=react]')){const entry=document.getElementById('entry');entry.replaceChildren();const notice=document.createElement('p');notice.setAttribute('role','alert');notice.textContent='Antarmuka gagal dimuat. Muat ulang halaman atau hubungi administrator.';entry.append(notice);throw error;} console.warn('React shell unavailable; using existing markup',error); }
+    function updateControls(patch){if(reactControls)return reactControls(patch);if('inspectLabel' in patch){$('inspect').hidden=!patch.inspectLabel;$('inspect').textContent=patch.inspectLabel||'Interaksi';}if('emoteVisible' in patch)$('emoteControl').hidden=!patch.emoteVisible;if('skillVisible' in patch)$('skill').hidden=!patch.skillVisible;if('skillLabel' in patch)$('skill').textContent=patch.skillLabel;if('skillExpanded' in patch)$('skill').setAttribute('aria-expanded',String(patch.skillExpanded));}
+    const $=id=>document.getElementById(id), names={villager:'Warga',wolf:'Werewolf',seer:'Peramal',doctor:'Dokter',witch:'Penyihir',hunter:'Pemburu',bodyguard:'Pengawal',cupid:'Cupid',jester:'Jester'}, phases={lobby:'Lobby',night:'Malam',day:'Siang',vote:'Voting',end:'Game selesai'};let actionContext='',state,token=sessionStorage.getItem('wolfToken'),clientId=crypto.randomUUID().replaceAll('-',''),stream,signature='',coords=new Map(),keys=new Set(),stick=[0,0],activePointer=null,online=false,moving=false,toastTimer;const fields=['villager','wolf','seer','doctor','witch','hunter','bodyguard','cupid','jester','night','day','vote'];let lobbyForm=null;function toast(t){renderHudText($('toast'),t);updateSessionView({toastHidden:false});clearTimeout(toastTimer);toastTimer=setTimeout(()=>updateSessionView({toastHidden:true}),3500)}async function api(action,data={}){if(!isCurrentActionContext(action,data,state)){toast("Aksi sudah kedaluwarsa. Pilih ulang.");return null;}return sessionScope.run(sessionSignal=>requestApi({action,data,token:token||'',clientId,state,sessionSignal}),e=>toast(e instanceof Error?e.message:'Koneksi ke server gagal.'));}const chatPanel=mountChatPanel({chat:$('chat'),toggle:$('chatToggle'),form:$('chatForm'),input:$('message'),messages:$('messages'),composer:reactComposer,send:text=>api('chat',{text})});function configForm(){return lobbyForm?.readConfig()??Object.fromEntries(fields.map(k=>[k,Number.NaN]))}function setupFields(config){lobbyForm?.destroy();lobbyForm=mountLobbyForm({document,root:$('fields'),config,roleKeys:fields.slice(0,9),timerKeys:fields.slice(9),roleLabels:names,timerLabels:{night:'Malam',day:'Siang',vote:'Voting'},presets:ROLE_PRESETS,getPresetCounts:presetCounts,validate:validateLobbyConfig,onPresetApplied:()=>toast('Preset diterapkan. Tekan Simpan pengaturan untuk mengonfirmasi.')});}function button(text,fn){return {label:text,run:fn}}function render(s){const visual=visualTransition(state,s);if(state&&(state.phase!==s.phase||state.matchId!==s.matchId||state.alive!==s.alive))resetMovement();if(state&&(state.matchId!==s.matchId||zoneOf(state.players.find(p=>p.id===state.me))!==zoneOf(s.players.find(p=>p.id===s.me))))coords.clear();const cue=matchCue(state,s);if(cue&&!document.hidden)sound(cue);state=s;updateSessionView({snapshot:s});$('game').dataset.phase=visual.phase;showPhaseEffect($('game'),visual);if(visual.phaseChanged||visual.winnerChanged){const center=$('game').querySelector('header .center');center.classList.remove('phase-transition');void center.offsetWidth;center.classList.add('phase-transition');}updateInspect();updateControls({emoteVisible:s.phase==='day'&&s.alive});showSessionScreen("game");renderHudText($('room'),s.code);renderHudText($('role'),names[s.role]||'Belum dibagi');renderHudText($('roleHint'),({villager:'Cari serigala melalui diskusi dan voting',wolf:'Pilih korban bersama kawanan',seer:'Periksa kubu satu pemain',doctor:'Lindungi satu pemain',witch:'Satu ramuan pelindung dan satu racun',hunter:'Tetapkan target tembakan terakhir',bodyguard:'Lindungi dengan mengorbankan diri',cupid:'Satukan dua pemain pada malam pertama',jester:'Menang jika dipilih keluar'})[s.role]||'Tunggu permainan dimulai');renderHudText($('phase'),phases[s.phase]+(s.round?' '+s.round:''));renderHudText($('population'),`${s.players.filter(p=>p.alive).length}/${s.config.n} hidup`);updateLobbyButtons({ready:s.ready,host:s.host===s.me,canStart:s.players.length===s.config.n&&s.players.every(p=>p.ready)});renderHudText($('startHint'),lobbyStartGuidance(s));let sig=JSON.stringify([s.matchId,s.phase,s.round,s.host,s.me,s.role,s.used,s.selected,s.potions,s.alive,s.players.map(p=>[p.id,p.ready,p.online,p.alive]),s.config,s.winner]);if(sig!==signature){let prior=signature;signature=sig;renderRoster($('roster'),s.players,s.host);if(s.phase==='lobby'&&(!$('fields').children.length||!prior||$('fields').dataset.config!==JSON.stringify(s.config))){setupFields(s.config);$('fields').dataset.config=JSON.stringify(s.config)}let eligible=actionTargetMode(s)!==null;const panel=actionPanelState(s,eligible,actionContext,$('actionPanel').hidden);actionContext=panel.context;cupidSelection.sync(actionContext,eligible&&s.role==='cupid'&&s.phase==='night',s.players.filter(p=>p.alive).map(p=>p.id));updateControls({skillVisible:panel.available,skillLabel:s.phase==='end'?'Hasil':s.phase==='vote'?'Voting':'Skill'});setActionPanelHidden(panel.hidden); renderHudText($('actionTitle'),s.phase==='end'?`${s.winner} menang!`:s.phase==='vote'?'Voting warga':`Kemampuan ${names[s.role]}`);renderHudText($('actionDesc'),actionGuidance(s));const actionRows=[];if(s.phase==='end'){for(let p of s.players){actionRows.push({label:`${p.name} · ${names[p.role]}`})}if(s.host===s.me)actionRows.push(button('Main lagi',()=>api('rematch')))}else if(eligible&&s.phase!=='vote'&&s.role==='witch'){for(let p of targetsForAction(s,'witch-heal')){if(s.potions?.heal)actionRows.push(button('Lindungi '+p.name,()=>api('potion',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:'heal',target:p.id}).then(v=>v&&toast('Perlindungan dipilih'))));if(s.potions?.poison)actionRows.push(button('Racun '+p.name,()=>api('potion',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,kind:'poison',target:p.id}).then(v=>v&&toast('Racun dipilih'))));}}else if(eligible&&s.phase==='night'&&s.role==='cupid'){const context=actionContext;for(let p of targetsForAction(s,'cupid'))actionRows.push(button((cupidSelection.first===p.id?'✓ ':'')+p.name,async()=>{if(context!==actionContext||cupidSelection.pending)return;const pair=cupidSelection.choose(p.id);if(!pair){toast('Pilih pasangan kedua');signature='';render(state);return;}const result=await api('pair',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,targets:pair.targets});cupidSelection.complete(pair.generation,Boolean(result));if(result&&context===actionContext)toast('Pasangan dipilih');if(state&&context===actionContext){signature='';render(state);}}));}else if(eligible&&s.phase!=='vote'&&s.role==='hunter'){for(let p of targetsForAction(s,'hunter'))actionRows.push(button(p.name,()=>api('hunt',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id}).then(v=>v&&toast('Target Hunter dipilih'))));}else if(eligible){for(let p of targetsForAction(s,s.phase==='vote'?'vote':s.role))actionRows.push(button((s.selected===p.id?'✓ ':'')+p.name,()=>api('act',{expectedMatchId:s.matchId,expectedPhase:s.phase,expectedRound:s.round,target:p.id})));}renderActions($('targets'),actionRows);}renderHudText($('notice'),s.alive?s.privateInfo:'Mode ghost — Anda tidak dapat memilih atau bergerak.');chatPanel.render(s.messages);}
+    function updateSessionView(patch){if(reactSession)return reactSession(patch);gameSession.update(patch);const view=gameSession.getSnapshot();applySessionScreen(document,view.screen);applySessionPanels(document,view);}function showSessionScreen(screen){updateSessionView({screen});}function updateLobbyButtons(view){if(reactLobbyButtons)return reactLobbyButtons(view);$("start").hidden=!view.host;$("start").disabled=!view.canStart;renderHudText($("ready"),view.ready?"Batalkan siap":"Siap");}function clearSessionViews(){updateLobbyButtons({ready:false,host:false,canStart:false});updateControls({inspectLabel:"",emoteVisible:false,skillVisible:false,skillLabel:"Skill / Vote",skillExpanded:false});coords.clear();signature='';actionContext='';cupidSelection.reset();resetActions($('targets'));resetRoster($('roster'));lobbyForm?.destroy();lobbyForm=null;delete $('fields').dataset.config;chatPanel.reset();for(const id of ['room', 'role', 'roleHint', 'phase', 'population', 'startHint', 'actionTitle', 'actionDesc', 'notice'])resetHudText($(id));resetHudText($('clock'));resetHudText($('connection'));clearTimeout(toastTimer);resetHudText($('toast'));updateSessionView({toastHidden:true});setActionPanelHidden(true);clearPhaseEffect($('game'));} function connect(){sessionScope.invalidate();online=false;resetMovement();stream?.close();let controller=new AbortController();stream={close:()=>controller.abort()};let reconnectAttempt=0;(async()=>{while(!controller.signal.aborted){let connectedAt=0,serverRetryAfter=null;const attempt=createSseAttempt(controller.signal);try{let res=await fetch('/api/events',{headers:{Authorization:`Bearer ${token}`,'X-Client-Instance':clientId},signal:attempt.signal});attempt.connected();if(attempt.signal.aborted)throw Error('SSE attempt canceled');if(res.status===401||res.status===404){sessionScope.invalidate();sessionStorage.removeItem('wolfToken');token=null;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});online=false;resetMovement();clearSessionViews();showSessionScreen("home");toast('Session berakhir. Silakan bergabung lagi.');return;}if(!res.ok){serverRetryAfter=retryAfterDelay(res.headers.get('Retry-After'));throw Error('Koneksi gagal')}if(!res.body)throw Error('Stream tidak tersedia');connectedAt=Date.now();await consumeSse(res.body,attempt.signal,({event,data})=>{if(controller.signal.aborted)return;if(event==='replaced'){sessionScope.invalidate();controller.abort();online=false;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});resetMovement();clearSessionViews();showSessionScreen("resume");toast('Session dibuka di tab lain. Klik Lanjutkan untuk mengambil alih kembali.');return;}if(controller.signal.aborted)return;if(event==='message'){if(shouldResetReconnectAttempt(connectedAt,Date.now()))reconnectAttempt=0;render(JSON.parse(data));online=true;renderHudText($('connection'),'Online');}},()=>{if(shouldResetReconnectAttempt(connectedAt,Date.now()))reconnectAttempt=0;});}catch(e){if(controller.signal.aborted)return;}finally{attempt.close();}if(controller.signal.aborted)return;online=false;resetMovement();renderHudText($('connection'),'Reconnect…');const wait=Math.max(reconnectDelay(reconnectAttempt++),serverRetryAfter??0);await new Promise(resolve=>{const finish=()=>{clearTimeout(timer);controller.signal.removeEventListener('abort',finish);resolve();};const timer=setTimeout(finish,wait);controller.signal.addEventListener('abort',finish,{once:true});});}})();}let entering=false;async function enter(action){if(entering)return;if(token)return toast('Lanjutkan atau keluar dari session yang masih aktif.');let n=$('name').value.trim();if(!n)return toast('Masukkan nama');entering=true;reactEntry?.({busy:true});let data;try{data=await api(action,{name:n,code:$('code').value,password:$('password').value});}finally{entering=false;reactEntry?.({busy:false});}if(data){chatPanel.reset();for(const id of ['room', 'role', 'roleHint', 'phase', 'population', 'startHint', 'actionTitle', 'actionDesc', 'notice'])resetHudText($(id));if(reactEntry)reactEntry({password:""});else $("password").value="";token=data.token;sessionStorage.setItem('wolfToken',token);connect()}}$('entry').onsubmit=e=>{e.preventDefault();enter('join')};$('create').onclick=()=>enter('create');const invitationCode=new URLSearchParams(location.search).get('room')||'';if(reactEntry)reactEntry({code:invitationCode});else $('code').value=invitationCode;if(token)connect();$('resume').onclick=()=>connect();$('skin').onclick=()=>api('skin',{skin:((state.players.find(p=>p.id===state.me)?.skin||0)+1)%8});$('ready').onclick=()=>api('ready',{ready:!state.ready});$('start').onclick=()=>api('start');$('save').onclick=()=>{const config=configForm();if(!validateLobbyConfig(config).valid)return;return api('configure',{config});};$('invite').onclick=async()=>{let u=new URL(location.href);u.searchParams.set('room',state.code);try{await navigator.clipboard.writeText(u.href);toast('Link disalin')}catch{prompt('Salin undangan',u.href)}};$('exit').onclick=async()=>{if(state&&['lobby','end'].includes(state.phase)){if(!await api('leave'))return;}else {if(!confirm('Kembali ke halaman awal? Session tetap tersimpan di tab ini.'))return;sessionScope.invalidate();online=false;resetMovement();stream?.close();state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});clearSessionViews();showSessionScreen("resume");return;}sessionScope.invalidate();stream?.close();online=false;state=null;updateSessionView({snapshot:null,actionHidden:true,toastHidden:true});resetMovement();clearSessionViews();sessionStorage.removeItem('wolfToken');location.href=location.pathname};function setActionPanelHidden(hidden,restoreFocus=false){const panel=$('actionPanel'),trigger=$('skill');const hadFocus=panel.contains(document.activeElement);updateSessionView({actionHidden:hidden});updateControls({skillExpanded:!hidden});if(hidden&&(restoreFocus||hadFocus)&&!trigger.hidden)trigger.focus();} $('skill').onclick=()=>{const opening=$('actionPanel').hidden;setActionPanelHidden(!opening);if(opening)$('closeAction').focus();};$('closeAction').onclick=()=>setActionPanelHidden(true,true);$('actionPanel').addEventListener('keydown',e=>{if(gameShortcut(e)==='escape'){e.preventDefault();setActionPanelHidden(true,true);}});
+    const joy=$('joystick');function resetMovement(){keys.clear();stick=[0,0];const id=activePointer;activePointer=null;$('joystick').firstElementChild.style.transform='';if(id!==null&&$('joystick').hasPointerCapture(id))$('joystick').releasePointerCapture(id);}
+    function canMove(){return movementAllowed(state,online,document.hidden,document.activeElement);}
+    window.addEventListener('keydown',e=>{if(editing(e.target)||!canMove())return;let k=gameShortcut(e);if(['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright'].includes(k)){e.preventDefault();keys.add(k)}});window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',resetMovement);document.addEventListener('visibilitychange',()=>{if(document.hidden)resetMovement()});document.addEventListener('focusin',e=>{if(editing(e.target))resetMovement()});
+    function updateStick(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,max=r.width*.34,m=Math.max(max,Math.hypot(dx,dy));if(m<=0)return;stick=[dx/m,dy/m];joy.firstElementChild.style.transform=`translate(${stick[0]*max}px,${stick[1]*max}px)`}joy.onpointerdown=e=>{if(!canMove()||activePointer!==null||e.button!==0)return;e.preventDefault();activePointer=e.pointerId;try{joy.setPointerCapture(e.pointerId);updateStick(e)}catch{resetMovement()}};joy.onpointermove=e=>{if(activePointer===e.pointerId&&joy.hasPointerCapture(e.pointerId))updateStick(e)};joy.onpointerup=joy.onpointercancel=joy.onlostpointercapture=e=>{if(activePointer===e.pointerId)resetMovement()};setInterval(async()=>{if(!canMove()||moving)return;const vector=movementVector(keys,stick);if(vector){moving=true;try{await api('move',{dx:vector[0],dy:vector[1]})}finally{moving=false}}},100);const ctx=$('world').getContext('2d');let quality='medium';try{const saved=localStorage.getItem('wolfQuality');if(['low','medium','high'].includes(saved))quality=saved;}catch{}const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');let lastFrame=-Infinity;function resizeWorld(){const w=$('world');[w.width,w.height]=resolution(innerWidth,innerHeight,window.devicePixelRatio,quality);lastFrame=-Infinity;}window.addEventListener('resize',resizeWorld);resizeWorld();function frame(t){if(state&&frameDue(t,lastFrame,quality)){const elapsed=Math.min(100,Number.isFinite(lastFrame)?t-lastFrame:16.67);lastFrame=t;let s={...state,players:animatePlayers(state.players,coords,elapsed)};draw(ctx,s,t,renderQuality(quality,motionPreference.matches));let sec=Math.max(0,Math.ceil((state.deadline-Date.now())/1000));renderHudText($('clock'),state.deadline?`${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`:'—');}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+    
+    mountPreferences({document,quality,volume:getVolume(),reactMount:reactPreferences,onQuality:value=>{quality=value;try{localStorage.setItem('wolfQuality',quality);}catch{}resizeWorld();},onVolume:setVolume,onAudio:toggleAudio});
+    
+    let inspecting=false;
+    function updateInspect(){const me=state?.players.find(p=>p.id===state.me),inside=zoneOf(me)==='hall';const item=state?.phase==='day'&&state.alive?nearestLandmark(me):null;const b=$('inspect');const label=interactionLabel(state,inside,item);updateControls({inspectLabel:label||''});}
+    async function inspectNearby(){if(inspecting||state?.phase!=='day'||!state.alive)return;const me=state.players.find(p=>p.id===state.me);const item=nearestLandmark(me);if(zoneOf(me)!=='hall'&&!item)return;inspecting=true;try{if(zoneOf(me)==='hall'||item.id==='hall'){resetMovement();await api(zoneOf(me)==='hall'?'exitHall':'enterHall');}else{const result=await api('inspect',{landmark:item.id});if(result?.landmark)toast(result.landmark.name+' — '+result.landmark.description);}}finally{inspecting=false;}}
+    $('inspect').onclick=inspectNearby;
+    window.addEventListener('keydown',e=>{if(e.repeat||['INPUT','TEXTAREA','SELECT','BUTTON'].includes(e.target.tagName)||e.target.isContentEditable)return;if(gameShortcut(e)==='e'&&canMove())inspectNearby();});
+    
+    $('emote').onchange=async()=>{const emote=$('emote').value;$('emote').value='';if(emote&&state?.phase==='day'&&state.alive)await api('emote',{emote});};
+    
+    
+    
+    
+    
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc4706/project/tests/session-scope.test.js:12:320)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: invalidation aborts old request signals and renews scope
+ok 354 - invalidation aborts old request signals and renews scope
+  ---
+  duration_ms: 0.250487
+  type: 'test'
+  ...
+# Subtest: json: explicit tab takeover replaces old stream and fences old-tab actions
+ok 355 - json: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 401.000726
+  type: 'test'
+  ...
+# (node:25638) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+ok 356 - sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4422.685779
+  type: 'test'
+  ...
+# Subtest: json: simultaneous tab reconnects leave exactly one active session owner
+ok 357 - json: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4106.056349
+  type: 'test'
+  ...
+# (node:26100) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/session-takeover.test.js
+not ok 86 - tests/session-takeover.test.js
+  ---
+  duration_ms: 12045.842235
+  type: 'test'
+  location: '/mnt/data/rc4706/project/tests/session-takeover.test.js:1:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 12000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: server uses the shared lobby validator for create and configure
+ok 359 - server uses the shared lobby validator for create and configure
+  ---
+  duration_ms: 144.439394
+  type: 'test'
+  ...
+# Subtest: non-host cannot use shared configuration to alter a room
+ok 360 - non-host cannot use shared configuration to alter a room
+  ---
+  duration_ms: 91.19806
+  type: 'test'
+  ...
+# Subtest: SIGTERM closes live SSE and preserves session snapshot
+ok 361 - SIGTERM closes live SSE and preserves session snapshot
+  ---
+  duration_ms: 126.494164
+  type: 'test'
+  ...
+# Subtest: next view refresh is bounded by the next online expiry
+ok 362 - next view refresh is bounded by the next online expiry
+  ---
+  duration_ms: 0.669147
+  type: 'test'
+  ...
+# Subtest: next view refresh includes daytime emote expiry
+ok 363 - next view refresh includes daytime emote expiry
+  ---
+  duration_ms: 0.130356
+  type: 'test'
+  ...
+# Subtest: expired emotes and already-offline players do not schedule useless refreshes
+ok 364 - expired emotes and already-offline players do not schedule useless refreshes
+  ---
+  duration_ms: 0.10626
+  type: 'test'
+  ...
+# Subtest: living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+ok 365 - living viewer cannot retrieve ghost or cross-zone coordinates and emotes
+  ---
+  duration_ms: 0.937491
+  type: 'test'
+  ...
+# Subtest: role, actions and private messages are scoped independently per viewer
+ok 366 - role, actions and private messages are scoped independently per viewer
+  ---
+  duration_ms: 0.816439
+  type: 'test'
+  ...
+# Subtest: end phase reveals roles while retaining coordinate zone boundaries
+ok 367 - end phase reveals roles while retaining coordinate zone boundaries
+  ---
+  duration_ms: 0.208443
+  type: 'test'
+  ...
+# Subtest: viewer snapshots never expose another player private role state or action payload
+ok 368 - viewer snapshots never expose another player private role state or action payload
+  ---
+  duration_ms: 0.151849
+  type: 'test'
+  ...
+# Subtest: dead non-wolf receives ghost channel but never wolf channel
+ok 369 - dead non-wolf receives ghost channel but never wolf channel
+  ---
+  duration_ms: 0.150977
+  type: 'test'
+  ...
+# Subtest: eliminated wolf loses living wolf roster and private wolf channel
+ok 370 - eliminated wolf loses living wolf roster and private wolf channel
+  ---
+  duration_ms: 0.234874
+  type: 'test'
+  ...
+# Subtest: living Werewolf roster excludes eliminated teammates
+ok 371 - living Werewolf roster excludes eliminated teammates
+  ---
+  duration_ms: 0.182525
+  type: 'test'
+  ...
+# Subtest: partial soak evidence is immutable and separate from final report
+ok 372 - partial soak evidence is immutable and separate from final report
+  ---
+  duration_ms: 8.904157
+  type: 'test'
+  ...
+# Subtest: checkpoint rejects invalid counts and passed status
+ok 373 - checkpoint rejects invalid counts and passed status
+  ---
+  duration_ms: 0.254923
+  type: 'test'
+  ...
+# Subtest: final soak report is complete and immutable
+ok 374 - final soak report is complete and immutable
+  ---
+  duration_ms: 3.11709
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 375 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.564915
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 376 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.382205
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 377 - empty samples are represented safely
+  ---
+  duration_ms: 0.928297
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 378 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.486862
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 379 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.361694
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 380 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.307032
+  type: 'test'
+  ...
+# Subtest: stalled SSE handshake aborts only the attempt
+ok 381 - stalled SSE handshake aborts only the attempt
+  ---
+  duration_ms: 11.92363
+  type: 'test'
+  ...
+# Subtest: successful handshake disables deadline while retaining session cancellation
+ok 382 - successful handshake disables deadline while retaining session cancellation
+  ---
+  duration_ms: 31.748224
+  type: 'test'
+  ...
+# Subtest: already canceled session cannot open a new attempt
+ok 383 - already canceled session cannot open a new attempt
+  ---
+  duration_ms: 0.947596
+  type: 'test'
+  ...
+# Subtest: non-durable daytime movement invalidates SSE snapshot revision
+ok 384 - non-durable daytime movement invalidates SSE snapshot revision
+  ---
+  duration_ms: 10324.42861
+  type: 'test'
+  ...
+# Subtest: SSE parser handles LF, CRLF and CR delimiters
+ok 385 - SSE parser handles LF, CRLF and CR delimiters
+  ---
+  duration_ms: 2.738531
+  type: 'test'
+  ...
+# Subtest: SSE parser handles delimiters split across arbitrary network chunks
+ok 386 - SSE parser handles delimiters split across arbitrary network chunks
+  ---
+  duration_ms: 0.332185
+  type: 'test'
+  ...
+# Subtest: SSE parser joins multiple data fields and ignores comments and unknown fields
+ok 387 - SSE parser joins multiple data fields and ignores comments and unknown fields
+  ---
+  duration_ms: 0.320422
+  type: 'test'
+  ...
+# Subtest: SSE parser does not dispatch incomplete frames and can reset cleanly
+ok 388 - SSE parser does not dispatch incomplete frames and can reset cleanly
+  ---
+  duration_ms: 0.203817
+  type: 'test'
+  ...
+# Subtest: SSE parser rejects invalid callback and chunk types
+ok 389 - SSE parser rejects invalid callback and chunk types
+  ---
+  duration_ms: 2.776898
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds unterminated lines to prevent unbounded buffering
+ok 390 - SSE parser bounds unterminated lines to prevent unbounded buffering
+  ---
+  duration_ms: 0.207412
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds accumulated event data across many valid lines
+ok 391 - SSE parser bounds accumulated event data across many valid lines
+  ---
+  duration_ms: 0.256536
+  type: 'test'
+  ...
+# Subtest: SSE parser validates configured resource limits
+ok 392 - SSE parser validates configured resource limits
+  ---
+  duration_ms: 2.162208
+  type: 'test'
+  ...
+# Subtest: EOF discards incomplete CR-terminated event and clears parser state
+ok 393 - EOF discards incomplete CR-terminated event and clears parser state
+  ---
+  duration_ms: 0.470128
+  type: 'test'
+  ...
+# Subtest: exact line limit permits fragmented CRLF delimiter
+ok 394 - exact line limit permits fragmented CRLF delimiter
+  ---
+  duration_ms: 0.398961
+  type: 'test'
+  ...
+# Subtest: CR-only blank line dispatches immediately without waiting for another packet
+ok 395 - CR-only blank line dispatches immediately without waiting for another packet
+  ---
+  duration_ms: 0.214273
+  type: 'test'
+  ...
+# Subtest: SSE parser bounds empty data fields independently of character limits
+ok 396 - SSE parser bounds empty data fields independently of character limits
+  ---
+  duration_ms: 0.129926
+  type: 'test'
+  ...
+# Subtest: SSE parser resets data field budget after dispatch
+ok 397 - SSE parser resets data field budget after dispatch
+  ---
+  duration_ms: 0.13295
+  type: 'test'
+  ...
+# Subtest: SSE reader releases lock after normal EOF and handles split UTF-8
+ok 398 - SSE reader releases lock after normal EOF and handles split UTF-8
+  ---
+  duration_ms: 6.458498
+  type: 'test'
+  ...
+# Subtest: SSE reader cancels upstream on render failure
+ok 399 - SSE reader cancels upstream on render failure
+  ---
+  duration_ms: 0.852182
+  type: 'test'
+  ...
+# Subtest: SSE reader ignores messages following takeover in same chunk
+ok 400 - SSE reader ignores messages following takeover in same chunk
+  ---
+  duration_ms: 0.399331
+  type: 'test'
+  ...
+# Subtest: SSE reader abort interrupts a pending read
+ok 401 - SSE reader abort interrupts a pending read
+  ---
+  duration_ms: 0.592131
+  type: 'test'
+  ...
+# Subtest: SSE abort releases reader even if upstream cancellation never settles
+ok 402 - SSE abort releases reader even if upstream cancellation never settles
+  ---
+  duration_ms: 0.597359
+  type: 'test'
+  ...
+# Subtest: already aborted SSE releases reader without waiting on upstream cleanup
+ok 403 - already aborted SSE releases reader without waiting on upstream cleanup
+  ---
+  duration_ms: 0.470939
+  type: 'test'
+  ...
+# Subtest: silent SSE stream times out and releases reader even with stalled upstream cleanup
+ok 404 - silent SSE stream times out and releases reader even with stalled upstream cleanup
+  ---
+  duration_ms: 21.096843
+  type: 'test'
+  ...
+# Subtest: heartbeat comments renew idle deadline without dispatching messages
+ok 405 - heartbeat comments renew idle deadline without dispatching messages
+  ---
+  duration_ms: 40.714962
+  type: 'test'
+  ...
+# Subtest: staging requires a clean HTTPS origin
+ok 406 - staging requires a clean HTTPS origin
+  ---
+  duration_ms: 0.881306
+  type: 'test'
+  ...
+# Subtest: matching staging release passes all read-only checks
+ok 407 - matching staging release passes all read-only checks
+  ---
+  duration_ms: 21.317555
+  type: 'test'
+  ...
+# Subtest: wrong release version fails closed
+ok 408 - wrong release version fails closed
+  ---
+  duration_ms: 1.959228
+  type: 'test'
+  ...
+# Subtest: network errors fail closed
+ok 409 - network errors fail closed
+  ---
+  duration_ms: 0.389366
+  type: 'test'
+  ...
+# Subtest: version prefix is not sufficient
+ok 410 - version prefix is not sufficient
+  ---
+  duration_ms: 0.974426
+  type: 'test'
+  ...
+# Subtest: staging health rejects misleading text and invalid status
+ok 411 - staging health rejects misleading text and invalid status
+  ---
+  duration_ms: 3.021176
+  type: 'test'
+  ...
+# Subtest: all role-specific actions reject stale match/phase/round stamps after a phase transition
+ok 412 - all role-specific actions reject stale match/phase/round stamps after a phase transition
+  ---
+  duration_ms: 10256.987663
+  type: 'test'
+  ...
+# Subtest: static file server refuses symlinks that resolve outside public root
+ok 413 - static file server refuses symlinks that resolve outside public root
+  ---
+  duration_ms: 250.911742
+  type: 'test'
+  ...
+# Subtest: static server still serves files inside public root
+ok 414 - static server still serves files inside public root
+  ---
+  duration_ms: 114.791585
+  type: 'test'
+  ...
+# Subtest: static file server rejects encoded traversal attempts without exposing outside files
+ok 415 - static file server rejects encoded traversal attempts without exposing outside files
+  ---
+  duration_ms: 148.801802
+  type: 'test'
+  ...
+# (node:25891) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: json snapshot survives close and reopen
+ok 416 - json snapshot survives close and reopen
+  ---
+  duration_ms: 5.566626
+  type: 'test'
+  ...
+# Subtest: sqlite snapshot survives close and reopen
+ok 417 - sqlite snapshot survives close and reopen
+  ---
+  duration_ms: 8.133438
+  type: 'test'
+  ...
+# Subtest: new SQLite file is private on POSIX even under permissive umask
+ok 418 - new SQLite file is private on POSIX even under permissive umask
+  ---
+  duration_ms: 5.005462
+  type: 'test'
+  ...
+# Subtest: JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+ok 419 - JSON snapshot ignores a stale predictable temp symlink and keeps the final file private
+  ---
+  duration_ms: 6.086608
+  type: 'test'
+  ...
+# Subtest: snapshot deduplication preserves changes and heartbeat
+ok 420 - snapshot deduplication preserves changes and heartbeat
+  ---
+  duration_ms: 1.274127
+  type: 'test'
+  ...
+# Subtest: live SSE suppresses identical snapshots and delivers changed state
+ok 421 - live SSE suppresses identical snapshots and delivers changed state
+  ---
+  duration_ms: 1005.543585
+  type: 'test'
+  ...
+# Subtest: heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+ok 422 - heartbeat-only path avoids snapshot work and preserves heartbeat cadence
+  ---
+  duration_ms: 0.549187
+  type: 'test'
+  ...
+# Subtest: snapshot refresh is skipped until revision or timed boundary changes
+ok 423 - snapshot refresh is skipped until revision or timed boundary changes
+  ---
+  duration_ms: 0.140642
+  type: 'test'
+  ...
+# Subtest: heartbeat-only packet uses valid SSE line endings
+ok 424 - heartbeat-only packet uses valid SSE line endings
+  ---
+  duration_ms: 0.111057
+  type: 'test'
+  ...
+# players=5 initialSSE=40ms reconnect=148ms stateP95=4ms
+# Subtest: stress: 5 players connect, synchronize and reconnect concurrently
+ok 425 - stress: 5 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 412.098505
+  type: 'test'
+  ...
+# players=10 initialSSE=97ms reconnect=148ms stateP95=7ms
+# Subtest: stress: 10 players connect, synchronize and reconnect concurrently
+ok 426 - stress: 10 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 4393.093687
+  type: 'test'
+  ...
+# players=15 initialSSE=54ms reconnect=147ms stateP95=9ms
+# Subtest: stress: 15 players connect, synchronize and reconnect concurrently
+ok 427 - stress: 15 players connect, synchronize and reconnect concurrently
+  ---
+  duration_ms: 4401.201616
+  type: 'test'
+  ...
+# Subtest: API rejects non-string names, room codes, passwords and chat payloads
+ok 428 - API rejects non-string names, room codes, passwords and chat payloads
+  ---
+  duration_ms: 253.484497
+  type: 'test'
+  ...
+# Subtest: systemd production service validates production environment before startup
+ok 429 - systemd production service validates production environment before startup
+  ---
+  duration_ms: 0.914807
+  type: 'test'
+  ...
+# Subtest: systemd production service is loopback-only and shuts down gracefully
+ok 430 - systemd production service is loopback-only and shuts down gracefully
+  ---
+  duration_ms: 0.142935
+  type: 'test'
+  ...
+# Subtest: systemd production service applies least-privilege sandboxing
+ok 431 - systemd production service applies least-privilege sandboxing
+  ---
+  duration_ms: 0.175625
+  type: 'test'
+  ...
+# Subtest: voting, seer, bodyguard and hunter cannot target self or eliminated players
+ok 432 - voting, seer, bodyguard and hunter cannot target self or eliminated players
+  ---
+  duration_ms: 2.02718
+  type: 'test'
+  ...
+# Subtest: werewolves cannot target their own team or eliminated players
+ok 433 - werewolves cannot target their own team or eliminated players
+  ---
+  duration_ms: 0.172049
+  type: 'test'
+  ...
+# Subtest: doctor, witch and Cupid retain their supported living-player target set
+ok 434 - doctor, witch and Cupid retain their supported living-player target set
+  ---
+  duration_ms: 0.970401
+  type: 'test'
+  ...
+# Subtest: unknown actions fail closed with no targets
+ok 435 - unknown actions fail closed with no targets
+  ---
+  duration_ms: 0.171097
+  type: 'test'
+  ...
+# Subtest: action mode follows role and phase eligibility
+ok 436 - action mode follows role and phase eligibility
+  ---
+  duration_ms: 0.153581
+  type: 'test'
+  ...
+# Subtest: witch with both potions spent has no remaining action mode
+ok 437 - witch with both potions spent has no remaining action mode
+  ---
+  duration_ms: 0.101112
+  type: 'test'
+  ...
+# (node:26001) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: production terminal room survives host departure, offline backup, restore and rematch
+ok 438 - production terminal room survives host departure, offline backup, restore and rematch
+  ---
+  duration_ms: 523.822669
+  type: 'test'
+  ...
+1..438
+# tests 438
+# suites 0
+# pass 427
+# fail 6
+# cancelled 5
+# skipped 0
+# todo 0
+# duration_ms 19606.630683

@@ -1,0 +1,473 @@
+Running shard 4/6: 18/108 test files
+TAP version 13
+# Subtest: action requests carry authentication and stale-action guards
+ok 1 - action requests carry authentication and stale-action guards
+  ---
+  duration_ms: 3.792621
+  type: 'test'
+  ...
+# Subtest: non-phase actions do not receive stale-action metadata
+ok 2 - non-phase actions do not receive stale-action metadata
+  ---
+  duration_ms: 0.411762
+  type: 'test'
+  ...
+# Subtest: server validation errors are surfaced to the caller
+ok 3 - server validation errors are surfaced to the caller
+  ---
+  duration_ms: 0.862524
+  type: 'test'
+  ...
+# Subtest: malformed server responses produce a controlled error
+ok 4 - malformed server responses produce a controlled error
+  ---
+  duration_ms: 0.546846
+  type: 'test'
+  ...
+# Subtest: requests abort when the configured timeout expires
+ok 5 - requests abort when the configured timeout expires
+  ---
+  duration_ms: 7.784773
+  type: 'test'
+  ...
+# Subtest: caller data cannot override action identity or stale-action guards
+ok 6 - caller data cannot override action identity or stale-action guards
+  ---
+  duration_ms: 0.381246
+  type: 'test'
+  ...
+# Subtest: rendered action context rejects stale phase, match, and round before dispatch
+ok 7 - rendered action context rejects stale phase, match, and round before dispatch
+  ---
+  duration_ms: 0.58923
+  type: 'test'
+  ...
+# Subtest: timeout during response body decoding is not misreported as invalid JSON
+ok 8 - timeout during response body decoding is not misreported as invalid JSON
+  ---
+  duration_ms: 5.886445
+  type: 'test'
+  ...
+# Subtest: late decoded response cannot report success after deadline
+ok 9 - late decoded response cannot report success after deadline
+  ---
+  duration_ms: 5.328451
+  type: 'test'
+  ...
+# Subtest: session cancellation interrupts request without waiting for deadline
+ok 10 - session cancellation interrupts request without waiting for deadline
+  ---
+  duration_ms: 1.123478
+  type: 'test'
+  ...
+# Subtest: already cancelled session never dispatches fetch
+ok 11 - already cancelled session never dispatches fetch
+  ---
+  duration_ms: 0.349087
+  type: 'test'
+  ...
+# Subtest: API client works without newer AbortSignal static helpers
+ok 12 - API client works without newer AbortSignal static helpers
+  ---
+  duration_ms: 0.360334
+  type: 'test'
+  ...
+# Subtest: cancelled session does not decode a late response body
+ok 13 - cancelled session does not decode a late response body
+  ---
+  duration_ms: 0.32387
+  type: 'test'
+  ...
+# Subtest: uncooperative transport cannot keep API pending past timeout
+ok 14 - uncooperative transport cannot keep API pending past timeout
+  ---
+  duration_ms: 11.071761
+  type: 'test'
+  ...
+# Subtest: uncooperative body decoder cannot keep API pending after session cancellation
+ok 15 - uncooperative body decoder cannot keep API pending after session cancellation
+  ---
+  duration_ms: 0.400776
+  type: 'test'
+  ...
+# Subtest: chat toggle synchronizes visibility and accessible expanded state
+ok 16 - chat toggle synchronizes visibility and accessible expanded state
+  ---
+  duration_ms: 2.748513
+  type: 'test'
+  ...
+# Subtest: renders chat messages with safe text and wolf/ghost channel labels
+ok 17 - renders chat messages with safe text and wolf/ghost channel labels
+  ---
+  duration_ms: 1.193143
+  type: 'test'
+  ...
+# Subtest: avoids unnecessary rerender and clears the log when chat is empty
+ok 18 - avoids unnecessary rerender and clears the log when chat is empty
+  ---
+  duration_ms: 0.210909
+  type: 'test'
+  ...
+# Subtest: submits message, clears input only on success and prevents blank/duplicate sends
+ok 19 - submits message, clears input only on success and prevents blank/duplicate sends
+  ---
+  duration_ms: 6.860747
+  type: 'test'
+  ...
+# Subtest: keeps draft text when sending fails and destroy detaches listeners
+ok 20 - keeps draft text when sending fails and destroy detaches listeners
+  ---
+  duration_ms: 0.56914
+  type: 'test'
+  ...
+# Subtest: preserves a new draft typed while an earlier message is sending
+ok 21 - preserves a new draft typed while an earlier message is sending
+  ---
+  duration_ms: 0.351662
+  type: 'test'
+  ...
+# Subtest: session reset clears private chat and invalidates an earlier pending send
+ok 22 - session reset clears private chat and invalidates an earlier pending send
+  ---
+  duration_ms: 0.941583
+  type: 'test'
+  ...
+# Subtest: destroyed chat controller cannot mutate a replacement draft or log
+ok 23 - destroyed chat controller cannot mutate a replacement draft or log
+  ---
+  duration_ms: 1.281426
+  type: 'test'
+  ...
+# Subtest: chat signatures distinguish IDs containing commas
+ok 24 - chat signatures distinguish IDs containing commas
+  ---
+  duration_ms: 0.543311
+  type: 'test'
+  ...
+# Subtest: json: concurrent final-seat joins cannot overfill a room
+ok 25 - json: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 187.38677
+  type: 'test'
+  ...
+# Subtest: json: concurrent host start requests start a match exactly once
+ok 26 - json: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 167.003599
+  type: 'test'
+  ...
+# (node:14992) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent final-seat joins cannot overfill a room
+ok 27 - sqlite: concurrent final-seat joins cannot overfill a room
+  ---
+  duration_ms: 177.292126
+  type: 'test'
+  ...
+# (node:15031) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: concurrent host start requests start a match exactly once
+ok 28 - sqlite: concurrent host start requests start a match exactly once
+  ---
+  duration_ms: 156.596783
+  type: 'test'
+  ...
+# Subtest: Docker stores SQLite state under the persistent application data path
+ok 29 - Docker stores SQLite state under the persistent application data path
+  ---
+  duration_ms: 7.70969
+  type: 'test'
+  ...
+# Subtest: Compose mounts a named persistent volume at the SQLite data path
+ok 30 - Compose mounts a named persistent volume at the SQLite data path
+  ---
+  duration_ms: 1.523782
+  type: 'test'
+  ...
+# Subtest: Compose does not publish the application port on all host interfaces
+ok 31 - Compose does not publish the application port on all host interfaces
+  ---
+  duration_ms: 1.486145
+  type: 'test'
+  ...
+# Subtest: plurality returns the unique highest target and ignores empty votes
+ok 32 - plurality returns the unique highest target and ignores empty votes
+  ---
+  duration_ms: 1.075215
+  type: 'test'
+  ...
+# Subtest: plurality returns null for a tie instead of depending on insertion order
+ok 33 - plurality returns null for a tie instead of depending on insertion order
+  ---
+  duration_ms: 0.260764
+  type: 'test'
+  ...
+# Subtest: finish declares villagers the winner when no living werewolves remain
+ok 34 - finish declares villagers the winner when no living werewolves remain
+  ---
+  duration_ms: 0.454176
+  type: 'test'
+  ...
+# Subtest: finish declares werewolves the winner at parity
+ok 35 - finish declares werewolves the winner at parity
+  ---
+  duration_ms: 0.254514
+  type: 'test'
+  ...
+# Subtest: finish declares the Cupid pair the winner when they are the last two alive
+ok 36 - finish declares the Cupid pair the winner when they are the last two alive
+  ---
+  duration_ms: 0.222376
+  type: 'test'
+  ...
+# Subtest: eliminating a Hunter also resolves their valid final target exactly once
+ok 37 - eliminating a Hunter also resolves their valid final target exactly once
+  ---
+  duration_ms: 0.265922
+  type: 'test'
+  ...
+# Subtest: eliminating one Cupid partner cascades to the living partner exactly once
+ok 38 - eliminating one Cupid partner cascades to the living partner exactly once
+  ---
+  duration_ms: 0.27773
+  type: 'test'
+  ...
+# Subtest: night resolution respects doctor protection and advances to day
+ok 39 - night resolution respects doctor protection and advances to day
+  ---
+  duration_ms: 0.715832
+  type: 'test'
+  ...
+# Subtest: night resolution publishes seer result only to the seer player state
+ok 40 - night resolution publishes seer result only to the seer player state
+  ---
+  duration_ms: 0.460586
+  type: 'test'
+  ...
+# Subtest: oversized JSON body is rejected with 413 and server remains responsive
+ok 41 - oversized JSON body is rejected with 413 and server remains responsive
+  ---
+  duration_ms: 195.768124
+  type: 'test'
+  ...
+# Subtest: declared oversized Content-Length is rejected before the request body is sent
+ok 42 - declared oversized Content-Length is rejected before the request body is sent
+  ---
+  duration_ms: 121.298654
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects unsupported media types before parsing
+ok 43 - JSON endpoint rejects unsupported media types before parsing
+  ---
+  duration_ms: 99.754779
+  type: 'test'
+  ...
+# Subtest: JSON endpoint rejects malformed JSON without creating a room
+ok 44 - JSON endpoint rejects malformed JSON without creating a room
+  ---
+  duration_ms: 119.8564
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue oversized request is rejected without sending 100 Continue
+ok 45 - Expect: 100-continue oversized request is rejected without sending 100 Continue
+  ---
+  duration_ms: 115.250409
+  type: 'test'
+  ...
+# Subtest: Expect: 100-continue is preserved for requests within the body limit
+ok 46 - Expect: 100-continue is preserved for requests within the body limit
+  ---
+  duration_ms: 116.479012
+  type: 'test'
+  ...
+# Subtest: chunked oversized JSON body is rejected and connection is closed
+ok 47 - chunked oversized JSON body is rejected and connection is closed
+  ---
+  duration_ms: 103.29903
+  type: 'test'
+  ...
+# Subtest: night lighting is baked once and reused across frames
+ok 48 - night lighting is baked once and reused across frames
+  ---
+  duration_ms: 76.32827
+  type: 'test'
+  ...
+# Subtest: requires terminal and subsequent reset from every player, per match
+ok 49 - requires terminal and subsequent reset from every player, per match
+  ---
+  duration_ms: 1.391212
+  type: 'test'
+  ...
+# Subtest: rejects missing active frames and invalid player sets
+ok 50 - rejects missing active frames and invalid player sets
+  ---
+  duration_ms: 0.499675
+  type: 'test'
+  ...
+# Subtest: json: same browser session reconnects to active match after stream loss and server restart
+ok 51 - json: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 8511.374826
+  type: 'test'
+  ...
+# (node:15228) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:15250) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: same browser session reconnects to active match after stream loss and server restart
+ok 52 - sqlite: same browser session reconnects to active match after stream loss and server restart
+  ---
+  duration_ms: 4442.104561
+  type: 'test'
+  ...
+# Subtest: frontend imports the stable-connection reconnect reset helper it calls
+ok 53 - frontend imports the stable-connection reconnect reset helper it calls
+  ---
+  duration_ms: 6.614695
+  type: 'test'
+  ...
+# Subtest: Compose hardens the app container without making persistent game data read-only
+ok 54 - Compose hardens the app container without making persistent game data read-only
+  ---
+  duration_ms: 0.511883
+  type: 'test'
+  ...
+# Subtest: Compose and image healthchecks report storage readiness, not process liveness
+ok 55 - Compose and image healthchecks report storage readiness, not process liveness
+  ---
+  duration_ms: 0.276638
+  type: 'test'
+  ...
+# Subtest: production Compose requires explicit production mode and trusted proxy peers
+ok 56 - production Compose requires explicit production mode and trusted proxy peers
+  ---
+  duration_ms: 0.275937
+  type: 'test'
+  ...
+# Subtest: liveness endpoint remains separately available for process supervision
+ok 57 - liveness endpoint remains separately available for process supervision
+  ---
+  duration_ms: 0.197789
+  type: 'test'
+  ...
+# Subtest: profiling endpoint is unavailable unless explicitly enabled
+ok 58 - profiling endpoint is unavailable unless explicitly enabled
+  ---
+  duration_ms: 180.167917
+  type: 'test'
+  ...
+# Subtest: private room password, snapshot and restart recovery
+ok 59 - private room password, snapshot and restart recovery
+  ---
+  duration_ms: 530.19476
+  type: 'test'
+  ...
+# Subtest: sprite sheet and camera render across directions, phases and screen sizes
+ok 60 - sprite sheet and camera render across directions, phases and screen sizes
+  ---
+  duration_ms: 54.241604
+  type: 'test'
+  ...
+# Subtest: roster preserves host, readiness and offline labels as plain text
+ok 61 - roster preserves host, readiness and offline labels as plain text
+  ---
+  duration_ms: 2.041966
+  type: 'test'
+  ...
+# Subtest: json: explicit tab takeover replaces old stream and fences old-tab actions
+ok 62 - json: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4403.916528
+  type: 'test'
+  ...
+# (node:15212) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+ok 63 - sqlite: explicit tab takeover replaces old stream and fences old-tab actions
+  ---
+  duration_ms: 4379.482794
+  type: 'test'
+  ...
+# Subtest: json: simultaneous tab reconnects leave exactly one active session owner
+ok 64 - json: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4115.582115
+  type: 'test'
+  ...
+# (node:15261) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sqlite: simultaneous tab reconnects leave exactly one active session owner
+ok 65 - sqlite: simultaneous tab reconnects leave exactly one active session owner
+  ---
+  duration_ms: 4112.515859
+  type: 'test'
+  ...
+# Subtest: post-GC heap trend reports range, drift and slope
+ok 66 - post-GC heap trend reports range, drift and slope
+  ---
+  duration_ms: 1.180244
+  type: 'test'
+  ...
+# Subtest: one sample does not invent a heap slope
+ok 67 - one sample does not invent a heap slope
+  ---
+  duration_ms: 0.157879
+  type: 'test'
+  ...
+# Subtest: empty samples are represented safely
+ok 68 - empty samples are represented safely
+  ---
+  duration_ms: 0.190719
+  type: 'test'
+  ...
+# Subtest: invalid heap samples are rejected
+ok 69 - invalid heap samples are rejected
+  ---
+  duration_ms: 0.501838
+  type: 'test'
+  ...
+# Subtest: single-day soak rejects unsupported durations before spawning server
+ok 70 - single-day soak rejects unsupported durations before spawning server
+  ---
+  duration_ms: 0.332812
+  type: 'test'
+  ...
+# Subtest: heap trends reject malformed, negative or non-increasing samples
+ok 71 - heap trends reject malformed, negative or non-increasing samples
+  ---
+  duration_ms: 0.21816
+  type: 'test'
+  ...
+# Subtest: all role-specific actions reject stale match/phase/round stamps after a phase transition
+ok 72 - all role-specific actions reject stale match/phase/round stamps after a phase transition
+  ---
+  duration_ms: 10270.97616
+  type: 'test'
+  ...
+# Subtest: systemd production service validates production environment before startup
+ok 73 - systemd production service validates production environment before startup
+  ---
+  duration_ms: 0.943136
+  type: 'test'
+  ...
+# Subtest: systemd production service is loopback-only and shuts down gracefully
+ok 74 - systemd production service is loopback-only and shuts down gracefully
+  ---
+  duration_ms: 0.167072
+  type: 'test'
+  ...
+# Subtest: systemd production service applies least-privilege sandboxing
+ok 75 - systemd production service applies least-privilege sandboxing
+  ---
+  duration_ms: 0.225721
+  type: 'test'
+  ...
+1..75
+# tests 75
+# suites 0
+# pass 75
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18014.193443
